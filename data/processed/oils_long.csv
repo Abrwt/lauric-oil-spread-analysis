@@ -1,0 +1,4161 @@
+date,oil,price
+1960-01-01,Coconut oil,390.0
+1960-02-01,Coconut oil,379.0
+1960-03-01,Coconut oil,361.0
+1960-04-01,Coconut oil,338.0
+1960-05-01,Coconut oil,321.0
+1960-06-01,Coconut oil,287.0
+1960-07-01,Coconut oil,298.0
+1960-08-01,Coconut oil,292.0
+1960-09-01,Coconut oil,276.0
+1960-10-01,Coconut oil,280.0
+1960-11-01,Coconut oil,274.0
+1960-12-01,Coconut oil,252.0
+1961-01-01,Coconut oil,269.0
+1961-02-01,Coconut oil,281.0
+1961-03-01,Coconut oil,276.0
+1961-04-01,Coconut oil,269.0
+1961-05-01,Coconut oil,258.0
+1961-06-01,Coconut oil,243.0
+1961-07-01,Coconut oil,245.0
+1961-08-01,Coconut oil,248.0
+1961-09-01,Coconut oil,243.0
+1961-10-01,Coconut oil,236.0
+1961-11-01,Coconut oil,236.0
+1961-12-01,Coconut oil,237.0
+1962-01-01,Coconut oil,247.0
+1962-02-01,Coconut oil,249.0
+1962-03-01,Coconut oil,251.0
+1962-04-01,Coconut oil,261.0
+1962-05-01,Coconut oil,253.0
+1962-06-01,Coconut oil,240.0
+1962-07-01,Coconut oil,240.0
+1962-08-01,Coconut oil,245.0
+1962-09-01,Coconut oil,247.0
+1962-10-01,Coconut oil,254.0
+1962-11-01,Coconut oil,257.0
+1962-12-01,Coconut oil,272.0
+1963-01-01,Coconut oil,279.0
+1963-02-01,Coconut oil,273.0
+1963-03-01,Coconut oil,273.0
+1963-04-01,Coconut oil,278.0
+1963-05-01,Coconut oil,280.0
+1963-06-01,Coconut oil,283.0
+1963-07-01,Coconut oil,286.0
+1963-08-01,Coconut oil,292.0
+1963-09-01,Coconut oil,298.0
+1963-10-01,Coconut oil,304.0
+1963-11-01,Coconut oil,303.0
+1963-12-01,Coconut oil,289.0
+1964-01-01,Coconut oil,287.0
+1964-02-01,Coconut oil,271.0
+1964-03-01,Coconut oil,281.0
+1964-04-01,Coconut oil,280.0
+1964-05-01,Coconut oil,283.0
+1964-06-01,Coconut oil,295.0
+1964-07-01,Coconut oil,304.0
+1964-08-01,Coconut oil,303.0
+1964-09-01,Coconut oil,303.0
+1964-10-01,Coconut oil,311.0
+1964-11-01,Coconut oil,314.0
+1964-12-01,Coconut oil,326.0
+1965-01-01,Coconut oil,338.0
+1965-02-01,Coconut oil,357.0
+1965-03-01,Coconut oil,357.0
+1965-04-01,Coconut oil,357.0
+1965-05-01,Coconut oil,357.0
+1965-06-01,Coconut oil,421.0
+1965-07-01,Coconut oil,373.0
+1965-08-01,Coconut oil,335.0
+1965-09-01,Coconut oil,312.0
+1965-10-01,Coconut oil,331.0
+1965-11-01,Coconut oil,335.0
+1965-12-01,Coconut oil,331.0
+1966-01-01,Coconut oil,356.0
+1966-02-01,Coconut oil,349.0
+1966-03-01,Coconut oil,338.0
+1966-04-01,Coconut oil,331.0
+1966-05-01,Coconut oil,331.0
+1966-06-01,Coconut oil,332.0
+1966-07-01,Coconut oil,330.0
+1966-08-01,Coconut oil,319.0
+1966-09-01,Coconut oil,317.0
+1966-10-01,Coconut oil,303.0
+1966-11-01,Coconut oil,278.0
+1966-12-01,Coconut oil,300.0
+1967-01-01,Coconut oil,310.0
+1967-02-01,Coconut oil,317.0
+1967-03-01,Coconut oil,314.0
+1967-04-01,Coconut oil,305.0
+1967-05-01,Coconut oil,284.0
+1967-06-01,Coconut oil,320.0
+1967-07-01,Coconut oil,318.0
+1967-08-01,Coconut oil,310.0
+1967-09-01,Coconut oil,325.0
+1967-10-01,Coconut oil,351.0
+1967-11-01,Coconut oil,376.0
+1967-12-01,Coconut oil,387.0
+1968-01-01,Coconut oil,398.0
+1968-02-01,Coconut oil,412.0
+1968-03-01,Coconut oil,423.0
+1968-04-01,Coconut oil,436.0
+1968-05-01,Coconut oil,440.0
+1968-06-01,Coconut oil,407.0
+1968-07-01,Coconut oil,378.0
+1968-08-01,Coconut oil,386.0
+1968-09-01,Coconut oil,376.0
+1968-10-01,Coconut oil,374.0
+1968-11-01,Coconut oil,376.0
+1968-12-01,Coconut oil,387.0
+1969-01-01,Coconut oil,399.0
+1969-02-01,Coconut oil,396.0
+1969-03-01,Coconut oil,388.0
+1969-04-01,Coconut oil,376.0
+1969-05-01,Coconut oil,353.0
+1969-06-01,Coconut oil,339.0
+1969-07-01,Coconut oil,327.0
+1969-08-01,Coconut oil,331.0
+1969-09-01,Coconut oil,333.0
+1969-10-01,Coconut oil,337.0
+1969-11-01,Coconut oil,357.0
+1969-12-01,Coconut oil,399.0
+1970-01-01,Coconut oil,406.0
+1970-02-01,Coconut oil,406.0
+1970-03-01,Coconut oil,406.0
+1970-04-01,Coconut oil,406.0
+1970-05-01,Coconut oil,399.0
+1970-06-01,Coconut oil,390.0
+1970-07-01,Coconut oil,390.0
+1970-08-01,Coconut oil,378.0
+1970-09-01,Coconut oil,381.0
+1970-10-01,Coconut oil,398.0
+1970-11-01,Coconut oil,402.0
+1970-12-01,Coconut oil,404.0
+1971-01-01,Coconut oil,410.0
+1971-02-01,Coconut oil,393.0
+1971-03-01,Coconut oil,402.0
+1971-04-01,Coconut oil,389.0
+1971-05-01,Coconut oil,359.0
+1971-06-01,Coconut oil,354.0
+1971-07-01,Coconut oil,351.0
+1971-08-01,Coconut oil,355.0
+1971-09-01,Coconut oil,357.0
+1971-10-01,Coconut oil,358.0
+1971-11-01,Coconut oil,358.0
+1971-12-01,Coconut oil,300.0
+1972-01-01,Coconut oil,300.0
+1972-02-01,Coconut oil,250.0
+1972-03-01,Coconut oil,210.0
+1972-04-01,Coconut oil,200.0
+1972-05-01,Coconut oil,220.0
+1972-06-01,Coconut oil,248.0
+1972-07-01,Coconut oil,222.0
+1972-08-01,Coconut oil,217.0
+1972-09-01,Coconut oil,226.0
+1972-10-01,Coconut oil,232.0
+1972-11-01,Coconut oil,235.0
+1972-12-01,Coconut oil,248.0
+1973-01-01,Coconut oil,231.0
+1973-02-01,Coconut oil,299.0
+1973-03-01,Coconut oil,315.0
+1973-04-01,Coconut oil,360.0
+1973-05-01,Coconut oil,416.0
+1973-06-01,Coconut oil,457.0
+1973-07-01,Coconut oil,552.0
+1973-08-01,Coconut oil,573.0
+1973-09-01,Coconut oil,550.0
+1973-10-01,Coconut oil,617.0
+1973-11-01,Coconut oil,718.0
+1973-12-01,Coconut oil,1068.0
+1974-01-01,Coconut oil,1191.0
+1974-02-01,Coconut oil,1160.0
+1974-03-01,Coconut oil,1266.0
+1974-04-01,Coconut oil,1150.0
+1974-05-01,Coconut oil,996.0
+1974-06-01,Coconut oil,1039.0
+1974-07-01,Coconut oil,1007.0
+1974-08-01,Coconut oil,1053.0
+1974-09-01,Coconut oil,826.0
+1974-10-01,Coconut oil,875.0
+1974-11-01,Coconut oil,748.0
+1974-12-01,Coconut oil,660.0
+1975-01-01,Coconut oil,548.0
+1975-02-01,Coconut oil,467.0
+1975-03-01,Coconut oil,450.0
+1975-04-01,Coconut oil,428.0
+1975-05-01,Coconut oil,355.0
+1975-06-01,Coconut oil,333.0
+1975-07-01,Coconut oil,372.0
+1975-08-01,Coconut oil,388.0
+1975-09-01,Coconut oil,368.0
+1975-10-01,Coconut oil,347.0
+1975-11-01,Coconut oil,327.0
+1975-12-01,Coconut oil,339.0
+1976-01-01,Coconut oil,332.0
+1976-02-01,Coconut oil,336.0
+1976-03-01,Coconut oil,349.0
+1976-04-01,Coconut oil,347.0
+1976-05-01,Coconut oil,355.0
+1976-06-01,Coconut oil,380.0
+1976-07-01,Coconut oil,455.0
+1976-08-01,Coconut oil,451.0
+1976-09-01,Coconut oil,484.0
+1976-10-01,Coconut oil,481.0
+1976-11-01,Coconut oil,499.0
+1976-12-01,Coconut oil,553.0
+1977-01-01,Coconut oil,546.0
+1977-02-01,Coconut oil,576.0
+1977-03-01,Coconut oil,735.0
+1977-04-01,Coconut oil,793.0
+1977-05-01,Coconut oil,718.0
+1977-06-01,Coconut oil,620.0
+1977-07-01,Coconut oil,513.0
+1977-08-01,Coconut oil,451.0
+1977-09-01,Coconut oil,463.0
+1977-10-01,Coconut oil,479.0
+1977-11-01,Coconut oil,505.0
+1977-12-01,Coconut oil,539.0
+1978-01-01,Coconut oil,541.0
+1978-02-01,Coconut oil,561.0
+1978-03-01,Coconut oil,650.0
+1978-04-01,Coconut oil,600.0
+1978-05-01,Coconut oil,596.0
+1978-06-01,Coconut oil,646.0
+1978-07-01,Coconut oil,644.0
+1978-08-01,Coconut oil,657.0
+1978-09-01,Coconut oil,778.0
+1978-10-01,Coconut oil,805.0
+1978-11-01,Coconut oil,835.0
+1978-12-01,Coconut oil,886.0
+1979-01-01,Coconut oil,966.0
+1979-02-01,Coconut oil,981.0
+1979-03-01,Coconut oil,986.0
+1979-04-01,Coconut oil,1062.0
+1979-05-01,Coconut oil,1056.0
+1979-06-01,Coconut oil,1062.0
+1979-07-01,Coconut oil,1095.0
+1979-08-01,Coconut oil,1002.0
+1979-09-01,Coconut oil,905.0
+1979-10-01,Coconut oil,907.0
+1979-11-01,Coconut oil,907.0
+1979-12-01,Coconut oil,885.0
+1980-01-01,Coconut oil,885.0
+1980-02-01,Coconut oil,840.0
+1980-03-01,Coconut oil,760.0
+1980-04-01,Coconut oil,660.0
+1980-05-01,Coconut oil,618.0
+1980-06-01,Coconut oil,630.0
+1980-07-01,Coconut oil,648.0
+1980-08-01,Coconut oil,620.0
+1980-09-01,Coconut oil,590.0
+1980-10-01,Coconut oil,580.0
+1980-11-01,Coconut oil,650.0
+1980-12-01,Coconut oil,605.0
+1981-01-01,Coconut oil,613.0
+1981-02-01,Coconut oil,603.0
+1981-03-01,Coconut oil,574.0
+1981-04-01,Coconut oil,552.0
+1981-05-01,Coconut oil,563.0
+1981-06-01,Coconut oil,570.0
+1981-07-01,Coconut oil,585.0
+1981-08-01,Coconut oil,565.0
+1981-09-01,Coconut oil,535.0
+1981-10-01,Coconut oil,564.0
+1981-11-01,Coconut oil,570.0
+1981-12-01,Coconut oil,545.0
+1982-01-01,Coconut oil,536.0
+1982-02-01,Coconut oil,526.0
+1982-03-01,Coconut oil,480.0
+1982-04-01,Coconut oil,502.0
+1982-05-01,Coconut oil,493.0
+1982-06-01,Coconut oil,497.0
+1982-07-01,Coconut oil,465.0
+1982-08-01,Coconut oil,412.0
+1982-09-01,Coconut oil,411.0
+1982-10-01,Coconut oil,406.0
+1982-11-01,Coconut oil,416.0
+1982-12-01,Coconut oil,429.0
+1983-01-01,Coconut oil,435.0
+1983-02-01,Coconut oil,451.0
+1983-03-01,Coconut oil,482.0
+1983-04-01,Coconut oil,576.0
+1983-05-01,Coconut oil,622.0
+1983-06-01,Coconut oil,694.0
+1983-07-01,Coconut oil,846.0
+1983-08-01,Coconut oil,985.0
+1983-09-01,Coconut oil,954.0
+1983-10-01,Coconut oil,860.0
+1983-11-01,Coconut oil,884.0
+1983-12-01,Coconut oil,969.0
+1984-01-01,Coconut oil,1069.0
+1984-02-01,Coconut oil,1158.0
+1984-03-01,Coconut oil,1123.0
+1984-04-01,Coconut oil,1150.0
+1984-05-01,Coconut oil,1314.0
+1984-06-01,Coconut oil,1431.0
+1984-07-01,Coconut oil,1273.0
+1984-08-01,Coconut oil,1079.0
+1984-09-01,Coconut oil,1170.0
+1984-10-01,Coconut oil,1175.0
+1984-11-01,Coconut oil,993.0
+1984-12-01,Coconut oil,920.0
+1985-01-01,Coconut oil,856.0
+1985-02-01,Coconut oil,756.0
+1985-03-01,Coconut oil,843.0
+1985-04-01,Coconut oil,769.0
+1985-05-01,Coconut oil,662.0
+1985-06-01,Coconut oil,575.0
+1985-07-01,Coconut oil,520.0
+1985-08-01,Coconut oil,456.0
+1985-09-01,Coconut oil,427.0
+1985-10-01,Coconut oil,430.0
+1985-11-01,Coconut oil,393.0
+1985-12-01,Coconut oil,395.0
+1986-01-01,Coconut oil,380.0
+1986-02-01,Coconut oil,318.0
+1986-03-01,Coconut oil,293.0
+1986-04-01,Coconut oil,266.0
+1986-05-01,Coconut oil,233.0
+1986-06-01,Coconut oil,254.0
+1986-07-01,Coconut oil,229.0
+1986-08-01,Coconut oil,211.0
+1986-09-01,Coconut oil,240.0
+1986-10-01,Coconut oil,341.0
+1986-11-01,Coconut oil,388.0
+1986-12-01,Coconut oil,405.0
+1987-01-01,Coconut oil,425.0
+1987-02-01,Coconut oil,403.0
+1987-03-01,Coconut oil,344.0
+1987-04-01,Coconut oil,389.0
+1987-05-01,Coconut oil,405.0
+1987-06-01,Coconut oil,451.0
+1987-07-01,Coconut oil,443.0
+1987-08-01,Coconut oil,479.0
+1987-09-01,Coconut oil,480.0
+1987-10-01,Coconut oil,482.0
+1987-11-01,Coconut oil,477.0
+1987-12-01,Coconut oil,529.0
+1988-01-01,Coconut oil,566.0
+1988-02-01,Coconut oil,530.0
+1988-03-01,Coconut oil,516.0
+1988-04-01,Coconut oil,509.0
+1988-05-01,Coconut oil,533.0
+1988-06-01,Coconut oil,614.0
+1988-07-01,Coconut oil,666.0
+1988-08-01,Coconut oil,576.0
+1988-09-01,Coconut oil,567.0
+1988-10-01,Coconut oil,564.0
+1988-11-01,Coconut oil,570.0
+1988-12-01,Coconut oil,567.0
+1989-01-01,Coconut oil,537.0
+1989-02-01,Coconut oil,538.0
+1989-03-01,Coconut oil,545.0
+1989-04-01,Coconut oil,549.0
+1989-05-01,Coconut oil,589.0
+1989-06-01,Coconut oil,559.0
+1989-07-01,Coconut oil,540.0
+1989-08-01,Coconut oil,481.0
+1989-09-01,Coconut oil,503.0
+1989-10-01,Coconut oil,480.0
+1989-11-01,Coconut oil,456.0
+1989-12-01,Coconut oil,425.0
+1990-01-01,Coconut oil,433.0
+1990-02-01,Coconut oil,393.0
+1990-03-01,Coconut oil,372.0
+1990-04-01,Coconut oil,343.0
+1990-05-01,Coconut oil,353.0
+1990-06-01,Coconut oil,317.0
+1990-07-01,Coconut oil,297.0
+1990-08-01,Coconut oil,294.0
+1990-09-01,Coconut oil,284.0
+1990-10-01,Coconut oil,284.0
+1990-11-01,Coconut oil,343.0
+1990-12-01,Coconut oil,325.0
+1991-01-01,Coconut oil,340.0
+1991-02-01,Coconut oil,330.0
+1991-03-01,Coconut oil,343.0
+1991-04-01,Coconut oil,323.0
+1991-05-01,Coconut oil,335.0
+1991-06-01,Coconut oil,369.0
+1991-07-01,Coconut oil,465.0
+1991-08-01,Coconut oil,459.0
+1991-09-01,Coconut oil,455.0
+1991-10-01,Coconut oil,546.0
+1991-11-01,Coconut oil,595.0
+1991-12-01,Coconut oil,636.0
+1992-01-01,Coconut oil,738.0
+1992-02-01,Coconut oil,702.0
+1992-03-01,Coconut oil,644.0
+1992-04-01,Coconut oil,647.0
+1992-05-01,Coconut oil,638.0
+1992-06-01,Coconut oil,589.0
+1992-07-01,Coconut oil,528.0
+1992-08-01,Coconut oil,494.0
+1992-09-01,Coconut oil,501.0
+1992-10-01,Coconut oil,493.0
+1992-11-01,Coconut oil,496.0
+1992-12-01,Coconut oil,461.0
+1993-01-01,Coconut oil,444.0
+1993-02-01,Coconut oil,439.0
+1993-03-01,Coconut oil,427.0
+1993-04-01,Coconut oil,402.0
+1993-05-01,Coconut oil,418.0
+1993-06-01,Coconut oil,436.0
+1993-07-01,Coconut oil,460.0
+1993-08-01,Coconut oil,455.0
+1993-09-01,Coconut oil,424.0
+1993-10-01,Coconut oil,419.0
+1993-11-01,Coconut oil,464.0
+1993-12-01,Coconut oil,615.0
+1994-01-01,Coconut oil,595.0
+1994-02-01,Coconut oil,573.0
+1994-03-01,Coconut oil,539.0
+1994-04-01,Coconut oil,560.0
+1994-05-01,Coconut oil,599.0
+1994-06-01,Coconut oil,608.0
+1994-07-01,Coconut oil,579.0
+1994-08-01,Coconut oil,596.0
+1994-09-01,Coconut oil,622.0
+1994-10-01,Coconut oil,621.0
+1994-11-01,Coconut oil,706.0
+1994-12-01,Coconut oil,692.0
+1995-01-01,Coconut oil,622.0
+1995-02-01,Coconut oil,636.0
+1995-03-01,Coconut oil,632.0
+1995-04-01,Coconut oil,619.0
+1995-05-01,Coconut oil,616.0
+1995-06-01,Coconut oil,668.0
+1995-07-01,Coconut oil,693.0
+1995-08-01,Coconut oil,686.0
+1995-09-01,Coconut oil,677.0
+1995-10-01,Coconut oil,718.0
+1995-11-01,Coconut oil,750.0
+1995-12-01,Coconut oil,718.0
+1996-01-01,Coconut oil,711.0
+1996-02-01,Coconut oil,738.0
+1996-03-01,Coconut oil,723.0
+1996-04-01,Coconut oil,756.0
+1996-05-01,Coconut oil,778.0
+1996-06-01,Coconut oil,816.0
+1996-07-01,Coconut oil,775.0
+1996-08-01,Coconut oil,742.0
+1996-09-01,Coconut oil,721.0
+1996-10-01,Coconut oil,722.0
+1996-11-01,Coconut oil,760.0
+1996-12-01,Coconut oil,777.0
+1997-01-01,Coconut oil,768.0
+1997-02-01,Coconut oil,768.0
+1997-03-01,Coconut oil,737.0
+1997-04-01,Coconut oil,710.0
+1997-05-01,Coconut oil,654.0
+1997-06-01,Coconut oil,637.0
+1997-07-01,Coconut oil,597.0
+1997-08-01,Coconut oil,567.0
+1997-09-01,Coconut oil,615.0
+1997-10-01,Coconut oil,627.0
+1997-11-01,Coconut oil,616.0
+1997-12-01,Coconut oil,586.0
+1998-01-01,Coconut oil,558.0
+1998-02-01,Coconut oil,559.0
+1998-03-01,Coconut oil,578.0
+1998-04-01,Coconut oil,618.0
+1998-05-01,Coconut oil,723.0
+1998-06-01,Coconut oil,652.0
+1998-07-01,Coconut oil,667.0
+1998-08-01,Coconut oil,667.0
+1998-09-01,Coconut oil,652.0
+1998-10-01,Coconut oil,695.0
+1998-11-01,Coconut oil,752.0
+1998-12-01,Coconut oil,774.0
+1999-01-01,Coconut oil,763.0
+1999-02-01,Coconut oil,745.0
+1999-03-01,Coconut oil,700.0
+1999-04-01,Coconut oil,827.0
+1999-05-01,Coconut oil,874.0
+1999-06-01,Coconut oil,796.0
+1999-07-01,Coconut oil,656.0
+1999-08-01,Coconut oil,684.0
+1999-09-01,Coconut oil,704.0
+1999-10-01,Coconut oil,690.0
+1999-11-01,Coconut oil,703.0
+1999-12-01,Coconut oil,703.0
+2000-01-01,Coconut oil,654.0
+2000-02-01,Coconut oil,591.0
+2000-03-01,Coconut oil,552.0
+2000-04-01,Coconut oil,550.0
+2000-05-01,Coconut oil,481.0
+2000-06-01,Coconut oil,437.0
+2000-07-01,Coconut oil,400.0
+2000-08-01,Coconut oil,371.0
+2000-09-01,Coconut oil,332.0
+2000-10-01,Coconut oil,340.0
+2000-11-01,Coconut oil,367.0
+2000-12-01,Coconut oil,329.0
+2001-01-01,Coconut oil,319.0
+2001-02-01,Coconut oil,285.0
+2001-03-01,Coconut oil,289.0
+2001-04-01,Coconut oil,293.0
+2001-05-01,Coconut oil,295.0
+2001-06-01,Coconut oil,317.0
+2001-07-01,Coconut oil,358.0
+2001-08-01,Coconut oil,363.0
+2001-09-01,Coconut oil,322.0
+2001-10-01,Coconut oil,307.0
+2001-11-01,Coconut oil,330.0
+2001-12-01,Coconut oil,339.0
+2002-01-01,Coconut oil,362.0
+2002-02-01,Coconut oil,376.0
+2002-03-01,Coconut oil,366.0
+2002-04-01,Coconut oil,411.0
+2002-05-01,Coconut oil,420.0
+2002-06-01,Coconut oil,446.0
+2002-07-01,Coconut oil,445.0
+2002-08-01,Coconut oil,443.0
+2002-09-01,Coconut oil,410.0
+2002-10-01,Coconut oil,434.0
+2002-11-01,Coconut oil,457.0
+2002-12-01,Coconut oil,482.0
+2003-01-01,Coconut oil,494.0
+2003-02-01,Coconut oil,477.0
+2003-03-01,Coconut oil,441.0
+2003-04-01,Coconut oil,421.0
+2003-05-01,Coconut oil,440.0
+2003-06-01,Coconut oil,459.0
+2003-07-01,Coconut oil,439.0
+2003-08-01,Coconut oil,421.0
+2003-09-01,Coconut oil,431.0
+2003-10-01,Coconut oil,487.0
+2003-11-01,Coconut oil,515.0
+2003-12-01,Coconut oil,583.0
+2004-01-01,Coconut oil,584.0
+2004-02-01,Coconut oil,642.0
+2004-03-01,Coconut oil,685.0
+2004-04-01,Coconut oil,736.0
+2004-05-01,Coconut oil,716.0
+2004-06-01,Coconut oil,658.0
+2004-07-01,Coconut oil,669.0
+2004-08-01,Coconut oil,627.0
+2004-09-01,Coconut oil,657.0
+2004-10-01,Coconut oil,642.0
+2004-11-01,Coconut oil,659.0
+2004-12-01,Coconut oil,654.0
+2005-01-01,Coconut oil,646.0
+2005-02-01,Coconut oil,646.0
+2005-03-01,Coconut oil,710.0
+2005-04-01,Coconut oil,679.0
+2005-05-01,Coconut oil,647.0
+2005-06-01,Coconut oil,639.0
+2005-07-01,Coconut oil,606.0
+2005-08-01,Coconut oil,550.0
+2005-09-01,Coconut oil,559.0
+2005-10-01,Coconut oil,587.0
+2005-11-01,Coconut oil,582.0
+2005-12-01,Coconut oil,553.0
+2006-01-01,Coconut oil,569.0
+2006-02-01,Coconut oil,591.0
+2006-03-01,Coconut oil,575.0
+2006-04-01,Coconut oil,578.0
+2006-05-01,Coconut oil,583.0
+2006-06-01,Coconut oil,575.0
+2006-07-01,Coconut oil,583.0
+2006-08-01,Coconut oil,606.0
+2006-09-01,Coconut oil,609.0
+2006-10-01,Coconut oil,626.0
+2006-11-01,Coconut oil,656.0
+2006-12-01,Coconut oil,732.0
+2007-01-01,Coconut oil,731.0
+2007-02-01,Coconut oil,763.0
+2007-03-01,Coconut oil,769.0
+2007-04-01,Coconut oil,828.0
+2007-05-01,Coconut oil,894.0
+2007-06-01,Coconut oil,979.0
+2007-07-01,Coconut oil,929.0
+2007-08-01,Coconut oil,910.0
+2007-09-01,Coconut oil,930.0
+2007-10-01,Coconut oil,1010.0
+2007-11-01,Coconut oil,1131.0
+2007-12-01,Coconut oil,1153.0
+2008-01-01,Coconut oil,1285.0
+2008-02-01,Coconut oil,1382.0
+2008-03-01,Coconut oil,1471.0
+2008-04-01,Coconut oil,1443.0
+2008-05-01,Coconut oil,1502.0
+2008-06-01,Coconut oil,1551.0
+2008-07-01,Coconut oil,1436.0
+2008-08-01,Coconut oil,1193.0
+2008-09-01,Coconut oil,1110.0
+2008-10-01,Coconut oil,856.0
+2008-11-01,Coconut oil,719.0
+2008-12-01,Coconut oil,740.0
+2009-01-01,Coconut oil,734.0
+2009-02-01,Coconut oil,673.0
+2009-03-01,Coconut oil,625.0
+2009-04-01,Coconut oil,747.0
+2009-05-01,Coconut oil,843.0
+2009-06-01,Coconut oil,747.0
+2009-07-01,Coconut oil,685.0
+2009-08-01,Coconut oil,747.0
+2009-09-01,Coconut oil,701.0
+2009-10-01,Coconut oil,706.0
+2009-11-01,Coconut oil,729.0
+2009-12-01,Coconut oil,768.0
+2010-01-01,Coconut oil,784.0
+2010-02-01,Coconut oil,798.0
+2010-03-01,Coconut oil,921.0
+2010-04-01,Coconut oil,940.0
+2010-05-01,Coconut oil,932.0
+2010-06-01,Coconut oil,993.0
+2010-07-01,Coconut oil,1031.0
+2010-08-01,Coconut oil,1170.0
+2010-09-01,Coconut oil,1275.0
+2010-10-01,Coconut oil,1412.0
+2010-11-01,Coconut oil,1512.0
+2010-12-01,Coconut oil,1715.0
+2011-01-01,Coconut oil,2038.0
+2011-02-01,Coconut oil,2256.0
+2011-03-01,Coconut oil,1925.0
+2011-04-01,Coconut oil,2089.0
+2011-05-01,Coconut oil,2097.0
+2011-06-01,Coconut oil,1803.0
+2011-07-01,Coconut oil,1662.0
+2011-08-01,Coconut oil,1454.0
+2011-09-01,Coconut oil,1305.0
+2011-10-01,Coconut oil,1208.0
+2011-11-01,Coconut oil,1479.0
+2011-12-01,Coconut oil,1445.0
+2012-01-01,Coconut oil,1451.0
+2012-02-01,Coconut oil,1411.0
+2012-03-01,Coconut oil,1338.0
+2012-04-01,Coconut oil,1348.0
+2012-05-01,Coconut oil,1155.0
+2012-06-01,Coconut oil,1058.0
+2012-07-01,Coconut oil,1070.0
+2012-08-01,Coconut oil,1001.0
+2012-09-01,Coconut oil,967.0
+2012-10-01,Coconut oil,898.0
+2012-11-01,Coconut oil,848.0
+2012-12-01,Coconut oil,785.0
+2013-01-01,Coconut oil,829.0
+2013-02-01,Coconut oil,853.0
+2013-03-01,Coconut oil,819.0
+2013-04-01,Coconut oil,791.0
+2013-05-01,Coconut oil,823.0
+2013-06-01,Coconut oil,891.0
+2013-07-01,Coconut oil,860.0
+2013-08-01,Coconut oil,893.0
+2013-09-01,Coconut oil,985.0
+2013-10-01,Coconut oil,986.0
+2013-11-01,Coconut oil,1275.0
+2013-12-01,Coconut oil,1270.0
+2014-01-01,Coconut oil,1269.0
+2014-02-01,Coconut oil,1364.0
+2014-03-01,Coconut oil,1389.0
+2014-04-01,Coconut oil,1356.0
+2014-05-01,Coconut oil,1413.0
+2014-06-01,Coconut oil,1393.0
+2014-07-01,Coconut oil,1255.0
+2014-08-01,Coconut oil,1188.0
+2014-09-01,Coconut oil,1193.0
+2014-10-01,Coconut oil,1149.0
+2014-11-01,Coconut oil,1192.0
+2014-12-01,Coconut oil,1212.0
+2015-01-01,Coconut oil,1146.0
+2015-02-01,Coconut oil,1161.0
+2015-03-01,Coconut oil,1091.0
+2015-04-01,Coconut oil,1078.0
+2015-05-01,Coconut oil,1132.0
+2015-06-01,Coconut oil,1124.0
+2015-07-01,Coconut oil,1103.0
+2015-08-01,Coconut oil,1032.0
+2015-09-01,Coconut oil,1052.0
+2015-10-01,Coconut oil,1104.0
+2015-11-01,Coconut oil,1071.0
+2015-12-01,Coconut oil,1150.0
+2016-01-01,Coconut oil,1152.0
+2016-02-01,Coconut oil,1219.0
+2016-03-01,Coconut oil,1440.0
+2016-04-01,Coconut oil,1581.0
+2016-05-01,Coconut oil,1440.0
+2016-06-01,Coconut oil,1548.0
+2016-07-01,Coconut oil,1515.0
+2016-08-01,Coconut oil,1575.0
+2016-09-01,Coconut oil,1557.0
+2016-10-01,Coconut oil,1474.0
+2016-11-01,Coconut oil,1553.0
+2016-12-01,Coconut oil,1727.0
+2017-01-01,Coconut oil,1819.0
+2017-02-01,Coconut oil,1688.0
+2017-03-01,Coconut oil,1542.0
+2017-04-01,Coconut oil,1590.0
+2017-05-01,Coconut oil,1719.0
+2017-06-01,Coconut oil,1870.0
+2017-07-01,Coconut oil,1644.0
+2017-08-01,Coconut oil,1845.0
+2017-09-01,Coconut oil,1601.0
+2017-10-01,Coconut oil,1485.0
+2017-11-01,Coconut oil,1554.0
+2017-12-01,Coconut oil,1451.0
+2018-01-01,Coconut oil,1394.0
+2018-02-01,Coconut oil,1244.0
+2018-03-01,Coconut oil,1119.0
+2018-04-01,Coconut oil,1131.0
+2018-05-01,Coconut oil,1028.0
+2018-06-01,Coconut oil,931.0
+2018-07-01,Coconut oil,916.0
+2018-08-01,Coconut oil,915.0
+2018-09-01,Coconut oil,897.0
+2018-10-01,Coconut oil,830.0
+2018-11-01,Coconut oil,759.0
+2018-12-01,Coconut oil,796.0
+2019-01-01,Coconut oil,773.0
+2019-02-01,Coconut oil,710.0
+2019-03-01,Coconut oil,679.0
+2019-04-01,Coconut oil,669.0
+2019-05-01,Coconut oil,661.0
+2019-06-01,Coconut oil,636.0
+2019-07-01,Coconut oil,657.0
+2019-08-01,Coconut oil,719.0
+2019-09-01,Coconut oil,724.0
+2019-10-01,Coconut oil,720.0
+2019-11-01,Coconut oil,849.0
+2019-12-01,Coconut oil,1031.0
+2020-01-01,Coconut oil,1004.0
+2020-02-01,Coconut oil,844.0
+2020-03-01,Coconut oil,838.0
+2020-04-01,Coconut oil,835.0
+2020-05-01,Coconut oil,832.0
+2020-06-01,Coconut oil,916.0
+2020-07-01,Coconut oil,888.0
+2020-08-01,Coconut oil,981.0
+2020-09-01,Coconut oil,1034.0
+2020-10-01,Coconut oil,1118.0
+2020-11-01,Coconut oil,1369.0
+2020-12-01,Coconut oil,1465.0
+2021-01-01,Coconut oil,1463.0
+2021-02-01,Coconut oil,1445.0
+2021-03-01,Coconut oil,1541.0
+2021-04-01,Coconut oil,1660.0
+2021-05-01,Coconut oil,1715.0
+2021-06-01,Coconut oil,1671.0
+2021-07-01,Coconut oil,1584.0
+2021-08-01,Coconut oil,1494.0
+2021-09-01,Coconut oil,1485.0
+2021-10-01,Coconut oil,1923.0
+2021-11-01,Coconut oil,1961.0
+2021-12-01,Coconut oil,1696.0
+2022-01-01,Coconut oil,2016.0
+2022-02-01,Coconut oil,2148.0
+2022-03-01,Coconut oil,2230.0
+2022-04-01,Coconut oil,2095.0
+2022-05-01,Coconut oil,1813.0
+2022-06-01,Coconut oil,1701.0
+2022-07-01,Coconut oil,1541.0
+2022-08-01,Coconut oil,1385.0
+2022-09-01,Coconut oil,1248.0
+2022-10-01,Coconut oil,1108.0
+2022-11-01,Coconut oil,1173.0
+2022-12-01,Coconut oil,1158.0
+2023-01-01,Coconut oil,1079.0
+2023-02-01,Coconut oil,1087.0
+2023-03-01,Coconut oil,1115.0
+2023-04-01,Coconut oil,1074.0
+2023-05-01,Coconut oil,1048.0
+2023-06-01,Coconut oil,1013.0
+2023-07-01,Coconut oil,1047.0
+2023-08-01,Coconut oil,1099.0
+2023-09-01,Coconut oil,1072.0
+2023-10-01,Coconut oil,1046.0
+2023-11-01,Coconut oil,1115.0
+2023-12-01,Coconut oil,1109.0
+2024-01-01,Coconut oil,1131.0
+2024-02-01,Coconut oil,1172.0
+2024-03-01,Coconut oil,1288.0
+2024-04-01,Coconut oil,1425.0
+2024-05-01,Coconut oil,1402.0
+2024-06-01,Coconut oil,1398.0
+2024-07-01,Coconut oil,1474.0
+2024-08-01,Coconut oil,1619.0
+2024-09-01,Coconut oil,1736.0
+2024-10-01,Coconut oil,1728.0
+2024-11-01,Coconut oil,1879.0
+2024-12-01,Coconut oil,1973.0
+2025-01-01,Coconut oil,1978.0
+2025-02-01,Coconut oil,1990.0
+2025-03-01,Coconut oil,2356.0
+2025-04-01,Coconut oil,2483.0
+2025-05-01,Coconut oil,2767.0
+2025-06-01,Coconut oil,2699.0
+2025-07-01,Coconut oil,2841.0
+2025-08-01,Coconut oil,2742.0
+2025-09-01,Coconut oil,2597.0
+2025-10-01,Coconut oil,2547.0
+2025-11-01,Coconut oil,2440.0
+2025-12-01,Coconut oil,2323.0
+2026-01-01,Coconut oil,2197.0
+2026-02-01,Coconut oil,2259.0
+2026-03-01,Coconut oil,2349.0
+2026-04-01,Coconut oil,2332.0
+2026-05-01,Coconut oil,2172.0
+2026-06-01,Coconut oil,1979.0
+2026-07-01,Coconut oil,1924.0
+2026-08-01,Coconut oil,1981.0
+2026-09-01,Coconut oil,2083.0
+1960-01-01,Palm oil,233.0
+1960-02-01,Palm oil,229.0
+1960-03-01,Palm oil,225.0
+1960-04-01,Palm oil,225.0
+1960-05-01,Palm oil,225.0
+1960-06-01,Palm oil,219.0
+1960-07-01,Palm oil,221.0
+1960-08-01,Palm oil,225.0
+1960-09-01,Palm oil,224.0
+1960-10-01,Palm oil,222.0
+1960-11-01,Palm oil,222.0
+1960-12-01,Palm oil,223.0
+1961-01-01,Palm oil,223.0
+1961-02-01,Palm oil,228.0
+1961-03-01,Palm oil,231.0
+1961-04-01,Palm oil,233.0
+1961-05-01,Palm oil,234.0
+1961-06-01,Palm oil,233.0
+1961-07-01,Palm oil,229.0
+1961-08-01,Palm oil,226.0
+1961-09-01,Palm oil,226.0
+1961-10-01,Palm oil,226.0
+1961-11-01,Palm oil,226.0
+1961-12-01,Palm oil,226.0
+1962-01-01,Palm oil,236.0
+1962-02-01,Palm oil,237.0
+1962-03-01,Palm oil,223.0
+1962-04-01,Palm oil,220.0
+1962-05-01,Palm oil,219.0
+1962-06-01,Palm oil,216.0
+1962-07-01,Palm oil,213.0
+1962-08-01,Palm oil,209.0
+1962-09-01,Palm oil,205.0
+1962-10-01,Palm oil,197.0
+1962-11-01,Palm oil,208.0
+1962-12-01,Palm oil,211.0
+1963-01-01,Palm oil,218.0
+1963-02-01,Palm oil,218.0
+1963-03-01,Palm oil,218.0
+1963-04-01,Palm oil,218.0
+1963-05-01,Palm oil,218.0
+1963-06-01,Palm oil,220.0
+1963-07-01,Palm oil,222.0
+1963-08-01,Palm oil,225.0
+1963-09-01,Palm oil,225.0
+1963-10-01,Palm oil,227.0
+1963-11-01,Palm oil,230.0
+1963-12-01,Palm oil,232.0
+1964-01-01,Palm oil,233.0
+1964-02-01,Palm oil,233.0
+1964-03-01,Palm oil,233.0
+1964-04-01,Palm oil,233.0
+1964-05-01,Palm oil,233.0
+1964-06-01,Palm oil,234.0
+1964-07-01,Palm oil,235.0
+1964-08-01,Palm oil,236.0
+1964-09-01,Palm oil,238.0
+1964-10-01,Palm oil,251.0
+1964-11-01,Palm oil,255.0
+1964-12-01,Palm oil,261.0
+1965-01-01,Palm oil,266.0
+1965-02-01,Palm oil,283.0
+1965-03-01,Palm oil,292.0
+1965-04-01,Palm oil,298.0
+1965-05-01,Palm oil,303.0
+1965-06-01,Palm oil,295.0
+1965-07-01,Palm oil,280.0
+1965-08-01,Palm oil,258.0
+1965-09-01,Palm oil,247.0
+1965-10-01,Palm oil,250.0
+1965-11-01,Palm oil,250.0
+1965-12-01,Palm oil,249.0
+1966-01-01,Palm oil,247.0
+1966-02-01,Palm oil,248.0
+1966-03-01,Palm oil,245.0
+1966-04-01,Palm oil,234.0
+1966-05-01,Palm oil,226.0
+1966-06-01,Palm oil,225.0
+1966-07-01,Palm oil,235.0
+1966-08-01,Palm oil,240.0
+1966-09-01,Palm oil,240.0
+1966-10-01,Palm oil,231.0
+1966-11-01,Palm oil,226.0
+1966-12-01,Palm oil,231.0
+1967-01-01,Palm oil,234.0
+1967-02-01,Palm oil,231.0
+1967-03-01,Palm oil,223.0
+1967-04-01,Palm oil,223.0
+1967-05-01,Palm oil,224.0
+1967-06-01,Palm oil,229.0
+1967-07-01,Palm oil,229.0
+1967-08-01,Palm oil,229.0
+1967-09-01,Palm oil,225.0
+1967-10-01,Palm oil,222.0
+1967-11-01,Palm oil,218.0
+1967-12-01,Palm oil,195.0
+1968-01-01,Palm oil,191.0
+1968-02-01,Palm oil,191.0
+1968-03-01,Palm oil,191.0
+1968-04-01,Palm oil,189.0
+1968-05-01,Palm oil,186.0
+1968-06-01,Palm oil,175.0
+1968-07-01,Palm oil,172.0
+1968-08-01,Palm oil,150.0
+1968-09-01,Palm oil,142.0
+1968-10-01,Palm oil,142.0
+1968-11-01,Palm oil,143.0
+1968-12-01,Palm oil,153.0
+1969-01-01,Palm oil,158.0
+1969-02-01,Palm oil,158.0
+1969-03-01,Palm oil,180.0
+1969-04-01,Palm oil,170.0
+1969-05-01,Palm oil,166.0
+1969-06-01,Palm oil,165.0
+1969-07-01,Palm oil,162.0
+1969-08-01,Palm oil,171.0
+1969-09-01,Palm oil,181.0
+1969-10-01,Palm oil,203.0
+1969-11-01,Palm oil,203.0
+1969-12-01,Palm oil,255.0
+1970-01-01,Palm oil,255.0
+1970-02-01,Palm oil,256.0
+1970-03-01,Palm oil,259.0
+1970-04-01,Palm oil,268.0
+1970-05-01,Palm oil,279.0
+1970-06-01,Palm oil,277.0
+1970-07-01,Palm oil,261.0
+1970-08-01,Palm oil,240.0
+1970-09-01,Palm oil,226.0
+1970-10-01,Palm oil,257.0
+1970-11-01,Palm oil,270.0
+1970-12-01,Palm oil,272.0
+1971-01-01,Palm oil,273.0
+1971-02-01,Palm oil,273.0
+1971-03-01,Palm oil,278.0
+1971-04-01,Palm oil,269.0
+1971-05-01,Palm oil,243.0
+1971-06-01,Palm oil,241.0
+1971-07-01,Palm oil,263.0
+1971-08-01,Palm oil,283.0
+1971-09-01,Palm oil,272.0
+1971-10-01,Palm oil,254.0
+1971-11-01,Palm oil,248.0
+1971-12-01,Palm oil,234.0
+1972-01-01,Palm oil,218.0
+1972-02-01,Palm oil,185.0
+1972-03-01,Palm oil,217.0
+1972-04-01,Palm oil,227.0
+1972-05-01,Palm oil,228.0
+1972-06-01,Palm oil,216.0
+1972-07-01,Palm oil,215.0
+1972-08-01,Palm oil,221.0
+1972-09-01,Palm oil,225.0
+1972-10-01,Palm oil,224.0
+1972-11-01,Palm oil,219.0
+1972-12-01,Palm oil,213.0
+1973-01-01,Palm oil,212.0
+1973-02-01,Palm oil,259.0
+1973-03-01,Palm oil,280.0
+1973-04-01,Palm oil,290.0
+1973-05-01,Palm oil,324.0
+1973-06-01,Palm oil,371.0
+1973-07-01,Palm oil,473.0
+1973-08-01,Palm oil,536.0
+1973-09-01,Palm oil,424.0
+1973-10-01,Palm oil,435.0
+1973-11-01,Palm oil,429.0
+1973-12-01,Palm oil,497.0
+1974-01-01,Palm oil,579.0
+1974-02-01,Palm oil,667.0
+1974-03-01,Palm oil,633.0
+1974-04-01,Palm oil,614.0
+1974-05-01,Palm oil,592.0
+1974-06-01,Palm oil,603.0
+1974-07-01,Palm oil,610.0
+1974-08-01,Palm oil,728.0
+1974-09-01,Palm oil,707.0
+1974-10-01,Palm oil,840.0
+1974-11-01,Palm oil,768.0
+1974-12-01,Palm oil,689.0
+1975-01-01,Palm oil,589.0
+1975-02-01,Palm oil,498.0
+1975-03-01,Palm oil,478.0
+1975-04-01,Palm oil,451.0
+1975-05-01,Palm oil,392.0
+1975-06-01,Palm oil,356.0
+1975-07-01,Palm oil,402.0
+1975-08-01,Palm oil,473.0
+1975-09-01,Palm oil,412.0
+1975-10-01,Palm oil,412.0
+1975-11-01,Palm oil,379.0
+1975-12-01,Palm oil,368.0
+1976-01-01,Palm oil,354.0
+1976-02-01,Palm oil,366.0
+1976-03-01,Palm oil,376.0
+1976-04-01,Palm oil,348.0
+1976-05-01,Palm oil,345.0
+1976-06-01,Palm oil,395.0
+1976-07-01,Palm oil,451.0
+1976-08-01,Palm oil,431.0
+1976-09-01,Palm oil,457.0
+1976-10-01,Palm oil,444.0
+1976-11-01,Palm oil,457.0
+1976-12-01,Palm oil,457.0
+1977-01-01,Palm oil,462.0
+1977-02-01,Palm oil,507.0
+1977-03-01,Palm oil,598.0
+1977-04-01,Palm oil,647.0
+1977-05-01,Palm oil,659.0
+1977-06-01,Palm oil,619.0
+1977-07-01,Palm oil,520.0
+1977-08-01,Palm oil,493.0
+1977-09-01,Palm oil,460.0
+1977-10-01,Palm oil,450.0
+1977-11-01,Palm oil,445.0
+1977-12-01,Palm oil,501.0
+1978-01-01,Palm oil,514.0
+1978-02-01,Palm oil,558.0
+1978-03-01,Palm oil,598.0
+1978-04-01,Palm oil,603.0
+1978-05-01,Palm oil,624.0
+1978-06-01,Palm oil,654.0
+1978-07-01,Palm oil,622.0
+1978-08-01,Palm oil,585.0
+1978-09-01,Palm oil,615.0
+1978-10-01,Palm oil,623.0
+1978-11-01,Palm oil,604.0
+1978-12-01,Palm oil,604.0
+1979-01-01,Palm oil,636.0
+1979-02-01,Palm oil,694.0
+1979-03-01,Palm oil,688.0
+1979-04-01,Palm oil,666.0
+1979-05-01,Palm oil,665.0
+1979-06-01,Palm oil,675.0
+1979-07-01,Palm oil,678.0
+1979-08-01,Palm oil,652.0
+1979-09-01,Palm oil,640.0
+1979-10-01,Palm oil,602.0
+1979-11-01,Palm oil,620.0
+1979-12-01,Palm oil,630.0
+1980-01-01,Palm oil,662.0
+1980-02-01,Palm oil,672.0
+1980-03-01,Palm oil,637.0
+1980-04-01,Palm oil,611.0
+1980-05-01,Palm oil,584.0
+1980-06-01,Palm oil,555.0
+1980-07-01,Palm oil,545.0
+1980-08-01,Palm oil,518.0
+1980-09-01,Palm oil,509.0
+1980-10-01,Palm oil,507.0
+1980-11-01,Palm oil,585.0
+1980-12-01,Palm oil,619.0
+1981-01-01,Palm oil,625.0
+1981-02-01,Palm oil,640.0
+1981-03-01,Palm oil,620.0
+1981-04-01,Palm oil,588.0
+1981-05-01,Palm oil,599.0
+1981-06-01,Palm oil,640.0
+1981-07-01,Palm oil,600.0
+1981-08-01,Palm oil,531.0
+1981-09-01,Palm oil,509.0
+1981-10-01,Palm oil,513.0
+1981-11-01,Palm oil,500.0
+1981-12-01,Palm oil,483.0
+1982-01-01,Palm oil,502.0
+1982-02-01,Palm oil,528.0
+1982-03-01,Palm oil,507.0
+1982-04-01,Palm oil,509.0
+1982-05-01,Palm oil,511.0
+1982-06-01,Palm oil,494.0
+1982-07-01,Palm oil,421.0
+1982-08-01,Palm oil,396.0
+1982-09-01,Palm oil,380.0
+1982-10-01,Palm oil,355.0
+1982-11-01,Palm oil,362.0
+1982-12-01,Palm oil,376.0
+1983-01-01,Palm oil,372.0
+1983-02-01,Palm oil,367.0
+1983-03-01,Palm oil,378.0
+1983-04-01,Palm oil,419.0
+1983-05-01,Palm oil,432.0
+1983-06-01,Palm oil,394.0
+1983-07-01,Palm oil,425.0
+1983-08-01,Palm oil,559.0
+1983-09-01,Palm oil,645.0
+1983-10-01,Palm oil,671.0
+1983-11-01,Palm oil,661.0
+1983-12-01,Palm oil,695.0
+1984-01-01,Palm oil,875.0
+1984-02-01,Palm oil,875.0
+1984-03-01,Palm oil,845.0
+1984-04-01,Palm oil,841.0
+1984-05-01,Palm oil,951.0
+1984-06-01,Palm oil,783.0
+1984-07-01,Palm oil,580.0
+1984-08-01,Palm oil,562.0
+1984-09-01,Palm oil,611.0
+1984-10-01,Palm oil,615.0
+1984-11-01,Palm oil,616.0
+1984-12-01,Palm oil,592.0
+1985-01-01,Palm oil,583.0
+1985-02-01,Palm oil,595.0
+1985-03-01,Palm oil,651.0
+1985-04-01,Palm oil,653.0
+1985-05-01,Palm oil,610.0
+1985-06-01,Palm oil,556.0
+1985-07-01,Palm oil,487.0
+1985-08-01,Palm oil,404.0
+1985-09-01,Palm oil,360.0
+1985-10-01,Palm oil,356.0
+1985-11-01,Palm oil,362.0
+1985-12-01,Palm oil,390.0
+1986-01-01,Palm oil,342.0
+1986-02-01,Palm oil,283.0
+1986-03-01,Palm oil,243.0
+1986-04-01,Palm oil,242.0
+1986-05-01,Palm oil,238.0
+1986-06-01,Palm oil,243.0
+1986-07-01,Palm oil,221.0
+1986-08-01,Palm oil,197.0
+1986-09-01,Palm oil,207.0
+1986-10-01,Palm oil,272.0
+1986-11-01,Palm oil,303.0
+1986-12-01,Palm oil,293.0
+1987-01-01,Palm oil,350.0
+1987-02-01,Palm oil,330.0
+1987-03-01,Palm oil,313.0
+1987-04-01,Palm oil,339.0
+1987-05-01,Palm oil,341.0
+1987-06-01,Palm oil,342.0
+1987-07-01,Palm oil,300.0
+1987-08-01,Palm oil,308.0
+1987-09-01,Palm oil,335.0
+1987-10-01,Palm oil,353.0
+1987-11-01,Palm oil,368.0
+1987-12-01,Palm oil,432.0
+1988-01-01,Palm oil,486.0
+1988-02-01,Palm oil,403.0
+1988-03-01,Palm oil,381.0
+1988-04-01,Palm oil,403.0
+1988-05-01,Palm oil,422.0
+1988-06-01,Palm oil,496.0
+1988-07-01,Palm oil,517.0
+1988-08-01,Palm oil,450.0
+1988-09-01,Palm oil,428.0
+1988-10-01,Palm oil,431.0
+1988-11-01,Palm oil,418.0
+1988-12-01,Palm oil,411.0
+1989-01-01,Palm oil,383.0
+1989-02-01,Palm oil,401.0
+1989-03-01,Palm oil,399.0
+1989-04-01,Palm oil,391.0
+1989-05-01,Palm oil,406.0
+1989-06-01,Palm oil,373.0
+1989-07-01,Palm oil,331.0
+1989-08-01,Palm oil,309.0
+1989-09-01,Palm oil,323.0
+1989-10-01,Palm oil,321.0
+1989-11-01,Palm oil,301.0
+1989-12-01,Palm oil,267.0
+1990-01-01,Palm oil,279.0
+1990-02-01,Palm oil,271.0
+1990-03-01,Palm oil,286.0
+1990-04-01,Palm oil,267.0
+1990-05-01,Palm oil,281.0
+1990-06-01,Palm oil,272.0
+1990-07-01,Palm oil,279.0
+1990-08-01,Palm oil,291.0
+1990-09-01,Palm oil,284.0
+1990-10-01,Palm oil,290.0
+1990-11-01,Palm oil,331.0
+1990-12-01,Palm oil,346.0
+1991-01-01,Palm oil,349.0
+1991-02-01,Palm oil,338.0
+1991-03-01,Palm oil,348.0
+1991-04-01,Palm oil,319.0
+1991-05-01,Palm oil,318.0
+1991-06-01,Palm oil,311.0
+1991-07-01,Palm oil,341.0
+1991-08-01,Palm oil,338.0
+1991-09-01,Palm oil,323.0
+1991-10-01,Palm oil,345.0
+1991-11-01,Palm oil,362.0
+1991-12-01,Palm oil,376.0
+1992-01-01,Palm oil,383.0
+1992-02-01,Palm oil,382.0
+1992-03-01,Palm oil,396.0
+1992-04-01,Palm oil,402.0
+1992-05-01,Palm oil,390.0
+1992-06-01,Palm oil,404.0
+1992-07-01,Palm oil,382.0
+1992-08-01,Palm oil,382.0
+1992-09-01,Palm oil,391.0
+1992-10-01,Palm oil,396.0
+1992-11-01,Palm oil,413.0
+1992-12-01,Palm oil,401.0
+1993-01-01,Palm oil,410.0
+1993-02-01,Palm oil,425.0
+1993-03-01,Palm oil,408.0
+1993-04-01,Palm oil,392.0
+1993-05-01,Palm oil,371.0
+1993-06-01,Palm oil,356.0
+1993-07-01,Palm oil,362.0
+1993-08-01,Palm oil,356.0
+1993-09-01,Palm oil,352.0
+1993-10-01,Palm oil,333.0
+1993-11-01,Palm oil,357.0
+1993-12-01,Palm oil,411.0
+1994-01-01,Palm oil,404.0
+1994-02-01,Palm oil,387.0
+1994-03-01,Palm oil,395.0
+1994-04-01,Palm oil,434.0
+1994-05-01,Palm oil,488.0
+1994-06-01,Palm oil,508.0
+1994-07-01,Palm oil,494.0
+1994-08-01,Palm oil,575.0
+1994-09-01,Palm oil,614.0
+1994-10-01,Palm oil,616.0
+1994-11-01,Palm oil,707.0
+1994-12-01,Palm oil,719.0
+1995-01-01,Palm oil,655.0
+1995-02-01,Palm oil,661.0
+1995-03-01,Palm oil,687.0
+1995-04-01,Palm oil,625.0
+1995-05-01,Palm oil,611.0
+1995-06-01,Palm oil,631.0
+1995-07-01,Palm oil,655.0
+1995-08-01,Palm oil,616.0
+1995-09-01,Palm oil,586.0
+1995-10-01,Palm oil,615.0
+1995-11-01,Palm oil,607.0
+1995-12-01,Palm oil,590.0
+1996-01-01,Palm oil,535.0
+1996-02-01,Palm oil,518.0
+1996-03-01,Palm oil,519.0
+1996-04-01,Palm oil,562.0
+1996-05-01,Palm oil,552.0
+1996-06-01,Palm oil,508.0
+1996-07-01,Palm oil,476.0
+1996-08-01,Palm oil,513.0
+1996-09-01,Palm oil,545.0
+1996-10-01,Palm oil,532.0
+1996-11-01,Palm oil,550.0
+1996-12-01,Palm oil,561.0
+1997-01-01,Palm oil,567.0
+1997-02-01,Palm oil,580.0
+1997-03-01,Palm oil,559.0
+1997-04-01,Palm oil,562.0
+1997-05-01,Palm oil,553.0
+1997-06-01,Palm oil,533.0
+1997-07-01,Palm oil,498.0
+1997-08-01,Palm oil,504.0
+1997-09-01,Palm oil,525.0
+1997-10-01,Palm oil,547.0
+1997-11-01,Palm oil,556.0
+1997-12-01,Palm oil,566.0
+1998-01-01,Palm oil,621.0
+1998-02-01,Palm oil,659.0
+1998-03-01,Palm oil,671.0
+1998-04-01,Palm oil,688.0
+1998-05-01,Palm oil,705.0
+1998-06-01,Palm oil,633.0
+1998-07-01,Palm oil,661.0
+1998-08-01,Palm oil,674.0
+1998-09-01,Palm oil,703.0
+1998-10-01,Palm oil,694.0
+1998-11-01,Palm oil,681.0
+1998-12-01,Palm oil,663.0
+1999-01-01,Palm oil,632.0
+1999-02-01,Palm oil,561.0
+1999-03-01,Palm oil,497.0
+1999-04-01,Palm oil,509.0
+1999-05-01,Palm oil,475.0
+1999-06-01,Palm oil,392.0
+1999-07-01,Palm oil,319.0
+1999-08-01,Palm oil,354.0
+1999-09-01,Palm oil,388.0
+1999-10-01,Palm oil,381.0
+1999-11-01,Palm oil,370.0
+1999-12-01,Palm oil,354.0
+2000-01-01,Palm oil,348.0
+2000-02-01,Palm oil,332.0
+2000-03-01,Palm oil,349.0
+2000-04-01,Palm oil,372.0
+2000-05-01,Palm oil,324.0
+2000-06-01,Palm oil,315.0
+2000-07-01,Palm oil,312.0
+2000-08-01,Palm oil,306.0
+2000-09-01,Palm oil,288.0
+2000-10-01,Palm oil,255.0
+2000-11-01,Palm oil,257.0
+2000-12-01,Palm oil,265.0
+2001-01-01,Palm oil,254.0
+2001-02-01,Palm oil,240.0
+2001-03-01,Palm oil,254.0
+2001-04-01,Palm oil,251.0
+2001-05-01,Palm oil,234.0
+2001-06-01,Palm oil,255.0
+2001-07-01,Palm oil,330.0
+2001-08-01,Palm oil,362.0
+2001-09-01,Palm oil,310.0
+2001-10-01,Palm oil,277.0
+2001-11-01,Palm oil,323.0
+2001-12-01,Palm oil,360.0
+2002-01-01,Palm oil,374.0
+2002-02-01,Palm oil,353.0
+2002-03-01,Palm oil,359.0
+2002-04-01,Palm oil,360.0
+2002-05-01,Palm oil,385.0
+2002-06-01,Palm oil,426.0
+2002-07-01,Palm oil,422.0
+2002-08-01,Palm oil,446.0
+2002-09-01,Palm oil,425.0
+2002-10-01,Palm oil,427.0
+2002-11-01,Palm oil,465.0
+2002-12-01,Palm oil,489.0
+2003-01-01,Palm oil,486.0
+2003-02-01,Palm oil,477.0
+2003-03-01,Palm oil,454.0
+2003-04-01,Palm oil,443.0
+2003-05-01,Palm oil,454.0
+2003-06-01,Palm oil,466.0
+2003-07-01,Palm oil,458.0
+2003-08-01,Palm oil,439.0
+2003-09-01,Palm oil,441.0
+2003-10-01,Palm oil,515.0
+2003-11-01,Palm oil,548.0
+2003-12-01,Palm oil,540.0
+2004-01-01,Palm oil,527.0
+2004-02-01,Palm oil,564.0
+2004-03-01,Palm oil,584.0
+2004-04-01,Palm oil,575.0
+2004-05-01,Palm oil,537.0
+2004-06-01,Palm oil,471.0
+2004-07-01,Palm oil,455.0
+2004-08-01,Palm oil,458.0
+2004-09-01,Palm oil,468.0
+2004-10-01,Palm oil,451.0
+2004-11-01,Palm oil,455.0
+2004-12-01,Palm oil,446.0
+2005-01-01,Palm oil,419.0
+2005-02-01,Palm oil,423.0
+2005-03-01,Palm oil,458.0
+2005-04-01,Palm oil,458.0
+2005-05-01,Palm oil,450.0
+2005-06-01,Palm oil,452.0
+2005-07-01,Palm oil,455.0
+2005-08-01,Palm oil,448.0
+2005-09-01,Palm oil,454.0
+2005-10-01,Palm oil,468.0
+2005-11-01,Palm oil,467.0
+2005-12-01,Palm oil,457.0
+2006-01-01,Palm oil,459.0
+2006-02-01,Palm oil,474.0
+2006-03-01,Palm oil,473.0
+2006-04-01,Palm oil,476.0
+2006-05-01,Palm oil,484.0
+2006-06-01,Palm oil,478.0
+2006-07-01,Palm oil,499.0
+2006-08-01,Palm oil,534.0
+2006-09-01,Palm oil,511.0
+2006-10-01,Palm oil,514.0
+2006-11-01,Palm oil,572.0
+2006-12-01,Palm oil,626.0
+2007-01-01,Palm oil,638.0
+2007-02-01,Palm oil,645.0
+2007-03-01,Palm oil,661.0
+2007-04-01,Palm oil,743.0
+2007-05-01,Palm oil,816.0
+2007-06-01,Palm oil,833.0
+2007-07-01,Palm oil,855.0
+2007-08-01,Palm oil,831.0
+2007-09-01,Palm oil,852.0
+2007-10-01,Palm oil,926.0
+2007-11-01,Palm oil,999.0
+2007-12-01,Palm oil,1002.0
+2008-01-01,Palm oil,1122.0
+2008-02-01,Palm oil,1269.0
+2008-03-01,Palm oil,1377.0
+2008-04-01,Palm oil,1320.0
+2008-05-01,Palm oil,1326.0
+2008-06-01,Palm oil,1293.0
+2008-07-01,Palm oil,1213.0
+2008-08-01,Palm oil,964.0
+2008-09-01,Palm oil,826.0
+2008-10-01,Palm oil,636.0
+2008-11-01,Palm oil,581.0
+2008-12-01,Palm oil,587.0
+2009-01-01,Palm oil,659.0
+2009-02-01,Palm oil,656.0
+2009-03-01,Palm oil,660.0
+2009-04-01,Palm oil,800.0
+2009-05-01,Palm oil,873.0
+2009-06-01,Palm oil,789.0
+2009-07-01,Palm oil,698.0
+2009-08-01,Palm oil,746.0
+2009-09-01,Palm oil,704.0
+2009-10-01,Palm oil,725.0
+2009-11-01,Palm oil,763.0
+2009-12-01,Palm oil,822.0
+2010-01-01,Palm oil,831.0
+2010-02-01,Palm oil,830.0
+2010-03-01,Palm oil,863.0
+2010-04-01,Palm oil,863.0
+2010-05-01,Palm oil,855.0
+2010-06-01,Palm oil,826.0
+2010-07-01,Palm oil,844.0
+2010-08-01,Palm oil,944.0
+2010-09-01,Palm oil,949.0
+2010-10-01,Palm oil,1026.0
+2010-11-01,Palm oil,1131.0
+2010-12-01,Palm oil,1235.0
+2011-01-01,Palm oil,1304.0
+2011-02-01,Palm oil,1327.0
+2011-03-01,Palm oil,1242.0
+2011-04-01,Palm oil,1220.0
+2011-05-01,Palm oil,1230.0
+2011-06-01,Palm oil,1192.0
+2011-07-01,Palm oil,1183.0
+2011-08-01,Palm oil,1205.0
+2011-09-01,Palm oil,1137.0
+2011-10-01,Palm oil,1045.0
+2011-11-01,Palm oil,1113.0
+2011-12-01,Palm oil,1122.0
+2012-01-01,Palm oil,1124.0
+2012-02-01,Palm oil,1146.0
+2012-03-01,Palm oil,1195.0
+2012-04-01,Palm oil,1234.0
+2012-05-01,Palm oil,1125.0
+2012-06-01,Palm oil,1028.0
+2012-07-01,Palm oil,1053.0
+2012-08-01,Palm oil,1022.0
+2012-09-01,Palm oil,1001.0
+2012-10-01,Palm oil,886.0
+2012-11-01,Palm oil,863.0
+2012-12-01,Palm oil,844.0
+2013-01-01,Palm oil,885.0
+2013-02-01,Palm oil,920.0
+2013-03-01,Palm oil,892.0
+2013-04-01,Palm oil,874.0
+2013-05-01,Palm oil,879.0
+2013-06-01,Palm oil,877.0
+2013-07-01,Palm oil,827.0
+2013-08-01,Palm oil,819.0
+2013-09-01,Palm oil,826.0
+2013-10-01,Palm oil,860.0
+2013-11-01,Palm oil,904.0
+2013-12-01,Palm oil,886.0
+2014-01-01,Palm oil,863.0
+2014-02-01,Palm oil,904.0
+2014-03-01,Palm oil,954.0
+2014-04-01,Palm oil,927.0
+2014-05-01,Palm oil,898.0
+2014-06-01,Palm oil,862.0
+2014-07-01,Palm oil,854.0
+2014-08-01,Palm oil,779.0
+2014-09-01,Palm oil,761.0
+2014-10-01,Palm oil,764.0
+2014-11-01,Palm oil,765.0
+2014-12-01,Palm oil,720.0
+2015-01-01,Palm oil,720.0
+2015-02-01,Palm oil,723.0
+2015-03-01,Palm oil,699.0
+2015-04-01,Palm oil,683.0
+2015-05-01,Palm oil,697.0
+2015-06-01,Palm oil,706.0
+2015-07-01,Palm oil,680.0
+2015-08-01,Palm oil,601.0
+2015-09-01,Palm oil,600.0
+2015-10-01,Palm oil,637.0
+2015-11-01,Palm oil,608.0
+2015-12-01,Palm oil,607.0
+2016-01-01,Palm oil,612.0
+2016-02-01,Palm oil,679.0
+2016-03-01,Palm oil,716.0
+2016-04-01,Palm oil,775.0
+2016-05-01,Palm oil,753.0
+2016-06-01,Palm oil,718.0
+2016-07-01,Palm oil,678.0
+2016-08-01,Palm oil,771.0
+2016-09-01,Palm oil,798.0
+2016-10-01,Palm oil,750.0
+2016-11-01,Palm oil,767.0
+2016-12-01,Palm oil,811.0
+2017-01-01,Palm oil,825.0
+2017-02-01,Palm oil,809.0
+2017-03-01,Palm oil,779.0
+2017-04-01,Palm oil,752.0
+2017-05-01,Palm oil,763.0
+2017-06-01,Palm oil,735.0
+2017-07-01,Palm oil,720.0
+2017-08-01,Palm oil,718.0
+2017-09-01,Palm oil,754.0
+2017-10-01,Palm oil,747.0
+2017-11-01,Palm oil,729.0
+2017-12-01,Palm oil,679.0
+2018-01-01,Palm oil,703.0
+2018-02-01,Palm oil,709.0
+2018-03-01,Palm oil,706.0
+2018-04-01,Palm oil,701.0
+2018-05-01,Palm oil,687.0
+2018-06-01,Palm oil,657.0
+2018-07-01,Palm oil,616.0
+2018-08-01,Palm oil,615.0
+2018-09-01,Palm oil,605.0
+2018-10-01,Palm oil,590.0
+2018-11-01,Palm oil,539.0
+2018-12-01,Palm oil,535.0
+2019-01-01,Palm oil,585.0
+2019-02-01,Palm oil,603.0
+2019-03-01,Palm oil,573.0
+2019-04-01,Palm oil,588.0
+2019-05-01,Palm oil,564.0
+2019-06-01,Palm oil,552.0
+2019-07-01,Palm oil,544.0
+2019-08-01,Palm oil,586.0
+2019-09-01,Palm oil,580.0
+2019-10-01,Palm oil,591.0
+2019-11-01,Palm oil,685.0
+2019-12-01,Palm oil,764.0
+2020-01-01,Palm oil,810.0
+2020-02-01,Palm oil,729.0
+2020-03-01,Palm oil,636.0
+2020-04-01,Palm oil,609.0
+2020-05-01,Palm oil,577.0
+2020-06-01,Palm oil,656.0
+2020-07-01,Palm oil,694.0
+2020-08-01,Palm oil,760.0
+2020-09-01,Palm oil,796.0
+2020-10-01,Palm oil,819.0
+2020-11-01,Palm oil,918.0
+2020-12-01,Palm oil,1016.0
+2021-01-01,Palm oil,990.0
+2021-02-01,Palm oil,1020.0
+2021-03-01,Palm oil,1030.0
+2021-04-01,Palm oil,1078.0
+2021-05-01,Palm oil,1136.0
+2021-06-01,Palm oil,1004.0
+2021-07-01,Palm oil,1063.0
+2021-08-01,Palm oil,1142.0
+2021-09-01,Palm oil,1181.0
+2021-10-01,Palm oil,1310.0
+2021-11-01,Palm oil,1341.0
+2021-12-01,Palm oil,1270.0
+2022-01-01,Palm oil,1345.0
+2022-02-01,Palm oil,1522.0
+2022-03-01,Palm oil,1777.0
+2022-04-01,Palm oil,1683.0
+2022-05-01,Palm oil,1717.0
+2022-06-01,Palm oil,1501.0
+2022-07-01,Palm oil,1057.0
+2022-08-01,Palm oil,1026.0
+2022-09-01,Palm oil,909.0
+2022-10-01,Palm oil,889.0
+2022-11-01,Palm oil,946.0
+2022-12-01,Palm oil,940.0
+2023-01-01,Palm oil,942.0
+2023-02-01,Palm oil,950.0
+2023-03-01,Palm oil,972.0
+2023-04-01,Palm oil,1005.0
+2023-05-01,Palm oil,934.0
+2023-06-01,Palm oil,817.0
+2023-07-01,Palm oil,879.0
+2023-08-01,Palm oil,861.0
+2023-09-01,Palm oil,830.0
+2023-10-01,Palm oil,804.0
+2023-11-01,Palm oil,830.0
+2023-12-01,Palm oil,814.0
+2024-01-01,Palm oil,845.0
+2024-02-01,Palm oil,857.0
+2024-03-01,Palm oil,943.0
+2024-04-01,Palm oil,936.0
+2024-05-01,Palm oil,859.0
+2024-06-01,Palm oil,874.0
+2024-07-01,Palm oil,896.0
+2024-08-01,Palm oil,933.0
+2024-09-01,Palm oil,983.0
+2024-10-01,Palm oil,1077.0
+2024-11-01,Palm oil,1169.0
+2024-12-01,Palm oil,1190.0
+2025-01-01,Palm oil,1070.0
+2025-02-01,Palm oil,1067.0
+2025-03-01,Palm oil,1068.0
+2025-04-01,Palm oil,994.0
+2025-05-01,Palm oil,908.0
+2025-06-01,Palm oil,935.0
+2025-07-01,Palm oil,976.0
+2025-08-01,Palm oil,1026.0
+2025-09-01,Palm oil,1037.0
+2025-10-01,Palm oil,1038.0
+2025-11-01,Palm oil,983.0
+2025-12-01,Palm oil,980.0
+2026-01-01,Palm oil,1013.0
+2026-02-01,Palm oil,1064.0
+2026-03-01,Palm oil,1167.0
+2026-04-01,Palm oil,1181.0
+2026-05-01,Palm oil,1168.0
+2026-06-01,Palm oil,1142.0
+2026-07-01,Palm oil,1133.0
+2026-08-01,Palm oil,1132.0
+2026-09-01,Palm oil,1180.0
+1996-01-01,Palm kernel oil,686.0
+1996-02-01,Palm kernel oil,716.0
+1996-03-01,Palm kernel oil,715.0
+1996-04-01,Palm kernel oil,755.0
+1996-05-01,Palm kernel oil,775.0
+1996-06-01,Palm kernel oil,762.0
+1996-07-01,Palm kernel oil,734.0
+1996-08-01,Palm kernel oil,725.0
+1996-09-01,Palm kernel oil,707.0
+1996-10-01,Palm kernel oil,693.0
+1996-11-01,Palm kernel oil,721.0
+1996-12-01,Palm kernel oil,747.0
+1997-01-01,Palm kernel oil,754.0
+1997-02-01,Palm kernel oil,757.0
+1997-03-01,Palm kernel oil,730.0
+1997-04-01,Palm kernel oil,705.0
+1997-05-01,Palm kernel oil,668.0
+1997-06-01,Palm kernel oil,635.0
+1997-07-01,Palm kernel oil,594.0
+1997-08-01,Palm kernel oil,556.0
+1997-09-01,Palm kernel oil,603.0
+1997-10-01,Palm kernel oil,619.0
+1997-11-01,Palm kernel oil,611.0
+1997-12-01,Palm kernel oil,590.0
+1998-01-01,Palm kernel oil,590.0
+1998-02-01,Palm kernel oil,620.0
+1998-03-01,Palm kernel oil,605.0
+1998-04-01,Palm kernel oil,643.0
+1998-05-01,Palm kernel oil,776.0
+1998-06-01,Palm kernel oil,700.0
+1998-07-01,Palm kernel oil,694.0
+1998-08-01,Palm kernel oil,692.0
+1998-09-01,Palm kernel oil,697.0
+1998-10-01,Palm kernel oil,714.0
+1998-11-01,Palm kernel oil,746.0
+1998-12-01,Palm kernel oil,763.0
+1999-01-01,Palm kernel oil,744.0
+1999-02-01,Palm kernel oil,709.0
+1999-03-01,Palm kernel oil,661.0
+1999-04-01,Palm kernel oil,776.0
+1999-05-01,Palm kernel oil,755.0
+1999-06-01,Palm kernel oil,656.0
+1999-07-01,Palm kernel oil,571.0
+1999-08-01,Palm kernel oil,689.0
+1999-09-01,Palm kernel oil,710.0
+1999-10-01,Palm kernel oil,684.0
+1999-11-01,Palm kernel oil,693.0
+1999-12-01,Palm kernel oil,681.0
+2000-01-01,Palm kernel oil,628.0
+2000-02-01,Palm kernel oil,580.0
+2000-03-01,Palm kernel oil,556.0
+2000-04-01,Palm kernel oil,557.0
+2000-05-01,Palm kernel oil,483.0
+2000-06-01,Palm kernel oil,436.0
+2000-07-01,Palm kernel oil,401.0
+2000-08-01,Palm kernel oil,366.0
+2000-09-01,Palm kernel oil,326.0
+2000-10-01,Palm kernel oil,318.0
+2000-11-01,Palm kernel oil,354.0
+2000-12-01,Palm kernel oil,317.0
+2001-01-01,Palm kernel oil,304.0
+2001-02-01,Palm kernel oil,269.0
+2001-03-01,Palm kernel oil,278.0
+2001-04-01,Palm kernel oil,281.0
+2001-05-01,Palm kernel oil,292.0
+2001-06-01,Palm kernel oil,312.0
+2001-07-01,Palm kernel oil,352.0
+2001-08-01,Palm kernel oil,350.0
+2001-09-01,Palm kernel oil,316.0
+2001-10-01,Palm kernel oil,282.0
+2001-11-01,Palm kernel oil,319.0
+2001-12-01,Palm kernel oil,309.0
+2002-01-01,Palm kernel oil,329.0
+2002-02-01,Palm kernel oil,356.0
+2002-03-01,Palm kernel oil,353.0
+2002-04-01,Palm kernel oil,405.0
+2002-05-01,Palm kernel oil,418.0
+2002-06-01,Palm kernel oil,439.0
+2002-07-01,Palm kernel oil,433.0
+2002-08-01,Palm kernel oil,433.0
+2002-09-01,Palm kernel oil,415.0
+2002-10-01,Palm kernel oil,423.0
+2002-11-01,Palm kernel oil,456.0
+2002-12-01,Palm kernel oil,490.0
+2003-01-01,Palm kernel oil,492.0
+2003-02-01,Palm kernel oil,473.0
+2003-03-01,Palm kernel oil,429.0
+2003-04-01,Palm kernel oil,395.0
+2003-05-01,Palm kernel oil,409.0
+2003-06-01,Palm kernel oil,435.0
+2003-07-01,Palm kernel oil,415.0
+2003-08-01,Palm kernel oil,401.0
+2003-09-01,Palm kernel oil,429.0
+2003-10-01,Palm kernel oil,501.0
+2003-11-01,Palm kernel oil,522.0
+2003-12-01,Palm kernel oil,583.0
+2004-01-01,Palm kernel oil,569.0
+2004-02-01,Palm kernel oil,614.0
+2004-03-01,Palm kernel oil,679.0
+2004-04-01,Palm kernel oil,737.0
+2004-05-01,Palm kernel oil,724.0
+2004-06-01,Palm kernel oil,639.0
+2004-07-01,Palm kernel oil,638.0
+2004-08-01,Palm kernel oil,641.0
+2004-09-01,Palm kernel oil,669.0
+2004-10-01,Palm kernel oil,657.0
+2004-11-01,Palm kernel oil,665.0
+2004-12-01,Palm kernel oil,657.0
+2005-01-01,Palm kernel oil,641.0
+2005-02-01,Palm kernel oil,649.0
+2005-03-01,Palm kernel oil,723.0
+2005-04-01,Palm kernel oil,684.0
+2005-05-01,Palm kernel oil,648.0
+2005-06-01,Palm kernel oil,644.0
+2005-07-01,Palm kernel oil,615.0
+2005-08-01,Palm kernel oil,555.0
+2005-09-01,Palm kernel oil,576.0
+2005-10-01,Palm kernel oil,623.0
+2005-11-01,Palm kernel oil,620.0
+2005-12-01,Palm kernel oil,591.0
+2006-01-01,Palm kernel oil,606.0
+2006-02-01,Palm kernel oil,621.0
+2006-03-01,Palm kernel oil,590.0
+2006-04-01,Palm kernel oil,574.0
+2006-05-01,Palm kernel oil,558.0
+2006-06-01,Palm kernel oil,535.0
+2006-07-01,Palm kernel oil,556.0
+2006-08-01,Palm kernel oil,567.0
+2006-09-01,Palm kernel oil,544.0
+2006-10-01,Palm kernel oil,558.0
+2006-11-01,Palm kernel oil,594.0
+2006-12-01,Palm kernel oil,641.0
+2007-01-01,Palm kernel oil,649.0
+2007-02-01,Palm kernel oil,677.0
+2007-03-01,Palm kernel oil,701.0
+2007-04-01,Palm kernel oil,797.0
+2007-05-01,Palm kernel oil,867.0
+2007-06-01,Palm kernel oil,968.0
+2007-07-01,Palm kernel oil,920.0
+2007-08-01,Palm kernel oil,904.0
+2007-09-01,Palm kernel oil,927.0
+2007-10-01,Palm kernel oil,1000.0
+2007-11-01,Palm kernel oil,1115.0
+2007-12-01,Palm kernel oil,1137.0
+2008-01-01,Palm kernel oil,1278.0
+2008-02-01,Palm kernel oil,1392.0
+2008-03-01,Palm kernel oil,1456.0
+2008-04-01,Palm kernel oil,1426.0
+2008-05-01,Palm kernel oil,1433.0
+2008-06-01,Palm kernel oil,1397.0
+2008-07-01,Palm kernel oil,1253.0
+2008-08-01,Palm kernel oil,1064.0
+2008-09-01,Palm kernel oil,994.0
+2008-10-01,Palm kernel oil,751.0
+2008-11-01,Palm kernel oil,515.0
+2008-12-01,Palm kernel oil,540.0
+2009-01-01,Palm kernel oil,556.0
+2009-02-01,Palm kernel oil,565.0
+2009-03-01,Palm kernel oil,586.0
+2009-04-01,Palm kernel oil,714.0
+2009-05-01,Palm kernel oil,827.0
+2009-06-01,Palm kernel oil,733.0
+2009-07-01,Palm kernel oil,664.0
+2009-08-01,Palm kernel oil,726.0
+2009-09-01,Palm kernel oil,701.0
+2009-10-01,Palm kernel oil,727.0
+2009-11-01,Palm kernel oil,755.0
+2009-12-01,Palm kernel oil,835.0
+2010-01-01,Palm kernel oil,880.0
+2010-02-01,Palm kernel oil,894.0
+2010-03-01,Palm kernel oil,997.0
+2010-04-01,Palm kernel oil,1021.0
+2010-05-01,Palm kernel oil,1031.0
+2010-06-01,Palm kernel oil,1050.0
+2010-07-01,Palm kernel oil,1064.0
+2010-08-01,Palm kernel oil,1171.0
+2010-09-01,Palm kernel oil,1260.0
+2010-10-01,Palm kernel oil,1421.0
+2010-11-01,Palm kernel oil,1631.0
+2010-12-01,Palm kernel oil,1830.0
+2011-01-01,Palm kernel oil,2139.0
+2011-02-01,Palm kernel oil,2308.0
+2011-03-01,Palm kernel oil,1975.0
+2011-04-01,Palm kernel oil,1906.0
+2011-05-01,Palm kernel oil,1985.0
+2011-06-01,Palm kernel oil,1762.0
+2011-07-01,Palm kernel oil,1373.0
+2011-08-01,Palm kernel oil,1378.0
+2011-09-01,Palm kernel oil,1264.0
+2011-10-01,Palm kernel oil,1083.0
+2011-11-01,Palm kernel oil,1294.0
+2011-12-01,Palm kernel oil,1377.0
+2012-01-01,Palm kernel oil,1362.0
+2012-02-01,Palm kernel oil,1365.0
+2012-03-01,Palm kernel oil,1366.0
+2012-04-01,Palm kernel oil,1395.0
+2012-05-01,Palm kernel oil,1237.0
+2012-06-01,Palm kernel oil,1089.0
+2012-07-01,Palm kernel oil,1063.0
+2012-08-01,Palm kernel oil,1008.0
+2012-09-01,Palm kernel oil,980.0
+2012-10-01,Palm kernel oil,863.0
+2012-11-01,Palm kernel oil,807.0
+2012-12-01,Palm kernel oil,754.0
+2013-01-01,Palm kernel oil,801.0
+2013-02-01,Palm kernel oil,836.0
+2013-03-01,Palm kernel oil,833.0
+2013-04-01,Palm kernel oil,831.0
+2013-05-01,Palm kernel oil,828.0
+2013-06-01,Palm kernel oil,854.0
+2013-07-01,Palm kernel oil,836.0
+2013-08-01,Palm kernel oil,869.0
+2013-09-01,Palm kernel oil,910.0
+2013-10-01,Palm kernel oil,912.0
+2013-11-01,Palm kernel oil,1108.0
+2013-12-01,Palm kernel oil,1147.0
+2014-01-01,Palm kernel oil,1159.0
+2014-02-01,Palm kernel oil,1292.0
+2014-03-01,Palm kernel oil,1377.0
+2014-04-01,Palm kernel oil,1292.0
+2014-05-01,Palm kernel oil,1255.0
+2014-06-01,Palm kernel oil,1234.0
+2014-07-01,Palm kernel oil,1106.0
+2014-08-01,Palm kernel oil,939.0
+2014-09-01,Palm kernel oil,905.0
+2014-10-01,Palm kernel oil,936.0
+2014-11-01,Palm kernel oil,970.0
+2014-12-01,Palm kernel oil,972.0
+2015-01-01,Palm kernel oil,1010.0
+2015-02-01,Palm kernel oil,1052.0
+2015-03-01,Palm kernel oil,1021.0
+2015-04-01,Palm kernel oil,980.0
+2015-05-01,Palm kernel oil,962.0
+2015-06-01,Palm kernel oil,914.0
+2015-07-01,Palm kernel oil,869.0
+2015-08-01,Palm kernel oil,735.0
+2015-09-01,Palm kernel oil,800.0
+2015-10-01,Palm kernel oil,858.0
+2015-11-01,Palm kernel oil,789.0
+2015-12-01,Palm kernel oil,850.0
+2016-01-01,Palm kernel oil,896.0
+2016-02-01,Palm kernel oil,987.0
+2016-03-01,Palm kernel oil,1211.0
+2016-04-01,Palm kernel oil,1299.0
+2016-05-01,Palm kernel oil,1218.0
+2016-06-01,Palm kernel oil,1337.0
+2016-07-01,Palm kernel oil,1290.0
+2016-08-01,Palm kernel oil,1424.0
+2016-09-01,Palm kernel oil,1444.0
+2016-10-01,Palm kernel oil,1331.0
+2016-11-01,Palm kernel oil,1513.0
+2016-12-01,Palm kernel oil,1666.0
+2017-01-01,Palm kernel oil,1737.0
+2017-02-01,Palm kernel oil,1567.0
+2017-03-01,Palm kernel oil,1230.0
+2017-04-01,Palm kernel oil,1086.0
+2017-05-01,Palm kernel oil,1099.0
+2017-06-01,Palm kernel oil,1031.0
+2017-07-01,Palm kernel oil,1034.0
+2017-08-01,Palm kernel oil,1174.0
+2017-09-01,Palm kernel oil,1336.0
+2017-10-01,Palm kernel oil,1419.0
+2017-11-01,Palm kernel oil,1445.0
+2017-12-01,Palm kernel oil,1306.0
+2018-01-01,Palm kernel oil,1265.0
+2018-02-01,Palm kernel oil,1145.0
+2018-03-01,Palm kernel oil,1016.0
+2018-04-01,Palm kernel oil,1007.0
+2018-05-01,Palm kernel oil,935.0
+2018-06-01,Palm kernel oil,866.0
+2018-07-01,Palm kernel oil,877.0
+2018-08-01,Palm kernel oil,900.0
+2018-09-01,Palm kernel oil,866.0
+2018-10-01,Palm kernel oil,794.0
+2018-11-01,Palm kernel oil,708.0
+2018-12-01,Palm kernel oil,738.0
+2019-01-01,Palm kernel oil,765.0
+2019-02-01,Palm kernel oil,695.0
+2019-03-01,Palm kernel oil,655.0
+2019-04-01,Palm kernel oil,636.0
+2019-05-01,Palm kernel oil,573.0
+2019-06-01,Palm kernel oil,542.0
+2019-07-01,Palm kernel oil,555.0
+2019-08-01,Palm kernel oil,619.0
+2019-09-01,Palm kernel oil,613.0
+2019-10-01,Palm kernel oil,594.0
+2019-11-01,Palm kernel oil,767.0
+2019-12-01,Palm kernel oil,970.0
+2020-01-01,Palm kernel oil,971.0
+2020-02-01,Palm kernel oil,802.0
+2020-03-01,Palm kernel oil,691.0
+2020-04-01,Palm kernel oil,721.0
+2020-05-01,Palm kernel oil,685.0
+2020-06-01,Palm kernel oil,725.0
+2020-07-01,Palm kernel oil,684.0
+2020-08-01,Palm kernel oil,739.0
+2020-09-01,Palm kernel oil,768.0
+2020-10-01,Palm kernel oil,806.0
+2020-11-01,Palm kernel oil,1073.0
+2020-12-01,Palm kernel oil,1225.0
+2021-01-01,Palm kernel oil,1368.0
+2021-02-01,Palm kernel oil,1360.0
+2021-03-01,Palm kernel oil,1479.0
+2021-04-01,Palm kernel oil,1487.0
+2021-05-01,Palm kernel oil,1531.0
+2021-06-01,Palm kernel oil,1400.0
+2021-07-01,Palm kernel oil,1274.0
+2021-08-01,Palm kernel oil,1341.0
+2021-09-01,Palm kernel oil,1427.0
+2021-10-01,Palm kernel oil,1818.0
+2021-11-01,Palm kernel oil,2050.0
+2021-12-01,Palm kernel oil,1861.0
+2022-01-01,Palm kernel oil,2196.0
+2022-02-01,Palm kernel oil,2443.0
+2022-03-01,Palm kernel oil,2441.0
+2022-04-01,Palm kernel oil,2064.0
+2022-05-01,Palm kernel oil,1811.0
+2022-06-01,Palm kernel oil,1555.0
+2022-07-01,Palm kernel oil,1301.0
+2022-08-01,Palm kernel oil,1173.0
+2022-09-01,Palm kernel oil,1249.0
+2022-10-01,Palm kernel oil,1039.0
+2022-11-01,Palm kernel oil,1062.0
+2022-12-01,Palm kernel oil,1067.0
+2023-01-01,Palm kernel oil,1060.0
+2023-02-01,Palm kernel oil,1037.0
+2023-03-01,Palm kernel oil,1052.0
+2023-04-01,Palm kernel oil,1017.0
+2023-05-01,Palm kernel oil,993.0
+2023-06-01,Palm kernel oil,928.0
+2023-07-01,Palm kernel oil,998.0
+2023-08-01,Palm kernel oil,998.0
+2023-09-01,Palm kernel oil,958.0
+2023-10-01,Palm kernel oil,912.0
+2023-11-01,Palm kernel oil,968.0
+2023-12-01,Palm kernel oil,966.0
+2024-01-01,Palm kernel oil,978.0
+2024-02-01,Palm kernel oil,1034.0
+2024-03-01,Palm kernel oil,1177.0
+2024-04-01,Palm kernel oil,1290.0
+2024-05-01,Palm kernel oil,1196.0
+2024-06-01,Palm kernel oil,1156.0
+2024-07-01,Palm kernel oil,1365.0
+2024-08-01,Palm kernel oil,1480.0
+2024-09-01,Palm kernel oil,1515.0
+2024-10-01,Palm kernel oil,1636.0
+2024-11-01,Palm kernel oil,2015.0
+2024-12-01,Palm kernel oil,2099.0
+2025-01-01,Palm kernel oil,1962.0
+2025-02-01,Palm kernel oil,1947.0
+2025-03-01,Palm kernel oil,2064.0
+2025-04-01,Palm kernel oil,2090.0
+2025-05-01,Palm kernel oil,2003.0
+2025-06-01,Palm kernel oil,1860.0
+2025-07-01,Palm kernel oil,2097.0
+2025-08-01,Palm kernel oil,2264.0
+2025-09-01,Palm kernel oil,2414.0
+2025-10-01,Palm kernel oil,2273.0
+2025-11-01,Palm kernel oil,2153.0
+2025-12-01,Palm kernel oil,1993.0
+2026-01-01,Palm kernel oil,2125.0
+2026-02-01,Palm kernel oil,2295.0
+2026-03-01,Palm kernel oil,2574.0
+2026-04-01,Palm kernel oil,2606.0
+2026-05-01,Palm kernel oil,2416.0
+2026-06-01,Palm kernel oil,2166.0
+2026-07-01,Palm kernel oil,2413.0
+2026-08-01,Palm kernel oil,2264.0
+2026-09-01,Palm kernel oil,2355.0
+1960-01-01,Soybean oil,204.0
+1960-02-01,Soybean oil,201.0
+1960-03-01,Soybean oil,201.0
+1960-04-01,Soybean oil,207.0
+1960-05-01,Soybean oil,209.0
+1960-06-01,Soybean oil,218.0
+1960-07-01,Soybean oil,224.0
+1960-08-01,Soybean oil,237.0
+1960-09-01,Soybean oil,231.0
+1960-10-01,Soybean oil,237.0
+1960-11-01,Soybean oil,259.0
+1960-12-01,Soybean oil,259.0
+1961-01-01,Soybean oil,278.0
+1961-02-01,Soybean oil,303.0
+1961-03-01,Soybean oil,311.0
+1961-04-01,Soybean oil,322.0
+1961-05-01,Soybean oil,314.0
+1961-06-01,Soybean oil,295.0
+1961-07-01,Soybean oil,282.0
+1961-08-01,Soybean oil,276.0
+1961-09-01,Soybean oil,267.0
+1961-10-01,Soybean oil,270.0
+1961-11-01,Soybean oil,265.0
+1961-12-01,Soybean oil,265.0
+1962-01-01,Soybean oil,265.0
+1962-02-01,Soybean oil,259.0
+1962-03-01,Soybean oil,256.0
+1962-04-01,Soybean oil,254.0
+1962-05-01,Soybean oil,234.0
+1962-06-01,Soybean oil,215.0
+1962-07-01,Soybean oil,198.0
+1962-08-01,Soybean oil,198.0
+1962-09-01,Soybean oil,198.0
+1962-10-01,Soybean oil,212.0
+1962-11-01,Soybean oil,220.0
+1962-12-01,Soybean oil,215.0
+1963-01-01,Soybean oil,223.0
+1963-02-01,Soybean oil,231.0
+1963-03-01,Soybean oil,229.0
+1963-04-01,Soybean oil,229.0
+1963-05-01,Soybean oil,231.0
+1963-06-01,Soybean oil,231.0
+1963-07-01,Soybean oil,229.0
+1963-08-01,Soybean oil,207.0
+1963-09-01,Soybean oil,204.0
+1963-10-01,Soybean oil,234.0
+1963-11-01,Soybean oil,223.0
+1963-12-01,Soybean oil,212.0
+1964-01-01,Soybean oil,215.0
+1964-02-01,Soybean oil,209.0
+1964-03-01,Soybean oil,209.0
+1964-04-01,Soybean oil,204.0
+1964-05-01,Soybean oil,215.0
+1964-06-01,Soybean oil,212.0
+1964-07-01,Soybean oil,209.0
+1964-08-01,Soybean oil,223.0
+1964-09-01,Soybean oil,243.0
+1964-10-01,Soybean oil,270.0
+1964-11-01,Soybean oil,270.0
+1964-12-01,Soybean oil,317.0
+1965-01-01,Soybean oil,284.0
+1965-02-01,Soybean oil,303.0
+1965-03-01,Soybean oil,300.0
+1965-04-01,Soybean oil,295.0
+1965-05-01,Soybean oil,256.0
+1965-06-01,Soybean oil,256.0
+1965-07-01,Soybean oil,248.0
+1965-08-01,Soybean oil,234.0
+1965-09-01,Soybean oil,248.0
+1965-10-01,Soybean oil,284.0
+1965-11-01,Soybean oil,276.0
+1965-12-01,Soybean oil,256.0
+1966-01-01,Soybean oil,267.0
+1966-02-01,Soybean oil,273.0
+1966-03-01,Soybean oil,265.0
+1966-04-01,Soybean oil,267.0
+1966-05-01,Soybean oil,256.0
+1966-06-01,Soybean oil,256.0
+1966-07-01,Soybean oil,267.0
+1966-08-01,Soybean oil,276.0
+1966-09-01,Soybean oil,267.0
+1966-10-01,Soybean oil,251.0
+1966-11-01,Soybean oil,248.0
+1966-12-01,Soybean oil,245.0
+1967-01-01,Soybean oil,231.0
+1967-02-01,Soybean oil,225.0
+1967-03-01,Soybean oil,231.0
+1967-04-01,Soybean oil,227.0
+1967-05-01,Soybean oil,224.0
+1967-06-01,Soybean oil,226.0
+1967-07-01,Soybean oil,212.0
+1967-08-01,Soybean oil,210.0
+1967-09-01,Soybean oil,206.0
+1967-10-01,Soybean oil,203.0
+1967-11-01,Soybean oil,211.0
+1967-12-01,Soybean oil,196.0
+1968-01-01,Soybean oil,196.0
+1968-02-01,Soybean oil,193.0
+1968-03-01,Soybean oil,191.0
+1968-04-01,Soybean oil,190.0
+1968-05-01,Soybean oil,189.0
+1968-06-01,Soybean oil,178.0
+1968-07-01,Soybean oil,162.0
+1968-08-01,Soybean oil,157.0
+1968-09-01,Soybean oil,161.0
+1968-10-01,Soybean oil,166.0
+1968-11-01,Soybean oil,173.0
+1968-12-01,Soybean oil,181.0
+1969-01-01,Soybean oil,181.0
+1969-02-01,Soybean oil,185.0
+1969-03-01,Soybean oil,178.0
+1969-04-01,Soybean oil,167.0
+1969-05-01,Soybean oil,170.0
+1969-06-01,Soybean oil,173.0
+1969-07-01,Soybean oil,180.0
+1969-08-01,Soybean oil,181.0
+1969-09-01,Soybean oil,200.0
+1969-10-01,Soybean oil,240.0
+1969-11-01,Soybean oil,260.0
+1969-12-01,Soybean oil,251.0
+1970-01-01,Soybean oil,252.0
+1970-02-01,Soybean oil,257.0
+1970-03-01,Soybean oil,268.0
+1970-04-01,Soybean oil,298.0
+1970-05-01,Soybean oil,292.0
+1970-06-01,Soybean oil,288.0
+1970-07-01,Soybean oil,290.0
+1970-08-01,Soybean oil,270.0
+1970-09-01,Soybean oil,276.0
+1970-10-01,Soybean oil,304.0
+1970-11-01,Soybean oil,330.0
+1970-12-01,Soybean oil,311.0
+1971-01-01,Soybean oil,309.0
+1971-02-01,Soybean oil,297.0
+1971-03-01,Soybean oil,300.0
+1971-04-01,Soybean oil,292.0
+1971-05-01,Soybean oil,293.0
+1971-06-01,Soybean oil,310.0
+1971-07-01,Soybean oil,336.0
+1971-08-01,Soybean oil,335.0
+1971-09-01,Soybean oil,296.0
+1971-10-01,Soybean oil,305.0
+1971-11-01,Soybean oil,301.0
+1971-12-01,Soybean oil,271.0
+1972-01-01,Soybean oil,249.0
+1972-02-01,Soybean oil,246.0
+1972-03-01,Soybean oil,258.0
+1972-04-01,Soybean oil,272.0
+1972-05-01,Soybean oil,252.0
+1972-06-01,Soybean oil,234.0
+1972-07-01,Soybean oil,226.0
+1972-08-01,Soybean oil,223.0
+1972-09-01,Soybean oil,225.0
+1972-10-01,Soybean oil,228.0
+1972-11-01,Soybean oil,240.0
+1972-12-01,Soybean oil,234.0
+1973-01-01,Soybean oil,239.0
+1973-02-01,Soybean oil,291.0
+1973-03-01,Soybean oil,311.0
+1973-04-01,Soybean oil,333.0
+1973-05-01,Soybean oil,373.0
+1973-06-01,Soybean oil,455.0
+1973-07-01,Soybean oil,550.0
+1973-08-01,Soybean oil,548.0
+1973-09-01,Soybean oil,508.0
+1973-10-01,Soybean oil,531.0
+1973-11-01,Soybean oil,490.0
+1973-12-01,Soybean oil,603.0
+1974-01-01,Soybean oil,665.0
+1974-02-01,Soybean oil,780.0
+1974-03-01,Soybean oil,711.0
+1974-04-01,Soybean oil,660.0
+1974-05-01,Soybean oil,775.0
+1974-06-01,Soybean oil,788.0
+1974-07-01,Soybean oil,872.0
+1974-08-01,Soybean oil,922.0
+1974-09-01,Soybean oil,933.0
+1974-10-01,Soybean oil,1045.0
+1974-11-01,Soybean oil,943.0
+1974-12-01,Soybean oil,892.0
+1975-01-01,Soybean oil,775.0
+1975-02-01,Soybean oil,661.0
+1975-03-01,Soybean oil,622.0
+1975-04-01,Soybean oil,624.0
+1975-05-01,Soybean oil,516.0
+1975-06-01,Soybean oil,525.0
+1975-07-01,Soybean oil,578.0
+1975-08-01,Soybean oil,599.0
+1975-09-01,Soybean oil,551.0
+1975-10-01,Soybean oil,495.0
+1975-11-01,Soybean oil,423.0
+1975-12-01,Soybean oil,391.0
+1976-01-01,Soybean oil,385.0
+1976-02-01,Soybean oil,390.0
+1976-03-01,Soybean oil,399.0
+1976-04-01,Soybean oil,384.0
+1976-05-01,Soybean oil,370.0
+1976-06-01,Soybean oil,408.0
+1976-07-01,Soybean oil,457.0
+1976-08-01,Soybean oil,456.0
+1976-09-01,Soybean oil,505.0
+1976-10-01,Soybean oil,495.0
+1976-11-01,Soybean oil,506.0
+1976-12-01,Soybean oil,505.0
+1977-01-01,Soybean oil,502.0
+1977-02-01,Soybean oil,553.0
+1977-03-01,Soybean oil,630.0
+1977-04-01,Soybean oil,782.0
+1977-05-01,Soybean oil,741.0
+1977-06-01,Soybean oil,666.0
+1977-07-01,Soybean oil,548.0
+1977-08-01,Soybean oil,498.0
+1977-09-01,Soybean oil,512.0
+1977-10-01,Soybean oil,490.0
+1977-11-01,Soybean oil,500.0
+1977-12-01,Soybean oil,541.0
+1978-01-01,Soybean oil,522.0
+1978-02-01,Soybean oil,534.0
+1978-03-01,Soybean oil,629.0
+1978-04-01,Soybean oil,624.0
+1978-05-01,Soybean oil,657.0
+1978-06-01,Soybean oil,631.0
+1978-07-01,Soybean oil,586.0
+1978-08-01,Soybean oil,587.0
+1978-09-01,Soybean oil,630.0
+1978-10-01,Soybean oil,637.0
+1978-11-01,Soybean oil,620.0
+1978-12-01,Soybean oil,627.0
+1979-01-01,Soybean oil,616.0
+1979-02-01,Soybean oil,653.0
+1979-03-01,Soybean oil,669.0
+1979-04-01,Soybean oil,648.0
+1979-05-01,Soybean oil,636.0
+1979-06-01,Soybean oil,673.0
+1979-07-01,Soybean oil,690.0
+1979-08-01,Soybean oil,682.0
+1979-09-01,Soybean oil,691.0
+1979-10-01,Soybean oil,671.0
+1979-11-01,Soybean oil,670.0
+1979-12-01,Soybean oil,647.0
+1980-01-01,Soybean oil,609.0
+1980-02-01,Soybean oil,610.0
+1980-03-01,Soybean oil,580.0
+1980-04-01,Soybean oil,552.0
+1980-05-01,Soybean oil,562.0
+1980-06-01,Soybean oil,570.0
+1980-07-01,Soybean oil,635.0
+1980-08-01,Soybean oil,636.0
+1980-09-01,Soybean oil,615.0
+1980-10-01,Soybean oil,592.0
+1980-11-01,Soybean oil,639.0
+1980-12-01,Soybean oil,571.0
+1981-01-01,Soybean oil,545.0
+1981-02-01,Soybean oil,516.0
+1981-03-01,Soybean oil,535.0
+1981-04-01,Soybean oil,531.0
+1981-05-01,Soybean oil,511.0
+1981-06-01,Soybean oil,512.0
+1981-07-01,Soybean oil,530.0
+1981-08-01,Soybean oil,506.0
+1981-09-01,Soybean oil,485.0
+1981-10-01,Soybean oil,486.0
+1981-11-01,Soybean oil,470.0
+1981-12-01,Soybean oil,455.0
+1982-01-01,Soybean oil,455.0
+1982-02-01,Soybean oil,454.0
+1982-03-01,Soybean oil,452.0
+1982-04-01,Soybean oil,482.0
+1982-05-01,Soybean oil,509.0
+1982-06-01,Soybean oil,475.0
+1982-07-01,Soybean oil,464.0
+1982-08-01,Soybean oil,432.0
+1982-09-01,Soybean oil,426.0
+1982-10-01,Soybean oil,416.0
+1982-11-01,Soybean oil,403.0
+1982-12-01,Soybean oil,399.0
+1983-01-01,Soybean oil,397.0
+1983-02-01,Soybean oil,395.0
+1983-03-01,Soybean oil,394.0
+1983-04-01,Soybean oil,434.0
+1983-05-01,Soybean oil,434.0
+1983-06-01,Soybean oil,425.0
+1983-07-01,Soybean oil,477.0
+1983-08-01,Soybean oil,651.0
+1983-09-01,Soybean oil,733.0
+1983-10-01,Soybean oil,687.0
+1983-11-01,Soybean oil,652.0
+1983-12-01,Soybean oil,644.0
+1984-01-01,Soybean oil,692.0
+1984-02-01,Soybean oil,669.0
+1984-03-01,Soybean oil,720.0
+1984-04-01,Soybean oil,772.0
+1984-05-01,Soybean oil,914.0
+1984-06-01,Soybean oil,844.0
+1984-07-01,Soybean oil,697.0
+1984-08-01,Soybean oil,679.0
+1984-09-01,Soybean oil,694.0
+1984-10-01,Soybean oil,679.0
+1984-11-01,Soybean oil,698.0
+1984-12-01,Soybean oil,630.0
+1985-01-01,Soybean oil,630.0
+1985-02-01,Soybean oil,664.0
+1985-03-01,Soybean oil,667.0
+1985-04-01,Soybean oil,693.0
+1985-05-01,Soybean oil,652.0
+1985-06-01,Soybean oil,630.0
+1985-07-01,Soybean oil,568.0
+1985-08-01,Soybean oil,518.0
+1985-09-01,Soybean oil,469.0
+1985-10-01,Soybean oil,448.0
+1985-11-01,Soybean oil,455.0
+1985-12-01,Soybean oil,470.0
+1986-01-01,Soybean oil,457.0
+1986-02-01,Soybean oil,394.0
+1986-03-01,Soybean oil,369.0
+1986-04-01,Soybean oil,349.0
+1986-05-01,Soybean oil,345.0
+1986-06-01,Soybean oil,351.0
+1986-07-01,Soybean oil,336.0
+1986-08-01,Soybean oil,271.0
+1986-09-01,Soybean oil,276.0
+1986-10-01,Soybean oil,319.0
+1986-11-01,Soybean oil,322.0
+1986-12-01,Soybean oil,320.0
+1987-01-01,Soybean oil,315.0
+1987-02-01,Soybean oil,307.0
+1987-03-01,Soybean oil,305.0
+1987-04-01,Soybean oil,333.0
+1987-05-01,Soybean oil,351.0
+1987-06-01,Soybean oil,351.0
+1987-07-01,Soybean oil,318.0
+1987-08-01,Soybean oil,322.0
+1987-09-01,Soybean oil,330.0
+1987-10-01,Soybean oil,348.0
+1987-11-01,Soybean oil,338.0
+1987-12-01,Soybean oil,393.0
+1988-01-01,Soybean oil,433.0
+1988-02-01,Soybean oil,406.0
+1988-03-01,Soybean oil,396.0
+1988-04-01,Soybean oil,409.0
+1988-05-01,Soybean oil,437.0
+1988-06-01,Soybean oil,544.0
+1988-07-01,Soybean oil,600.0
+1988-08-01,Soybean oil,534.0
+1988-09-01,Soybean oil,478.0
+1988-10-01,Soybean oil,449.0
+1988-11-01,Soybean oil,431.0
+1988-12-01,Soybean oil,444.0
+1989-01-01,Soybean oil,423.0
+1989-02-01,Soybean oil,412.0
+1989-03-01,Soybean oil,437.0
+1989-04-01,Soybean oil,440.0
+1989-05-01,Soybean oil,460.0
+1989-06-01,Soybean oil,464.0
+1989-07-01,Soybean oil,447.0
+1989-08-01,Soybean oil,404.0
+1989-09-01,Soybean oil,410.0
+1989-10-01,Soybean oil,419.0
+1989-11-01,Soybean oil,433.0
+1989-12-01,Soybean oil,429.0
+1990-01-01,Soybean oil,417.0
+1990-02-01,Soybean oil,428.0
+1990-03-01,Soybean oil,442.0
+1990-04-01,Soybean oil,440.0
+1990-05-01,Soybean oil,449.0
+1990-06-01,Soybean oil,435.0
+1990-07-01,Soybean oil,437.0
+1990-08-01,Soybean oil,460.0
+1990-09-01,Soybean oil,461.0
+1990-10-01,Soybean oil,468.0
+1990-11-01,Soybean oil,455.0
+1990-12-01,Soybean oil,476.0
+1991-01-01,Soybean oil,455.0
+1991-02-01,Soybean oil,445.0
+1991-03-01,Soybean oil,453.0
+1991-04-01,Soybean oil,460.0
+1991-05-01,Soybean oil,444.0
+1991-06-01,Soybean oil,440.0
+1991-07-01,Soybean oil,431.0
+1991-08-01,Soybean oil,457.0
+1991-09-01,Soybean oil,468.0
+1991-10-01,Soybean oil,485.0
+1991-11-01,Soybean oil,466.0
+1991-12-01,Soybean oil,442.0
+1992-01-01,Soybean oil,429.0
+1992-02-01,Soybean oil,414.0
+1992-03-01,Soybean oil,434.0
+1992-04-01,Soybean oil,425.0
+1992-05-01,Soybean oil,439.0
+1992-06-01,Soybean oil,456.0
+1992-07-01,Soybean oil,429.0
+1992-08-01,Soybean oil,409.0
+1992-09-01,Soybean oil,421.0
+1992-10-01,Soybean oil,418.0
+1992-11-01,Soybean oil,437.0
+1992-12-01,Soybean oil,436.0
+1993-01-01,Soybean oil,444.0
+1993-02-01,Soybean oil,433.0
+1993-03-01,Soybean oil,438.0
+1993-04-01,Soybean oil,448.0
+1993-05-01,Soybean oil,448.0
+1993-06-01,Soybean oil,461.0
+1993-07-01,Soybean oil,505.0
+1993-08-01,Soybean oil,483.0
+1993-09-01,Soybean oil,489.0
+1993-10-01,Soybean oil,491.0
+1993-11-01,Soybean oil,536.0
+1993-12-01,Soybean oil,589.0
+1994-01-01,Soybean oil,602.0
+1994-02-01,Soybean oil,577.0
+1994-03-01,Soybean oil,586.0
+1994-04-01,Soybean oil,584.0
+1994-05-01,Soybean oil,594.0
+1994-06-01,Soybean oil,571.0
+1994-07-01,Soybean oil,560.0
+1994-08-01,Soybean oil,600.0
+1994-09-01,Soybean oil,672.0
+1994-10-01,Soybean oil,642.0
+1994-11-01,Soybean oil,706.0
+1994-12-01,Soybean oil,693.0
+1995-01-01,Soybean oil,674.0
+1995-02-01,Soybean oil,663.0
+1995-03-01,Soybean oil,652.0
+1995-04-01,Soybean oil,610.0
+1995-05-01,Soybean oil,595.0
+1995-06-01,Soybean oil,611.0
+1995-07-01,Soybean oil,626.0
+1995-08-01,Soybean oil,616.0
+1995-09-01,Soybean oil,614.0
+1995-10-01,Soybean oil,638.0
+1995-11-01,Soybean oil,623.0
+1995-12-01,Soybean oil,579.0
+1996-01-01,Soybean oil,554.0
+1996-02-01,Soybean oil,548.0
+1996-03-01,Soybean oil,538.0
+1996-04-01,Soybean oil,582.0
+1996-05-01,Soybean oil,591.0
+1996-06-01,Soybean oil,563.0
+1996-07-01,Soybean oil,549.0
+1996-08-01,Soybean oil,565.0
+1996-09-01,Soybean oil,569.0
+1996-10-01,Soybean oil,528.0
+1996-11-01,Soybean oil,517.0
+1996-12-01,Soybean oil,514.0
+1997-01-01,Soybean oil,534.0
+1997-02-01,Soybean oil,527.0
+1997-03-01,Soybean oil,541.0
+1997-04-01,Soybean oil,541.0
+1997-05-01,Soybean oil,541.0
+1997-06-01,Soybean oil,550.0
+1997-07-01,Soybean oil,535.0
+1997-08-01,Soybean oil,544.0
+1997-09-01,Soybean oil,555.0
+1997-10-01,Soybean oil,611.0
+1997-11-01,Soybean oil,676.0
+1997-12-01,Soybean oil,622.0
+1998-01-01,Soybean oil,625.0
+1998-02-01,Soybean oil,634.0
+1998-03-01,Soybean oil,652.0
+1998-04-01,Soybean oil,662.0
+1998-05-01,Soybean oil,671.0
+1998-06-01,Soybean oil,629.0
+1998-07-01,Soybean oil,612.0
+1998-08-01,Soybean oil,592.0
+1998-09-01,Soybean oil,615.0
+1998-10-01,Soybean oil,614.0
+1998-11-01,Soybean oil,614.0
+1998-12-01,Soybean oil,591.0
+1999-01-01,Soybean oil,542.0
+1999-02-01,Soybean oil,482.0
+1999-03-01,Soybean oil,444.0
+1999-04-01,Soybean oil,443.0
+1999-05-01,Soybean oil,422.0
+1999-06-01,Soybean oil,406.0
+1999-07-01,Soybean oil,391.0
+1999-08-01,Soybean oil,412.0
+1999-09-01,Soybean oil,414.0
+1999-10-01,Soybean oil,400.0
+1999-11-01,Soybean oil,387.0
+1999-12-01,Soybean oil,375.0
+2000-01-01,Soybean oil,370.0
+2000-02-01,Soybean oil,358.0
+2000-03-01,Soybean oil,363.0
+2000-04-01,Soybean oil,366.0
+2000-05-01,Soybean oil,338.0
+2000-06-01,Soybean oil,330.0
+2000-07-01,Soybean oil,339.0
+2000-08-01,Soybean oil,329.0
+2000-09-01,Soybean oil,312.0
+2000-10-01,Soybean oil,314.0
+2000-11-01,Soybean oil,317.0
+2000-12-01,Soybean oil,321.0
+2001-01-01,Soybean oil,305.0
+2001-02-01,Soybean oil,304.0
+2001-03-01,Soybean oil,328.0
+2001-04-01,Soybean oil,326.0
+2001-05-01,Soybean oil,295.0
+2001-06-01,Soybean oil,287.0
+2001-07-01,Soybean oil,421.0
+2001-08-01,Soybean oil,427.0
+2001-09-01,Soybean oil,385.0
+2001-10-01,Soybean oil,373.0
+2001-11-01,Soybean oil,391.0
+2001-12-01,Soybean oil,397.0
+2002-01-01,Soybean oil,389.0
+2002-02-01,Soybean oil,365.0
+2002-03-01,Soybean oil,359.0
+2002-04-01,Soybean oil,371.0
+2002-05-01,Soybean oil,400.0
+2002-06-01,Soybean oil,457.0
+2002-07-01,Soybean oil,490.0
+2002-08-01,Soybean oil,503.0
+2002-09-01,Soybean oil,506.0
+2002-10-01,Soybean oil,529.0
+2002-11-01,Soybean oil,582.0
+2002-12-01,Soybean oil,591.0
+2003-01-01,Soybean oil,541.0
+2003-02-01,Soybean oil,522.0
+2003-03-01,Soybean oil,523.0
+2003-04-01,Soybean oil,541.0
+2003-05-01,Soybean oil,549.0
+2003-06-01,Soybean oil,546.0
+2003-07-01,Soybean oil,531.0
+2003-08-01,Soybean oil,516.0
+2003-09-01,Soybean oil,558.0
+2003-10-01,Soybean oil,608.0
+2003-11-01,Soybean oil,631.0
+2003-12-01,Soybean oil,637.0
+2004-01-01,Soybean oil,657.0
+2004-02-01,Soybean oil,682.0
+2004-03-01,Soybean oil,689.0
+2004-04-01,Soybean oil,672.0
+2004-05-01,Soybean oil,628.0
+2004-06-01,Soybean oil,582.0
+2004-07-01,Soybean oil,605.0
+2004-08-01,Soybean oil,605.0
+2004-09-01,Soybean oil,602.0
+2004-10-01,Soybean oil,583.0
+2004-11-01,Soybean oil,561.0
+2004-12-01,Soybean oil,552.0
+2005-01-01,Soybean oil,520.0
+2005-02-01,Soybean oil,496.0
+2005-03-01,Soybean oil,544.0
+2005-04-01,Soybean oil,546.0
+2005-05-01,Soybean oil,538.0
+2005-06-01,Soybean oil,560.0
+2005-07-01,Soybean oil,561.0
+2005-08-01,Soybean oil,550.0
+2005-09-01,Soybean oil,545.0
+2005-10-01,Soybean oil,579.0
+2005-11-01,Soybean oil,559.0
+2005-12-01,Soybean oil,538.0
+2006-01-01,Soybean oil,536.0
+2006-02-01,Soybean oil,533.0
+2006-03-01,Soybean oil,541.0
+2006-04-01,Soybean oil,540.0
+2006-05-01,Soybean oil,588.0
+2006-06-01,Soybean oil,601.0
+2006-07-01,Soybean oil,630.0
+2006-08-01,Soybean oil,632.0
+2006-09-01,Soybean oil,602.0
+2006-10-01,Soybean oil,615.0
+2006-11-01,Soybean oil,676.0
+2006-12-01,Soybean oil,698.0
+2007-01-01,Soybean oil,697.0
+2007-02-01,Soybean oil,715.0
+2007-03-01,Soybean oil,719.0
+2007-04-01,Soybean oil,754.0
+2007-05-01,Soybean oil,789.0
+2007-06-01,Soybean oil,836.0
+2007-07-01,Soybean oil,887.0
+2007-08-01,Soybean oil,922.0
+2007-09-01,Soybean oil,977.0
+2007-10-01,Soybean oil,1008.0
+2007-11-01,Soybean oil,1142.0
+2007-12-01,Soybean oil,1188.0
+2008-01-01,Soybean oil,1280.0
+2008-02-01,Soybean oil,1414.0
+2008-03-01,Soybean oil,1489.0
+2008-04-01,Soybean oil,1422.0
+2008-05-01,Soybean oil,1438.0
+2008-06-01,Soybean oil,1535.0
+2008-07-01,Soybean oil,1507.0
+2008-08-01,Soybean oil,1330.0
+2008-09-01,Soybean oil,1201.0
+2008-10-01,Soybean oil,943.0
+2008-11-01,Soybean oil,826.0
+2008-12-01,Soybean oil,746.0
+2009-01-01,Soybean oil,790.0
+2009-02-01,Soybean oil,748.0
+2009-03-01,Soybean oil,731.0
+2009-04-01,Soybean oil,809.0
+2009-05-01,Soybean oil,890.0
+2009-06-01,Soybean oil,893.0
+2009-07-01,Soybean oil,846.0
+2009-08-01,Soybean oil,903.0
+2009-09-01,Soybean oil,858.0
+2009-10-01,Soybean oil,897.0
+2009-11-01,Soybean oil,932.0
+2009-12-01,Soybean oil,940.0
+2010-01-01,Soybean oil,921.0
+2010-02-01,Soybean oil,909.0
+2010-03-01,Soybean oil,911.0
+2010-04-01,Soybean oil,903.0
+2010-05-01,Soybean oil,859.0
+2010-06-01,Soybean oil,860.0
+2010-07-01,Soybean oil,911.0
+2010-08-01,Soybean oil,998.0
+2010-09-01,Soybean oil,1035.0
+2010-10-01,Soybean oil,1147.0
+2010-11-01,Soybean oil,1232.0
+2010-12-01,Soybean oil,1325.0
+2011-01-01,Soybean oil,1366.0
+2011-02-01,Soybean oil,1360.0
+2011-03-01,Soybean oil,1307.0
+2011-04-01,Soybean oil,1310.0
+2011-05-01,Soybean oil,1296.0
+2011-06-01,Soybean oil,1319.0
+2011-07-01,Soybean oil,1337.0
+2011-08-01,Soybean oil,1328.0
+2011-09-01,Soybean oil,1308.0
+2011-10-01,Soybean oil,1223.0
+2011-11-01,Soybean oil,1214.0
+2011-12-01,Soybean oil,1203.0
+2012-01-01,Soybean oil,1216.0
+2012-02-01,Soybean oil,1249.0
+2012-03-01,Soybean oil,1285.0
+2012-04-01,Soybean oil,1309.0
+2012-05-01,Soybean oil,1221.0
+2012-06-01,Soybean oil,1182.0
+2012-07-01,Soybean oil,1239.0
+2012-08-01,Soybean oil,1250.0
+2012-09-01,Soybean oil,1281.0
+2012-10-01,Soybean oil,1178.0
+2012-11-01,Soybean oil,1138.0
+2012-12-01,Soybean oil,1159.0
+2013-01-01,Soybean oil,1192.0
+2013-02-01,Soybean oil,1173.0
+2013-03-01,Soybean oil,1117.0
+2013-04-01,Soybean oil,1095.0
+2013-05-01,Soybean oil,1073.0
+2013-06-01,Soybean oil,1038.0
+2013-07-01,Soybean oil,990.0
+2013-08-01,Soybean oil,995.0
+2013-09-01,Soybean oil,1020.0
+2013-10-01,Soybean oil,991.0
+2013-11-01,Soybean oil,990.0
+2013-12-01,Soybean oil,991.0
+2014-01-01,Soybean oil,942.0
+2014-02-01,Soybean oil,971.0
+2014-03-01,Soybean oil,997.0
+2014-04-01,Soybean oil,1002.0
+2014-05-01,Soybean oil,962.0
+2014-06-01,Soybean oil,926.0
+2014-07-01,Soybean oil,897.0
+2014-08-01,Soybean oil,862.0
+2014-09-01,Soybean oil,840.0
+2014-10-01,Soybean oil,833.0
+2014-11-01,Soybean oil,826.0
+2014-12-01,Soybean oil,815.0
+2015-01-01,Soybean oil,797.0
+2015-02-01,Soybean oil,763.0
+2015-03-01,Soybean oil,750.0
+2015-04-01,Soybean oil,748.0
+2015-05-01,Soybean oil,785.0
+2015-06-01,Soybean oil,788.0
+2015-07-01,Soybean oil,752.0
+2015-08-01,Soybean oil,728.0
+2015-09-01,Soybean oil,720.0
+2015-10-01,Soybean oil,743.0
+2015-11-01,Soybean oil,727.0
+2015-12-01,Soybean oil,766.0
+2016-01-01,Soybean oil,736.0
+2016-02-01,Soybean oil,767.0
+2016-03-01,Soybean oil,766.0
+2016-04-01,Soybean oil,794.0
+2016-05-01,Soybean oil,796.0
+2016-06-01,Soybean oil,800.0
+2016-07-01,Soybean oil,797.0
+2016-08-01,Soybean oil,824.0
+2016-09-01,Soybean oil,837.0
+2016-10-01,Soybean oil,861.0
+2016-11-01,Soybean oil,885.0
+2016-12-01,Soybean oil,917.0
+2017-01-01,Soybean oil,877.0
+2017-02-01,Soybean oil,840.0
+2017-03-01,Soybean oil,815.0
+2017-04-01,Soybean oil,794.0
+2017-05-01,Soybean oil,825.0
+2017-06-01,Soybean oil,833.0
+2017-07-01,Soybean oil,836.0
+2017-08-01,Soybean oil,862.0
+2017-09-01,Soybean oil,889.0
+2017-10-01,Soybean oil,881.0
+2017-11-01,Soybean oil,887.0
+2017-12-01,Soybean oil,867.0
+2018-01-01,Soybean oil,871.0
+2018-02-01,Soybean oil,844.0
+2018-03-01,Soybean oil,837.0
+2018-04-01,Soybean oil,832.0
+2018-05-01,Soybean oil,793.0
+2018-06-01,Soybean oil,789.0
+2018-07-01,Soybean oil,780.0
+2018-08-01,Soybean oil,762.0
+2018-09-01,Soybean oil,754.0
+2018-10-01,Soybean oil,752.0
+2018-11-01,Soybean oil,729.0
+2018-12-01,Soybean oil,728.0
+2019-01-01,Soybean oil,748.0
+2019-02-01,Soybean oil,773.0
+2019-03-01,Soybean oil,750.0
+2019-04-01,Soybean oil,734.0
+2019-05-01,Soybean oil,743.0
+2019-06-01,Soybean oil,743.0
+2019-07-01,Soybean oil,748.0
+2019-08-01,Soybean oil,793.0
+2019-09-01,Soybean oil,779.0
+2019-10-01,Soybean oil,771.0
+2019-11-01,Soybean oil,770.0
+2019-12-01,Soybean oil,834.0
+2020-01-01,Soybean oil,876.0
+2020-02-01,Soybean oil,800.0
+2020-03-01,Soybean oil,748.0
+2020-04-01,Soybean oil,680.0
+2020-05-01,Soybean oil,685.0
+2020-06-01,Soybean oil,756.0
+2020-07-01,Soybean oil,821.0
+2020-08-01,Soybean oil,867.0
+2020-09-01,Soybean oil,906.0
+2020-10-01,Soybean oil,915.0
+2020-11-01,Soybean oil,974.0
+2020-12-01,Soybean oil,1026.0
+2021-01-01,Soybean oil,1099.0
+2021-02-01,Soybean oil,1124.0
+2021-03-01,Soybean oil,1285.0
+2021-04-01,Soybean oil,1386.0
+2021-05-01,Soybean oil,1575.0
+2021-06-01,Soybean oil,1518.0
+2021-07-01,Soybean oil,1468.0
+2021-08-01,Soybean oil,1434.0
+2021-09-01,Soybean oil,1399.0
+2021-10-01,Soybean oil,1484.0
+2021-11-01,Soybean oil,1443.0
+2021-12-01,Soybean oil,1411.0
+2022-01-01,Soybean oil,1470.0
+2022-02-01,Soybean oil,1596.0
+2022-03-01,Soybean oil,1957.0
+2022-04-01,Soybean oil,1948.0
+2022-05-01,Soybean oil,1963.0
+2022-06-01,Soybean oil,1752.0
+2022-07-01,Soybean oil,1533.0
+2022-08-01,Soybean oil,1599.0
+2022-09-01,Soybean oil,1548.0
+2022-10-01,Soybean oil,1576.0
+2022-11-01,Soybean oil,1652.0
+2022-12-01,Soybean oil,1409.0
+2023-01-01,Soybean oil,1352.0
+2023-02-01,Soybean oil,1243.0
+2023-03-01,Soybean oil,1113.0
+2023-04-01,Soybean oil,1030.0
+2023-05-01,Soybean oil,988.0
+2023-06-01,Soybean oil,1007.0
+2023-07-01,Soybean oil,1136.0
+2023-08-01,Soybean oil,1127.0
+2023-09-01,Soybean oil,1112.0
+2023-10-01,Soybean oil,1134.0
+2023-11-01,Soybean oil,1118.0
+2023-12-01,Soybean oil,1062.0
+2024-01-01,Soybean oil,971.0
+2024-02-01,Soybean oil,912.0
+2024-03-01,Soybean oil,965.0
+2024-04-01,Soybean oil,959.0
+2024-05-01,Soybean oil,988.0
+2024-06-01,Soybean oil,1011.0
+2024-07-01,Soybean oil,1079.0
+2024-08-01,Soybean oil,1031.0
+2024-09-01,Soybean oil,1044.0
+2024-10-01,Soybean oil,1095.0
+2024-11-01,Soybean oil,1145.0
+2024-12-01,Soybean oil,1064.0
+2025-01-01,Soybean oil,1048.0
+2025-02-01,Soybean oil,1069.0
+2025-03-01,Soybean oil,1011.0
+2025-04-01,Soybean oil,1120.0
+2025-05-01,Soybean oil,1163.0
+2025-06-01,Soybean oil,1178.0
+2025-07-01,Soybean oil,1307.0
+2025-08-01,Soybean oil,1245.0
+2025-09-01,Soybean oil,1159.0
+2025-10-01,Soybean oil,1132.0
+2025-11-01,Soybean oil,1128.0
+2025-12-01,Soybean oil,1116.0
+2026-01-01,Soybean oil,1154.0
+2026-02-01,Soybean oil,1282.0
+2026-03-01,Soybean oil,1493.0
+2026-04-01,Soybean oil,1643.0
+2026-05-01,Soybean oil,1781.0
+2026-06-01,Soybean oil,1740.0
+2026-07-01,Soybean oil,1658.0
+2026-08-01,Soybean oil,1639.0
+2026-09-01,Soybean oil,1615.0
+2002-02-01,Rapeseed oil,423.0
+2002-03-01,Rapeseed oil,416.0
+2002-04-01,Rapeseed oil,411.0
+2002-05-01,Rapeseed oil,415.0
+2002-06-01,Rapeseed oil,451.0
+2002-07-01,Rapeseed oil,477.0
+2002-08-01,Rapeseed oil,521.0
+2002-09-01,Rapeseed oil,525.0
+2002-10-01,Rapeseed oil,539.0
+2002-11-01,Rapeseed oil,593.0
+2002-12-01,Rapeseed oil,616.0
+2003-01-01,Rapeseed oil,624.0
+2003-02-01,Rapeseed oil,586.0
+2003-03-01,Rapeseed oil,552.0
+2003-04-01,Rapeseed oil,557.0
+2003-05-01,Rapeseed oil,607.0
+2003-06-01,Rapeseed oil,612.0
+2003-07-01,Rapeseed oil,583.0
+2003-08-01,Rapeseed oil,553.0
+2003-09-01,Rapeseed oil,564.0
+2003-10-01,Rapeseed oil,616.0
+2003-11-01,Rapeseed oil,620.0
+2003-12-01,Rapeseed oil,649.0
+2004-01-01,Rapeseed oil,675.0
+2004-02-01,Rapeseed oil,705.0
+2004-03-01,Rapeseed oil,688.0
+2004-04-01,Rapeseed oil,645.0
+2004-05-01,Rapeseed oil,701.0
+2004-06-01,Rapeseed oil,700.0
+2004-07-01,Rapeseed oil,651.0
+2004-08-01,Rapeseed oil,668.0
+2004-09-01,Rapeseed oil,658.0
+2004-10-01,Rapeseed oil,669.0
+2004-11-01,Rapeseed oil,685.0
+2004-12-01,Rapeseed oil,710.0
+2005-01-01,Rapeseed oil,684.0
+2005-02-01,Rapeseed oil,647.0
+2005-03-01,Rapeseed oil,664.0
+2005-04-01,Rapeseed oil,652.0
+2005-05-01,Rapeseed oil,653.0
+2005-06-01,Rapeseed oil,642.0
+2005-07-01,Rapeseed oil,645.0
+2005-08-01,Rapeseed oil,654.0
+2005-09-01,Rapeseed oil,688.0
+2005-10-01,Rapeseed oil,734.0
+2005-11-01,Rapeseed oil,727.0
+2005-12-01,Rapeseed oil,712.0
+2006-01-01,Rapeseed oil,729.0
+2006-02-01,Rapeseed oil,716.0
+2006-03-01,Rapeseed oil,739.0
+2006-04-01,Rapeseed oil,774.0
+2006-05-01,Rapeseed oil,828.0
+2006-06-01,Rapeseed oil,830.0
+2006-07-01,Rapeseed oil,821.0
+2006-08-01,Rapeseed oil,809.0
+2006-09-01,Rapeseed oil,786.0
+2006-10-01,Rapeseed oil,784.0
+2006-11-01,Rapeseed oil,822.0
+2006-12-01,Rapeseed oil,854.0
+2007-01-01,Rapeseed oil,823.0
+2007-02-01,Rapeseed oil,790.0
+2007-03-01,Rapeseed oil,772.0
+2007-04-01,Rapeseed oil,808.0
+2007-05-01,Rapeseed oil,845.0
+2007-06-01,Rapeseed oil,868.0
+2007-07-01,Rapeseed oil,926.0
+2007-08-01,Rapeseed oil,958.0
+2007-09-01,Rapeseed oil,1045.0
+2007-10-01,Rapeseed oil,1147.0
+2007-11-01,Rapeseed oil,1252.0
+2007-12-01,Rapeseed oil,1337.0
+2008-01-01,Rapeseed oil,1390.0
+2008-02-01,Rapeseed oil,1430.0
+2008-03-01,Rapeseed oil,1510.0
+2008-04-01,Rapeseed oil,1471.0
+2008-05-01,Rapeseed oil,1525.0
+2008-06-01,Rapeseed oil,1592.0
+2008-07-01,Rapeseed oil,1549.0
+2008-08-01,Rapeseed oil,1353.0
+2008-09-01,Rapeseed oil,1238.0
+2008-10-01,Rapeseed oil,1041.0
+2008-11-01,Rapeseed oil,975.0
+2008-12-01,Rapeseed oil,838.0
+2009-01-01,Rapeseed oil,832.0
+2009-02-01,Rapeseed oil,802.0
+2009-03-01,Rapeseed oil,777.0
+2009-04-01,Rapeseed oil,830.0
+2009-05-01,Rapeseed oil,947.0
+2009-06-01,Rapeseed oil,917.0
+2009-07-01,Rapeseed oil,852.0
+2009-08-01,Rapeseed oil,884.0
+2009-09-01,Rapeseed oil,855.0
+2009-10-01,Rapeseed oil,894.0
+2009-11-01,Rapeseed oil,934.0
+2009-12-01,Rapeseed oil,938.0
+2010-01-01,Rapeseed oil,914.0
+2010-02-01,Rapeseed oil,901.0
+2010-03-01,Rapeseed oil,910.0
+2010-04-01,Rapeseed oil,909.0
+2010-05-01,Rapeseed oil,862.0
+2010-06-01,Rapeseed oil,876.0
+2010-07-01,Rapeseed oil,947.0
+2010-08-01,Rapeseed oil,1013.0
+2010-09-01,Rapeseed oil,1033.0
+2010-10-01,Rapeseed oil,1150.0
+2010-11-01,Rapeseed oil,1242.0
+2010-12-01,Rapeseed oil,1383.0
+2011-01-01,Rapeseed oil,1441.0
+2011-02-01,Rapeseed oil,1403.0
+2011-03-01,Rapeseed oil,1412.0
+2011-04-01,Rapeseed oil,1447.0
+2011-05-01,Rapeseed oil,1407.0
+2011-06-01,Rapeseed oil,1402.0
+2011-07-01,Rapeseed oil,1393.0
+2011-08-01,Rapeseed oil,1351.0
+2011-09-01,Rapeseed oil,1310.0
+2011-10-01,Rapeseed oil,1271.0
+2011-11-01,Rapeseed oil,1274.0
+2011-12-01,Rapeseed oil,1245.0
+2012-01-01,Rapeseed oil,1253.0
+2012-02-01,Rapeseed oil,1288.0
+2012-03-01,Rapeseed oil,1289.0
+2012-04-01,Rapeseed oil,1304.0
+2012-05-01,Rapeseed oil,1235.0
+2012-06-01,Rapeseed oil,1183.0
+2012-07-01,Rapeseed oil,1215.0
+2012-08-01,Rapeseed oil,1231.0
+2012-09-01,Rapeseed oil,1269.0
+2012-10-01,Rapeseed oil,1214.0
+2012-11-01,Rapeseed oil,1185.0
+2012-12-01,Rapeseed oil,1188.0
+2013-01-01,Rapeseed oil,1211.0
+2013-02-01,Rapeseed oil,1217.0
+2013-03-01,Rapeseed oil,1162.0
+2013-04-01,Rapeseed oil,1132.0
+2013-05-01,Rapeseed oil,1117.0
+2013-06-01,Rapeseed oil,1147.0
+2013-07-01,Rapeseed oil,1009.0
+2013-08-01,Rapeseed oil,994.0
+2013-09-01,Rapeseed oil,984.0
+2013-10-01,Rapeseed oil,1011.0
+2013-11-01,Rapeseed oil,1022.0
+2013-12-01,Rapeseed oil,1007.0
+2014-01-01,Rapeseed oil,948.0
+2014-02-01,Rapeseed oil,972.0
+2014-03-01,Rapeseed oil,1010.0
+2014-04-01,Rapeseed oil,1011.0
+2014-05-01,Rapeseed oil,955.0
+2014-06-01,Rapeseed oil,948.0
+2014-07-01,Rapeseed oil,892.0
+2014-08-01,Rapeseed oil,852.0
+2014-09-01,Rapeseed oil,836.0
+2014-10-01,Rapeseed oil,859.0
+2014-11-01,Rapeseed oil,841.0
+2014-12-01,Rapeseed oil,815.0
+2015-01-01,Rapeseed oil,778.0
+2015-02-01,Rapeseed oil,763.0
+2015-03-01,Rapeseed oil,751.0
+2015-04-01,Rapeseed oil,748.0
+2015-05-01,Rapeseed oil,770.0
+2015-06-01,Rapeseed oil,842.0
+2015-07-01,Rapeseed oil,810.0
+2015-08-01,Rapeseed oil,754.0
+2015-09-01,Rapeseed oil,772.0
+2015-10-01,Rapeseed oil,809.0
+2015-11-01,Rapeseed oil,800.0
+2015-12-01,Rapeseed oil,821.0
+2016-01-01,Rapeseed oil,781.0
+2016-02-01,Rapeseed oil,780.0
+2016-03-01,Rapeseed oil,766.0
+2016-04-01,Rapeseed oil,809.0
+2016-05-01,Rapeseed oil,806.0
+2016-06-01,Rapeseed oil,793.0
+2016-07-01,Rapeseed oil,768.0
+2016-08-01,Rapeseed oil,818.0
+2016-09-01,Rapeseed oil,850.0
+2016-10-01,Rapeseed oil,914.0
+2016-11-01,Rapeseed oil,918.0
+2016-12-01,Rapeseed oil,930.0
+2017-01-01,Rapeseed oil,891.0
+2017-02-01,Rapeseed oil,874.0
+2017-03-01,Rapeseed oil,847.0
+2017-04-01,Rapeseed oil,839.0
+2017-05-01,Rapeseed oil,842.0
+2017-06-01,Rapeseed oil,847.0
+2017-07-01,Rapeseed oil,906.0
+2017-08-01,Rapeseed oil,875.0
+2017-09-01,Rapeseed oil,873.0
+2017-10-01,Rapeseed oil,897.0
+2017-11-01,Rapeseed oil,963.0
+2017-12-01,Rapeseed oil,902.0
+2018-01-01,Rapeseed oil,848.0
+2018-02-01,Rapeseed oil,827.0
+2018-03-01,Rapeseed oil,800.0
+2018-04-01,Rapeseed oil,793.0
+2018-05-01,Rapeseed oil,811.0
+2018-06-01,Rapeseed oil,838.0
+2018-07-01,Rapeseed oil,849.0
+2018-08-01,Rapeseed oil,854.0
+2018-09-01,Rapeseed oil,821.0
+2018-10-01,Rapeseed oil,850.0
+2018-11-01,Rapeseed oil,840.0
+2018-12-01,Rapeseed oil,827.0
+2019-01-01,Rapeseed oil,860.0
+2019-02-01,Rapeseed oil,830.0
+2019-03-01,Rapeseed oil,809.0
+2019-04-01,Rapeseed oil,806.0
+2019-05-01,Rapeseed oil,816.0
+2019-06-01,Rapeseed oil,840.0
+2019-07-01,Rapeseed oil,845.0
+2019-08-01,Rapeseed oil,877.0
+2019-09-01,Rapeseed oil,903.0
+2019-10-01,Rapeseed oil,909.0
+2019-11-01,Rapeseed oil,891.0
+2019-12-01,Rapeseed oil,901.0
+2020-01-01,Rapeseed oil,945.0
+2020-02-01,Rapeseed oil,902.0
+2020-03-01,Rapeseed oil,797.0
+2020-04-01,Rapeseed oil,759.0
+2020-05-01,Rapeseed oil,800.0
+2020-06-01,Rapeseed oil,851.0
+2020-07-01,Rapeseed oil,890.0
+2020-08-01,Rapeseed oil,922.0
+2020-09-01,Rapeseed oil,938.0
+2020-10-01,Rapeseed oil,928.0
+2020-11-01,Rapeseed oil,1048.0
+2020-12-01,Rapeseed oil,1098.0
+2021-01-01,Rapeseed oil,1141.0
+2021-02-01,Rapeseed oil,1272.0
+2021-03-01,Rapeseed oil,1322.0
+2021-04-01,Rapeseed oil,1312.0
+2021-05-01,Rapeseed oil,1531.0
+2021-06-01,Rapeseed oil,1528.0
+2021-07-01,Rapeseed oil,1410.0
+2021-08-01,Rapeseed oil,1519.0
+2021-09-01,Rapeseed oil,1629.0
+2021-10-01,Rapeseed oil,1795.0
+2021-11-01,Rapeseed oil,1825.0
+2021-12-01,Rapeseed oil,1743.0
+2022-01-01,Rapeseed oil,1865.0
+2022-02-01,Rapeseed oil,1744.0
+2022-03-01,Rapeseed oil,2162.0
+2022-04-01,Rapeseed oil,2266.0
+2022-05-01,Rapeseed oil,2218.0
+2022-06-01,Rapeseed oil,2001.0
+2022-07-01,Rapeseed oil,1737.0
+2022-08-01,Rapeseed oil,1639.0
+2022-09-01,Rapeseed oil,1402.0
+2022-10-01,Rapeseed oil,1408.0
+2022-11-01,Rapeseed oil,1378.0
+2022-12-01,Rapeseed oil,1260.0
+2023-01-01,Rapeseed oil,1224.0
+2023-02-01,Rapeseed oil,1189.0
+2023-03-01,Rapeseed oil,1054.0
+2023-04-01,Rapeseed oil,1026.0
+2023-05-01,Rapeseed oil,967.0
+2023-06-01,Rapeseed oil,991.0
+2023-07-01,Rapeseed oil,1108.0
+2023-08-01,Rapeseed oil,1067.0
+2023-09-01,Rapeseed oil,1047.0
+2023-10-01,Rapeseed oil,1060.0
+2023-11-01,Rapeseed oil,1039.0
+2023-12-01,Rapeseed oil,1010.0
+2024-01-01,Rapeseed oil,972.0
+2024-02-01,Rapeseed oil,963.0
+2024-03-01,Rapeseed oil,1029.0
+2024-04-01,Rapeseed oil,1059.0
+2024-05-01,Rapeseed oil,1104.0
+2024-06-01,Rapeseed oil,1099.0
+2024-07-01,Rapeseed oil,1118.0
+2024-08-01,Rapeseed oil,1080.0
+2024-09-01,Rapeseed oil,1083.0
+2024-10-01,Rapeseed oil,1142.0
+2024-11-01,Rapeseed oil,1243.0
+2024-12-01,Rapeseed oil,1181.0
+2025-01-01,Rapeseed oil,1149.0
+2025-02-01,Rapeseed oil,1159.0
+2025-03-01,Rapeseed oil,1193.0
+2025-04-01,Rapeseed oil,1256.0
+2025-05-01,Rapeseed oil,1241.0
+2025-06-01,Rapeseed oil,1252.0
+2025-07-01,Rapeseed oil,1202.0
+2025-08-01,Rapeseed oil,1213.0
+2025-09-01,Rapeseed oil,1268.0
+2025-10-01,Rapeseed oil,1264.0
+2025-11-01,Rapeseed oil,1259.0
+2025-12-01,Rapeseed oil,1258.0
+2026-01-01,Rapeseed oil,1223.0
+2026-02-01,Rapeseed oil,1275.0
+2026-03-01,Rapeseed oil,1304.0
+2026-04-01,Rapeseed oil,1345.0
+2026-05-01,Rapeseed oil,1488.0
+2026-06-01,Rapeseed oil,1522.0
+2026-07-01,Rapeseed oil,1488.0
+2026-08-01,Rapeseed oil,1474.0
+2026-09-01,Rapeseed oil,1440.0
+2002-02-01,Sunflower oil,578.0
+2002-03-01,Sunflower oil,557.0
+2002-04-01,Sunflower oil,552.0
+2002-05-01,Sunflower oil,574.0
+2002-06-01,Sunflower oil,595.0
+2002-08-01,Sunflower oil,610.0
+2003-01-01,Sunflower oil,612.0
+2003-02-01,Sunflower oil,595.0
+2003-03-01,Sunflower oil,565.0
+2003-04-01,Sunflower oil,578.0
+2003-05-01,Sunflower oil,595.0
+2003-06-01,Sunflower oil,609.0
+2003-07-01,Sunflower oil,575.0
+2003-08-01,Sunflower oil,543.0
+2003-09-01,Sunflower oil,545.0
+2003-10-01,Sunflower oil,615.0
+2003-11-01,Sunflower oil,628.0
+2003-12-01,Sunflower oil,660.0
+2004-01-01,Sunflower oil,689.0
+2004-02-01,Sunflower oil,731.0
+2004-03-01,Sunflower oil,712.0
+2004-04-01,Sunflower oil,696.0
+2004-05-01,Sunflower oil,684.0
+2004-06-01,Sunflower oil,632.0
+2004-07-01,Sunflower oil,624.0
+2004-08-01,Sunflower oil,632.0
+2004-09-01,Sunflower oil,657.0
+2004-10-01,Sunflower oil,701.0
+2004-11-01,Sunflower oil,727.0
+2004-12-01,Sunflower oil,724.0
+2005-01-01,Sunflower oil,699.0
+2005-02-01,Sunflower oil,695.0
+2005-03-01,Sunflower oil,714.0
+2005-04-01,Sunflower oil,695.0
+2005-05-01,Sunflower oil,700.0
+2005-06-01,Sunflower oil,706.0
+2005-07-01,Sunflower oil,708.0
+2005-08-01,Sunflower oil,682.0
+2005-09-01,Sunflower oil,683.0
+2005-10-01,Sunflower oil,646.0
+2005-11-01,Sunflower oil,598.0
+2005-12-01,Sunflower oil,602.0
+2006-01-01,Sunflower oil,591.0
+2006-02-01,Sunflower oil,595.0
+2006-03-01,Sunflower oil,606.0
+2006-04-01,Sunflower oil,659.0
+2006-05-01,Sunflower oil,679.0
+2006-06-01,Sunflower oil,666.0
+2006-07-01,Sunflower oil,647.0
+2006-08-01,Sunflower oil,666.0
+2006-09-01,Sunflower oil,669.0
+2006-10-01,Sunflower oil,666.0
+2006-11-01,Sunflower oil,722.0
+2006-12-01,Sunflower oil,730.0
+2007-01-01,Sunflower oil,719.0
+2007-02-01,Sunflower oil,709.0
+2007-03-01,Sunflower oil,713.0
+2007-04-01,Sunflower oil,755.0
+2007-05-01,Sunflower oil,831.0
+2007-06-01,Sunflower oil,916.0
+2007-07-01,Sunflower oil,999.0
+2007-08-01,Sunflower oil,1114.0
+2007-09-01,Sunflower oil,1279.0
+2007-10-01,Sunflower oil,1358.0
+2007-11-01,Sunflower oil,1401.0
+2007-12-01,Sunflower oil,1469.0
+2008-01-01,Sunflower oil,1709.0
+2008-02-01,Sunflower oil,1839.0
+2008-03-01,Sunflower oil,1863.0
+2008-04-01,Sunflower oil,1838.0
+2008-05-01,Sunflower oil,1962.0
+2008-06-01,Sunflower oil,2045.0
+2008-07-01,Sunflower oil,1692.0
+2008-08-01,Sunflower oil,1319.0
+2008-09-01,Sunflower oil,1176.0
+2008-10-01,Sunflower oil,950.0
+2008-11-01,Sunflower oil,835.0
+2008-12-01,Sunflower oil,759.0
+2009-01-01,Sunflower oil,817.0
+2009-02-01,Sunflower oil,805.0
+2009-03-01,Sunflower oil,757.0
+2009-04-01,Sunflower oil,843.0
+2009-05-01,Sunflower oil,941.0
+2009-06-01,Sunflower oil,907.0
+2009-07-01,Sunflower oil,804.0
+2009-08-01,Sunflower oil,820.0
+2009-09-01,Sunflower oil,809.0
+2009-10-01,Sunflower oil,846.0
+2009-11-01,Sunflower oil,921.0
+2009-12-01,Sunflower oil,986.0
+2010-01-01,Sunflower oil,968.0
+2010-02-01,Sunflower oil,948.0
+2010-03-01,Sunflower oil,949.0
+2010-04-01,Sunflower oil,924.0
+2010-05-01,Sunflower oil,910.0
+2010-06-01,Sunflower oil,889.0
+2010-07-01,Sunflower oil,937.0
+2010-08-01,Sunflower oil,1074.0
+2010-09-01,Sunflower oil,1114.0
+2010-10-01,Sunflower oil,1284.0
+2010-11-01,Sunflower oil,1441.0
+2010-12-01,Sunflower oil,1454.0
+2011-01-01,Sunflower oil,1492.0
+2011-02-01,Sunflower oil,1705.0
+2011-03-01,Sunflower oil,1637.0
+2011-04-01,Sunflower oil,1634.0
+2011-05-01,Sunflower oil,1644.0
+2011-06-01,Sunflower oil,1699.0
+2011-07-01,Sunflower oil,1672.0
+2011-08-01,Sunflower oil,1671.0
+2011-09-01,Sunflower oil,1592.0
+2011-10-01,Sunflower oil,1484.0
+2011-11-01,Sunflower oil,1503.0
+2011-12-01,Sunflower oil,1440.0
+2012-01-01,Sunflower oil,1452.0
+2012-02-01,Sunflower oil,1485.0
+2012-03-01,Sunflower oil,1501.0
+2012-04-01,Sunflower oil,1552.0
+2012-05-01,Sunflower oil,1522.0
+2012-06-01,Sunflower oil,1430.0
+2012-07-01,Sunflower oil,1472.0
+2012-08-01,Sunflower oil,1525.0
+2012-09-01,Sunflower oil,1572.0
+2012-10-01,Sunflower oil,1303.0
+2012-11-01,Sunflower oil,1285.0
+2012-12-01,Sunflower oil,1272.0
+2013-01-01,Sunflower oil,1298.0
+2013-02-01,Sunflower oil,1286.0
+2013-03-01,Sunflower oil,1250.0
+2013-04-01,Sunflower oil,1221.0
+2013-05-01,Sunflower oil,1228.0
+2013-06-01,Sunflower oil,1245.0
+2013-07-01,Sunflower oil,1211.0
+2013-08-01,Sunflower oil,1112.0
+2013-09-01,Sunflower oil,1006.0
+2013-10-01,Sunflower oil,1008.0
+2013-11-01,Sunflower oil,1004.0
+2013-12-01,Sunflower oil,996.0
+2014-01-01,Sunflower oil,952.0
+2014-02-01,Sunflower oil,953.0
+2014-03-01,Sunflower oil,985.0
+2014-04-01,Sunflower oil,952.0
+2014-05-01,Sunflower oil,952.0
+2014-06-01,Sunflower oil,942.0
+2014-07-01,Sunflower oil,908.0
+2014-08-01,Sunflower oil,854.0
+2014-09-01,Sunflower oil,834.0
+2014-10-01,Sunflower oil,888.0
+2014-11-01,Sunflower oil,923.0
+2014-12-01,Sunflower oil,901.0
+2015-01-01,Sunflower oil,871.0
+2015-02-01,Sunflower oil,825.0
+2015-03-01,Sunflower oil,805.0
+2015-04-01,Sunflower oil,834.0
+2015-05-01,Sunflower oil,916.0
+2015-06-01,Sunflower oil,928.0
+2015-07-01,Sunflower oil,917.0
+2015-08-01,Sunflower oil,895.0
+2015-09-01,Sunflower oil,897.0
+2015-10-01,Sunflower oil,962.0
+2015-11-01,Sunflower oil,915.0
+2015-12-01,Sunflower oil,898.0
+2016-01-01,Sunflower oil,885.0
+2016-02-01,Sunflower oil,898.0
+2016-03-01,Sunflower oil,859.0
+2016-04-01,Sunflower oil,876.0
+2016-05-01,Sunflower oil,881.0
+2016-06-01,Sunflower oil,860.0
+2016-07-01,Sunflower oil,833.0
+2016-08-01,Sunflower oil,830.0
+2016-09-01,Sunflower oil,866.0
+2016-10-01,Sunflower oil,873.0
+2016-11-01,Sunflower oil,873.0
+2016-12-01,Sunflower oil,873.0
+2017-01-01,Sunflower oil,873.0
+2017-02-01,Sunflower oil,873.0
+2017-03-01,Sunflower oil,835.0
+2017-04-01,Sunflower oil,798.0
+2017-05-01,Sunflower oil,795.0
+2017-06-01,Sunflower oil,794.0
+2017-07-01,Sunflower oil,793.0
+2017-08-01,Sunflower oil,816.0
+2017-09-01,Sunflower oil,822.0
+2017-10-01,Sunflower oil,805.0
+2017-11-01,Sunflower oil,810.0
+2017-12-01,Sunflower oil,801.0
+2018-01-01,Sunflower oil,799.0
+2018-02-01,Sunflower oil,806.0
+2018-03-01,Sunflower oil,801.0
+2018-04-01,Sunflower oil,799.0
+2018-05-01,Sunflower oil,801.0
+2018-06-01,Sunflower oil,775.0
+2018-07-01,Sunflower oil,780.0
+2018-08-01,Sunflower oil,763.0
+2018-09-01,Sunflower oil,734.0
+2018-10-01,Sunflower oil,718.0
+2018-11-01,Sunflower oil,706.0
+2018-12-01,Sunflower oil,703.0
+2019-01-01,Sunflower oil,688.0
+2019-02-01,Sunflower oil,700.0
+2019-03-01,Sunflower oil,712.0
+2019-04-01,Sunflower oil,713.0
+2019-05-01,Sunflower oil,722.0
+2019-06-01,Sunflower oil,725.0
+2019-07-01,Sunflower oil,754.0
+2019-08-01,Sunflower oil,776.0
+2019-09-01,Sunflower oil,776.0
+2019-10-01,Sunflower oil,776.0
+2019-11-01,Sunflower oil,776.0
+2019-12-01,Sunflower oil,776.0
+2020-01-01,Sunflower oil,807.0
+2020-02-01,Sunflower oil,823.0
+2020-03-01,Sunflower oil,730.0
+2020-04-01,Sunflower oil,732.0
+2020-05-01,Sunflower oil,738.0
+2020-06-01,Sunflower oil,788.0
+2020-07-01,Sunflower oil,833.0
+2020-08-01,Sunflower oil,877.0
+2020-09-01,Sunflower oil,982.0
+2020-10-01,Sunflower oil,981.0
+2020-11-01,Sunflower oil,1109.0
+2020-12-01,Sunflower oil,1170.0
+2021-01-01,Sunflower oil,1276.0
+2021-02-01,Sunflower oil,1363.0
+2021-03-01,Sunflower oil,1611.0
+2021-04-01,Sunflower oil,1573.0
+2021-05-01,Sunflower oil,1585.0
+2021-06-01,Sunflower oil,1297.0
+2021-07-01,Sunflower oil,1282.0
+2021-08-01,Sunflower oil,1356.0
+2021-09-01,Sunflower oil,1310.0
+2021-10-01,Sunflower oil,1421.0
+2021-11-01,Sunflower oil,1416.0
+2021-12-01,Sunflower oil,1362.0
+2022-01-01,Sunflower oil,1412.0
+2022-02-01,Sunflower oil,1499.0
+2022-03-01,Sunflower oil,2361.0
+2022-04-01,Sunflower oil,2276.0
+2022-05-01,Sunflower oil,2079.0
+2022-06-01,Sunflower oil,1885.0
+2022-07-01,Sunflower oil,1557.0
+2022-08-01,Sunflower oil,1496.0
+2022-09-01,Sunflower oil,1305.0
+2022-10-01,Sunflower oil,1359.0
+2022-11-01,Sunflower oil,1347.0
+2022-12-01,Sunflower oil,1234.0
+2023-01-01,Sunflower oil,1218.0
+2023-02-01,Sunflower oil,1159.0
+2023-03-01,Sunflower oil,1075.0
+2023-04-01,Sunflower oil,1035.0
+2023-05-01,Sunflower oil,962.0
+2023-06-01,Sunflower oil,911.0
+2023-07-01,Sunflower oil,1039.0
+2023-08-01,Sunflower oil,989.0
+2023-09-01,Sunflower oil,895.0
+2023-10-01,Sunflower oil,910.0
+2023-11-01,Sunflower oil,944.0
+2023-12-01,Sunflower oil,944.0
+2024-01-01,Sunflower oil,943.0
+2024-02-01,Sunflower oil,925.0
+2024-03-01,Sunflower oil,951.0
+2024-04-01,Sunflower oil,971.0
+2024-05-01,Sunflower oil,1006.0
+2024-06-01,Sunflower oil,1043.0
+2024-07-01,Sunflower oil,1069.0
+2024-08-01,Sunflower oil,1049.0
+2024-09-01,Sunflower oil,1068.0
+2024-10-01,Sunflower oil,1206.0
+2024-11-01,Sunflower oil,1267.0
+2024-12-01,Sunflower oil,1223.0
+2025-01-01,Sunflower oil,1207.0
+2025-02-01,Sunflower oil,1220.0
+2025-03-01,Sunflower oil,1233.0
+2025-04-01,Sunflower oil,1225.0
+2025-05-01,Sunflower oil,1208.0
+2025-06-01,Sunflower oil,1196.0
+2025-07-01,Sunflower oil,1214.0
+2025-08-01,Sunflower oil,1274.0
+2025-09-01,Sunflower oil,1312.0
+2025-10-01,Sunflower oil,1363.0
+2025-11-01,Sunflower oil,1360.0
+2025-12-01,Sunflower oil,1352.0
+2026-01-01,Sunflower oil,1441.0
+2026-02-01,Sunflower oil,1445.0
+2026-03-01,Sunflower oil,1465.0
+2026-04-01,Sunflower oil,1485.0
+2026-05-01,Sunflower oil,1503.0
+2026-06-01,Sunflower oil,1508.0
+2026-07-01,Sunflower oil,1497.0
+2026-08-01,Sunflower oil,1484.0
+2026-09-01,Sunflower oil,1390.0
+1960-01-01,Groundnut oil **,334.0
+1960-02-01,Groundnut oil **,341.0
+1960-03-01,Groundnut oil **,338.0
+1960-04-01,Groundnut oil **,333.0
+1960-05-01,Groundnut oil **,335.0
+1960-06-01,Groundnut oil **,334.0
+1960-07-01,Groundnut oil **,336.0
+1960-08-01,Groundnut oil **,336.0
+1960-09-01,Groundnut oil **,323.0
+1960-10-01,Groundnut oil **,310.0
+1960-11-01,Groundnut oil **,303.0
+1960-12-01,Groundnut oil **,301.0
+1961-01-01,Groundnut oil **,331.0
+1961-02-01,Groundnut oil **,349.0
+1961-03-01,Groundnut oil **,373.0
+1961-04-01,Groundnut oil **,369.0
+1961-05-01,Groundnut oil **,352.0
+1961-06-01,Groundnut oil **,330.0
+1961-07-01,Groundnut oil **,328.0
+1961-08-01,Groundnut oil **,321.0
+1961-09-01,Groundnut oil **,301.0
+1961-10-01,Groundnut oil **,293.0
+1961-11-01,Groundnut oil **,297.0
+1961-12-01,Groundnut oil **,319.0
+1962-01-01,Groundnut oil **,328.0
+1962-02-01,Groundnut oil **,299.0
+1962-03-01,Groundnut oil **,291.0
+1962-04-01,Groundnut oil **,282.0
+1962-05-01,Groundnut oil **,270.0
+1962-06-01,Groundnut oil **,265.0
+1962-07-01,Groundnut oil **,267.0
+1962-08-01,Groundnut oil **,265.0
+1962-09-01,Groundnut oil **,269.0
+1962-10-01,Groundnut oil **,252.0
+1962-11-01,Groundnut oil **,251.0
+1962-12-01,Groundnut oil **,254.0
+1963-01-01,Groundnut oil **,261.0
+1963-02-01,Groundnut oil **,265.0
+1963-03-01,Groundnut oil **,264.0
+1963-04-01,Groundnut oil **,262.0
+1963-05-01,Groundnut oil **,269.0
+1963-06-01,Groundnut oil **,274.0
+1963-07-01,Groundnut oil **,274.0
+1963-08-01,Groundnut oil **,265.0
+1963-09-01,Groundnut oil **,266.0
+1963-10-01,Groundnut oil **,276.0
+1963-11-01,Groundnut oil **,274.0
+1963-12-01,Groundnut oil **,272.0
+1964-01-01,Groundnut oil **,270.0
+1964-02-01,Groundnut oil **,258.0
+1964-03-01,Groundnut oil **,265.0
+1964-04-01,Groundnut oil **,273.0
+1964-05-01,Groundnut oil **,292.0
+1964-06-01,Groundnut oil **,317.0
+1964-07-01,Groundnut oil **,335.0
+1964-08-01,Groundnut oil **,324.0
+1964-09-01,Groundnut oil **,347.0
+1964-10-01,Groundnut oil **,371.0
+1964-11-01,Groundnut oil **,360.0
+1964-12-01,Groundnut oil **,373.0
+1965-01-01,Groundnut oil **,361.0
+1965-02-01,Groundnut oil **,373.0
+1965-03-01,Groundnut oil **,344.0
+1965-04-01,Groundnut oil **,326.0
+1965-05-01,Groundnut oil **,294.0
+1965-06-01,Groundnut oil **,297.0
+1965-07-01,Groundnut oil **,302.0
+1965-08-01,Groundnut oil **,299.0
+1965-09-01,Groundnut oil **,309.0
+1965-10-01,Groundnut oil **,324.0
+1965-11-01,Groundnut oil **,336.0
+1965-12-01,Groundnut oil **,322.0
+1966-01-01,Groundnut oil **,307.0
+1966-02-01,Groundnut oil **,300.0
+1966-03-01,Groundnut oil **,293.0
+1966-04-01,Groundnut oil **,286.0
+1966-05-01,Groundnut oil **,288.0
+1966-06-01,Groundnut oil **,288.0
+1966-07-01,Groundnut oil **,295.0
+1966-08-01,Groundnut oil **,305.0
+1966-09-01,Groundnut oil **,299.0
+1966-10-01,Groundnut oil **,292.0
+1966-11-01,Groundnut oil **,293.0
+1966-12-01,Groundnut oil **,311.0
+1967-01-01,Groundnut oil **,303.0
+1967-02-01,Groundnut oil **,297.0
+1967-03-01,Groundnut oil **,301.0
+1967-04-01,Groundnut oil **,292.0
+1967-05-01,Groundnut oil **,289.0
+1967-06-01,Groundnut oil **,294.0
+1967-07-01,Groundnut oil **,295.0
+1967-08-01,Groundnut oil **,292.0
+1967-09-01,Groundnut oil **,275.0
+1967-10-01,Groundnut oil **,259.0
+1967-11-01,Groundnut oil **,248.0
+1967-12-01,Groundnut oil **,251.0
+1968-01-01,Groundnut oil **,251.0
+1968-02-01,Groundnut oil **,255.0
+1968-03-01,Groundnut oil **,257.0
+1968-04-01,Groundnut oil **,260.0
+1968-05-01,Groundnut oil **,272.0
+1968-06-01,Groundnut oil **,279.0
+1968-07-01,Groundnut oil **,261.0
+1968-08-01,Groundnut oil **,267.0
+1968-09-01,Groundnut oil **,273.0
+1968-10-01,Groundnut oil **,270.0
+1968-11-01,Groundnut oil **,285.0
+1968-12-01,Groundnut oil **,320.0
+1969-01-01,Groundnut oil **,320.0
+1969-02-01,Groundnut oil **,346.0
+1969-03-01,Groundnut oil **,348.0
+1969-04-01,Groundnut oil **,340.0
+1969-05-01,Groundnut oil **,345.0
+1969-06-01,Groundnut oil **,315.0
+1969-07-01,Groundnut oil **,323.0
+1969-08-01,Groundnut oil **,310.0
+1969-09-01,Groundnut oil **,319.0
+1969-10-01,Groundnut oil **,331.0
+1969-11-01,Groundnut oil **,347.0
+1969-12-01,Groundnut oil **,335.0
+1970-01-01,Groundnut oil **,350.0
+1970-02-01,Groundnut oil **,347.0
+1970-03-01,Groundnut oil **,343.0
+1970-04-01,Groundnut oil **,359.0
+1970-05-01,Groundnut oil **,384.0
+1970-06-01,Groundnut oil **,383.0
+1970-07-01,Groundnut oil **,386.0
+1970-08-01,Groundnut oil **,392.0
+1970-09-01,Groundnut oil **,364.0
+1970-10-01,Groundnut oil **,390.0
+1970-11-01,Groundnut oil **,406.0
+1970-12-01,Groundnut oil **,438.0
+1971-01-01,Groundnut oil **,448.0
+1971-02-01,Groundnut oil **,480.0
+1971-03-01,Groundnut oil **,482.0
+1971-04-01,Groundnut oil **,463.0
+1971-05-01,Groundnut oil **,454.0
+1971-06-01,Groundnut oil **,441.0
+1971-07-01,Groundnut oil **,440.0
+1971-08-01,Groundnut oil **,440.0
+1971-09-01,Groundnut oil **,430.0
+1971-10-01,Groundnut oil **,404.0
+1971-11-01,Groundnut oil **,396.0
+1971-12-01,Groundnut oil **,411.0
+1972-01-01,Groundnut oil **,427.0
+1972-02-01,Groundnut oil **,438.0
+1972-03-01,Groundnut oil **,434.0
+1972-04-01,Groundnut oil **,440.0
+1972-05-01,Groundnut oil **,442.0
+1972-06-01,Groundnut oil **,422.0
+1972-07-01,Groundnut oil **,403.0
+1972-08-01,Groundnut oil **,414.0
+1972-09-01,Groundnut oil **,412.0
+1972-10-01,Groundnut oil **,401.0
+1972-11-01,Groundnut oil **,423.0
+1972-12-01,Groundnut oil **,456.0
+1973-01-01,Groundnut oil **,446.0
+1973-02-01,Groundnut oil **,461.0
+1973-03-01,Groundnut oil **,463.0
+1973-04-01,Groundnut oil **,474.0
+1973-05-01,Groundnut oil **,494.0
+1973-06-01,Groundnut oil **,525.0
+1973-07-01,Groundnut oil **,594.0
+1973-08-01,Groundnut oil **,598.0
+1973-09-01,Groundnut oil **,534.0
+1973-10-01,Groundnut oil **,561.0
+1973-11-01,Groundnut oil **,617.0
+1973-12-01,Groundnut oil **,790.0
+1974-01-01,Groundnut oil **,959.0
+1974-02-01,Groundnut oil **,1093.0
+1974-03-01,Groundnut oil **,1124.0
+1974-04-01,Groundnut oil **,1113.0
+1974-05-01,Groundnut oil **,1102.0
+1974-06-01,Groundnut oil **,1070.0
+1974-07-01,Groundnut oil **,1011.0
+1974-08-01,Groundnut oil **,1085.0
+1974-09-01,Groundnut oil **,1058.0
+1974-10-01,Groundnut oil **,1139.0
+1974-11-01,Groundnut oil **,1085.0
+1974-12-01,Groundnut oil **,1083.0
+1975-01-01,Groundnut oil **,1078.0
+1975-02-01,Groundnut oil **,1078.0
+1975-03-01,Groundnut oil **,965.0
+1975-04-01,Groundnut oil **,882.0
+1975-05-01,Groundnut oil **,727.0
+1975-06-01,Groundnut oil **,660.0
+1975-07-01,Groundnut oil **,813.0
+1975-08-01,Groundnut oil **,908.0
+1975-09-01,Groundnut oil **,871.0
+1975-10-01,Groundnut oil **,840.0
+1975-11-01,Groundnut oil **,755.0
+1975-12-01,Groundnut oil **,713.0
+1976-01-01,Groundnut oil **,720.0
+1976-02-01,Groundnut oil **,734.0
+1976-03-01,Groundnut oil **,669.0
+1976-04-01,Groundnut oil **,701.0
+1976-05-01,Groundnut oil **,643.0
+1976-06-01,Groundnut oil **,671.0
+1976-07-01,Groundnut oil **,420.0
+1976-08-01,Groundnut oil **,748.0
+1976-09-01,Groundnut oil **,808.0
+1976-10-01,Groundnut oil **,829.0
+1976-11-01,Groundnut oil **,834.0
+1976-12-01,Groundnut oil **,777.0
+1977-01-01,Groundnut oil **,933.0
+1977-02-01,Groundnut oil **,856.0
+1977-03-01,Groundnut oil **,871.0
+1977-04-01,Groundnut oil **,881.0
+1977-05-01,Groundnut oil **,897.0
+1977-06-01,Groundnut oil **,848.0
+1977-07-01,Groundnut oil **,804.0
+1977-08-01,Groundnut oil **,807.0
+1977-09-01,Groundnut oil **,773.0
+1977-10-01,Groundnut oil **,794.0
+1977-11-01,Groundnut oil **,852.0
+1977-12-01,Groundnut oil **,917.0
+1978-01-01,Groundnut oil **,956.0
+1978-02-01,Groundnut oil **,910.0
+1978-03-01,Groundnut oil **,1020.0
+1978-04-01,Groundnut oil **,1127.0
+1978-05-01,Groundnut oil **,1128.0
+1978-06-01,Groundnut oil **,1106.0
+1978-07-01,Groundnut oil **,1042.0
+1978-08-01,Groundnut oil **,1044.0
+1978-09-01,Groundnut oil **,1210.0
+1978-10-01,Groundnut oil **,1194.0
+1978-11-01,Groundnut oil **,1191.0
+1978-12-01,Groundnut oil **,1022.0
+1979-01-01,Groundnut oil **,976.0
+1979-02-01,Groundnut oil **,969.0
+1979-03-01,Groundnut oil **,972.0
+1979-04-01,Groundnut oil **,970.0
+1979-05-01,Groundnut oil **,925.0
+1979-06-01,Groundnut oil **,893.0
+1979-07-01,Groundnut oil **,913.0
+1979-08-01,Groundnut oil **,867.0
+1979-09-01,Groundnut oil **,872.0
+1979-10-01,Groundnut oil **,812.0
+1979-11-01,Groundnut oil **,775.0
+1979-12-01,Groundnut oil **,720.0
+1980-01-01,Groundnut oil **,744.0
+1980-02-01,Groundnut oil **,778.0
+1980-03-01,Groundnut oil **,720.0
+1980-04-01,Groundnut oil **,708.0
+1980-05-01,Groundnut oil **,733.0
+1980-06-01,Groundnut oil **,713.0
+1980-07-01,Groundnut oil **,860.0
+1980-08-01,Groundnut oil **,914.0
+1980-09-01,Groundnut oil **,928.0
+1980-10-01,Groundnut oil **,934.0
+1980-11-01,Groundnut oil **,1093.0
+1980-12-01,Groundnut oil **,1180.0
+1981-01-01,Groundnut oil **,1110.0
+1981-02-01,Groundnut oil **,1100.0
+1981-03-01,Groundnut oil **,1115.0
+1981-04-01,Groundnut oil **,1105.0
+1981-05-01,Groundnut oil **,1185.0
+1981-06-01,Groundnut oil **,1185.0
+1981-07-01,Groundnut oil **,1160.0
+1981-08-01,Groundnut oil **,1160.0
+1981-09-01,Groundnut oil **,1005.0
+1981-10-01,Groundnut oil **,863.0
+1981-11-01,Groundnut oil **,805.0
+1981-12-01,Groundnut oil **,720.0
+1982-01-01,Groundnut oil **,685.0
+1982-02-01,Groundnut oil **,685.0
+1982-03-01,Groundnut oil **,644.0
+1982-04-01,Groundnut oil **,679.0
+1982-05-01,Groundnut oil **,645.0
+1982-06-01,Groundnut oil **,599.0
+1982-07-01,Groundnut oil **,570.0
+1982-08-01,Groundnut oil **,572.0
+1982-09-01,Groundnut oil **,530.0
+1982-10-01,Groundnut oil **,470.0
+1982-11-01,Groundnut oil **,474.0
+1982-12-01,Groundnut oil **,466.0
+1983-01-01,Groundnut oil **,461.0
+1983-02-01,Groundnut oil **,452.0
+1983-03-01,Groundnut oil **,445.0
+1983-04-01,Groundnut oil **,495.0
+1983-05-01,Groundnut oil **,548.0
+1983-06-01,Groundnut oil **,593.0
+1983-07-01,Groundnut oil **,635.0
+1983-08-01,Groundnut oil **,969.0
+1983-09-01,Groundnut oil **,1052.0
+1983-10-01,Groundnut oil **,1054.0
+1983-11-01,Groundnut oil **,951.0
+1983-12-01,Groundnut oil **,876.0
+1984-01-01,Groundnut oil **,983.0
+1984-02-01,Groundnut oil **,1024.0
+1984-03-01,Groundnut oil **,1086.0
+1984-04-01,Groundnut oil **,1159.0
+1984-05-01,Groundnut oil **,1171.0
+1984-06-01,Groundnut oil **,1155.0
+1984-07-01,Groundnut oil **,1054.0
+1984-08-01,Groundnut oil **,984.0
+1984-09-01,Groundnut oil **,931.0
+1984-10-01,Groundnut oil **,836.0
+1984-11-01,Groundnut oil **,905.0
+1984-12-01,Groundnut oil **,912.0
+1985-01-01,Groundnut oil **,890.0
+1985-02-01,Groundnut oil **,873.0
+1985-03-01,Groundnut oil **,944.0
+1985-04-01,Groundnut oil **,1020.0
+1985-05-01,Groundnut oil **,1026.0
+1985-06-01,Groundnut oil **,974.0
+1985-07-01,Groundnut oil **,880.0
+1985-08-01,Groundnut oil **,896.0
+1985-09-01,Groundnut oil **,810.0
+1985-10-01,Groundnut oil **,808.0
+1985-11-01,Groundnut oil **,911.0
+1985-12-01,Groundnut oil **,827.0
+1986-01-01,Groundnut oil **,701.0
+1986-02-01,Groundnut oil **,580.0
+1986-03-01,Groundnut oil **,541.0
+1986-04-01,Groundnut oil **,578.0
+1986-05-01,Groundnut oil **,578.0
+1986-06-01,Groundnut oil **,560.0
+1986-07-01,Groundnut oil **,548.0
+1986-08-01,Groundnut oil **,561.0
+1986-09-01,Groundnut oil **,534.0
+1986-10-01,Groundnut oil **,572.0
+1986-11-01,Groundnut oil **,551.0
+1986-12-01,Groundnut oil **,529.0
+1987-01-01,Groundnut oil **,520.0
+1987-02-01,Groundnut oil **,500.0
+1987-03-01,Groundnut oil **,484.0
+1987-04-01,Groundnut oil **,507.0
+1987-05-01,Groundnut oil **,525.0
+1987-06-01,Groundnut oil **,513.0
+1987-07-01,Groundnut oil **,499.0
+1987-08-01,Groundnut oil **,467.0
+1987-09-01,Groundnut oil **,469.0
+1987-10-01,Groundnut oil **,502.0
+1987-11-01,Groundnut oil **,481.0
+1987-12-01,Groundnut oil **,530.0
+1988-01-01,Groundnut oil **,540.0
+1988-02-01,Groundnut oil **,503.0
+1988-03-01,Groundnut oil **,501.0
+1988-04-01,Groundnut oil **,515.0
+1988-05-01,Groundnut oil **,541.0
+1988-06-01,Groundnut oil **,637.0
+1988-07-01,Groundnut oil **,769.0
+1988-08-01,Groundnut oil **,696.0
+1988-09-01,Groundnut oil **,649.0
+1988-10-01,Groundnut oil **,606.0
+1988-11-01,Groundnut oil **,564.0
+1988-12-01,Groundnut oil **,563.0
+1989-01-01,Groundnut oil **,592.0
+1989-02-01,Groundnut oil **,630.0
+1989-03-01,Groundnut oil **,746.0
+1989-04-01,Groundnut oil **,753.0
+1989-05-01,Groundnut oil **,792.0
+1989-06-01,Groundnut oil **,802.0
+1989-07-01,Groundnut oil **,806.0
+1989-08-01,Groundnut oil **,820.0
+1989-09-01,Groundnut oil **,798.0
+1989-10-01,Groundnut oil **,813.0
+1989-11-01,Groundnut oil **,868.0
+1989-12-01,Groundnut oil **,877.0
+1990-01-01,Groundnut oil **,903.0
+1990-02-01,Groundnut oil **,933.0
+1990-03-01,Groundnut oil **,971.0
+1990-04-01,Groundnut oil **,938.0
+1990-05-01,Groundnut oil **,919.0
+1990-06-01,Groundnut oil **,931.0
+1990-07-01,Groundnut oil **,925.0
+1990-08-01,Groundnut oil **,963.0
+1990-09-01,Groundnut oil **,991.0
+1990-10-01,Groundnut oil **,1012.0
+1990-11-01,Groundnut oil **,1040.0
+1990-12-01,Groundnut oil **,1038.0
+1991-01-01,Groundnut oil **,1013.0
+1991-02-01,Groundnut oil **,1027.0
+1991-03-01,Groundnut oil **,1022.0
+1991-04-01,Groundnut oil **,986.0
+1991-05-01,Groundnut oil **,937.0
+1991-06-01,Groundnut oil **,919.0
+1991-07-01,Groundnut oil **,930.0
+1991-08-01,Groundnut oil **,929.0
+1991-09-01,Groundnut oil **,844.0
+1991-10-01,Groundnut oil **,799.0
+1991-11-01,Groundnut oil **,718.0
+1991-12-01,Groundnut oil **,614.0
+1992-01-01,Groundnut oil **,619.0
+1992-02-01,Groundnut oil **,605.0
+1992-03-01,Groundnut oil **,595.0
+1992-04-01,Groundnut oil **,616.0
+1992-05-01,Groundnut oil **,651.0
+1992-06-01,Groundnut oil **,665.0
+1992-07-01,Groundnut oil **,644.0
+1992-08-01,Groundnut oil **,600.0
+1992-09-01,Groundnut oil **,562.0
+1992-10-01,Groundnut oil **,565.0
+1992-11-01,Groundnut oil **,575.0
+1992-12-01,Groundnut oil **,622.0
+1993-01-01,Groundnut oil **,621.0
+1993-02-01,Groundnut oil **,611.0
+1993-03-01,Groundnut oil **,602.0
+1993-04-01,Groundnut oil **,623.0
+1993-05-01,Groundnut oil **,685.0
+1993-06-01,Groundnut oil **,712.0
+1993-07-01,Groundnut oil **,773.0
+1993-08-01,Groundnut oil **,858.0
+1993-09-01,Groundnut oil **,845.0
+1993-10-01,Groundnut oil **,807.0
+1993-11-01,Groundnut oil **,808.0
+1993-12-01,Groundnut oil **,924.0
+1994-01-01,Groundnut oil **,993.0
+1994-02-01,Groundnut oil **,1011.0
+1994-03-01,Groundnut oil **,1013.0
+1994-04-01,Groundnut oil **,1030.0
+1994-05-01,Groundnut oil **,1020.0
+1994-06-01,Groundnut oil **,1014.0
+1994-07-01,Groundnut oil **,1017.0
+1994-08-01,Groundnut oil **,1018.0
+1994-09-01,Groundnut oil **,1018.0
+1994-10-01,Groundnut oil **,1029.0
+1994-11-01,Groundnut oil **,1048.0
+1994-12-01,Groundnut oil **,1062.0
+1995-01-01,Groundnut oil **,1054.0
+1995-02-01,Groundnut oil **,1025.0
+1995-03-01,Groundnut oil **,990.0
+1995-04-01,Groundnut oil **,981.0
+1995-05-01,Groundnut oil **,973.0
+1995-06-01,Groundnut oil **,965.0
+1995-07-01,Groundnut oil **,969.0
+1995-08-01,Groundnut oil **,980.0
+1995-09-01,Groundnut oil **,981.0
+1995-10-01,Groundnut oil **,990.0
+1995-11-01,Groundnut oil **,995.0
+1995-12-01,Groundnut oil **,988.0
+1996-01-01,Groundnut oil **,959.0
+1996-02-01,Groundnut oil **,925.0
+1996-03-01,Groundnut oil **,911.0
+1996-04-01,Groundnut oil **,895.0
+1996-05-01,Groundnut oil **,897.0
+1996-06-01,Groundnut oil **,904.0
+1996-07-01,Groundnut oil **,902.0
+1996-08-01,Groundnut oil **,885.0
+1996-09-01,Groundnut oil **,879.0
+1996-10-01,Groundnut oil **,874.0
+1996-11-01,Groundnut oil **,868.0
+1996-12-01,Groundnut oil **,868.0
+1997-01-01,Groundnut oil **,874.0
+1997-02-01,Groundnut oil **,886.0
+1997-03-01,Groundnut oil **,896.0
+1997-04-01,Groundnut oil **,938.0
+1997-05-01,Groundnut oil **,981.0
+1997-06-01,Groundnut oil **,1047.0
+1997-07-01,Groundnut oil **,1096.0
+1997-08-01,Groundnut oil **,1093.0
+1997-09-01,Groundnut oil **,1083.0
+1997-10-01,Groundnut oil **,1083.0
+1997-11-01,Groundnut oil **,1090.0
+1997-12-01,Groundnut oil **,1058.0
+1998-01-01,Groundnut oil **,1055.0
+1998-02-01,Groundnut oil **,1029.0
+1998-03-01,Groundnut oil **,949.0
+1998-04-01,Groundnut oil **,928.0
+1998-05-01,Groundnut oil **,900.0
+1998-06-01,Groundnut oil **,891.0
+1998-07-01,Groundnut oil **,874.0
+1998-08-01,Groundnut oil **,862.0
+1998-09-01,Groundnut oil **,852.0
+1998-10-01,Groundnut oil **,850.0
+1998-11-01,Groundnut oil **,862.0
+1998-12-01,Groundnut oil **,861.0
+1999-01-01,Groundnut oil **,953.0
+1999-02-01,Groundnut oil **,890.0
+1999-03-01,Groundnut oil **,752.0
+1999-04-01,Groundnut oil **,664.0
+1999-05-01,Groundnut oil **,762.0
+1999-06-01,Groundnut oil **,836.0
+1999-07-01,Groundnut oil **,860.0
+1999-08-01,Groundnut oil **,850.0
+1999-09-01,Groundnut oil **,849.0
+1999-10-01,Groundnut oil **,888.0
+1999-11-01,Groundnut oil **,925.0
+1999-12-01,Groundnut oil **,766.0
+2000-01-01,Groundnut oil **,676.0
+2000-02-01,Groundnut oil **,688.0
+2000-03-01,Groundnut oil **,733.0
+2000-04-01,Groundnut oil **,790.0
+2000-05-01,Groundnut oil **,794.0
+2000-06-01,Groundnut oil **,783.0
+2000-07-01,Groundnut oil **,772.0
+2000-08-01,Groundnut oil **,754.0
+2000-09-01,Groundnut oil **,761.0
+2000-10-01,Groundnut oil **,755.0
+2000-11-01,Groundnut oil **,770.0
+2000-12-01,Groundnut oil **,807.0
+2001-01-01,Groundnut oil **,816.0
+2001-02-01,Groundnut oil **,811.0
+2001-03-01,Groundnut oil **,781.0
+2001-04-01,Groundnut oil **,745.0
+2001-05-01,Groundnut oil **,728.0
+2001-06-01,Groundnut oil **,728.0
+2001-07-01,Groundnut oil **,723.0
+2001-08-01,Groundnut oil **,738.0
+2001-09-01,Groundnut oil **,750.0
+2001-10-01,Groundnut oil **,762.0
+2001-11-01,Groundnut oil **,760.0
+2001-12-01,Groundnut oil **,772.0
+2002-01-01,Groundnut oil **,684.0
+2002-02-01,Groundnut oil **,617.0
+2002-03-01,Groundnut oil **,599.0
+2002-04-01,Groundnut oil **,590.0
+2002-05-01,Groundnut oil **,600.0
+2002-06-01,Groundnut oil **,646.0
+2002-07-01,Groundnut oil **,705.0
+2002-08-01,Groundnut oil **,759.0
+2002-09-01,Groundnut oil **,795.0
+2002-10-01,Groundnut oil **,816.0
+2002-11-01,Groundnut oil **,871.0
+2002-12-01,Groundnut oil **,952.0
+2003-01-01,Groundnut oil **,970.0
+2003-02-01,Groundnut oil **,1016.0
+2003-03-01,Groundnut oil **,1039.0
+2003-04-01,Groundnut oil **,1064.0
+2003-05-01,Groundnut oil **,1147.0
+2003-06-01,Groundnut oil **,1235.0
+2003-07-01,Groundnut oil **,1261.0
+2003-08-01,Groundnut oil **,1300.0
+2003-09-01,Groundnut oil **,1330.0
+2003-10-01,Groundnut oil **,1359.0
+2003-11-01,Groundnut oil **,1389.0
+2003-12-01,Groundnut oil **,1402.0
+2004-01-01,Groundnut oil **,1433.0
+2004-02-01,Groundnut oil **,1433.0
+2004-03-01,Groundnut oil **,1356.0
+2004-04-01,Groundnut oil **,1323.0
+2004-05-01,Groundnut oil **,1323.0
+2004-06-01,Groundnut oil **,1265.0
+2004-07-01,Groundnut oil **,1247.0
+2004-08-01,Groundnut oil **,1235.0
+2004-09-01,Groundnut oil **,1214.0
+2004-10-01,Groundnut oil **,1213.0
+2004-11-01,Groundnut oil **,1226.0
+2004-12-01,Groundnut oil **,1234.0
+2005-01-01,Groundnut oil **,1235.0
+2005-02-01,Groundnut oil **,1235.0
+2005-03-01,Groundnut oil **,1235.0
+2005-04-01,Groundnut oil **,1223.0
+2005-05-01,Groundnut oil **,1213.0
+2005-06-01,Groundnut oil **,1199.0
+2005-07-01,Groundnut oil **,1179.0
+2005-08-01,Groundnut oil **,1165.0
+2005-09-01,Groundnut oil **,1168.0
+2005-10-01,Groundnut oil **,1129.0
+2005-11-01,Groundnut oil **,1036.0
+2005-12-01,Groundnut oil **,1036.0
+2006-01-01,Groundnut oil **,1029.0
+2006-02-01,Groundnut oil **,993.0
+2006-03-01,Groundnut oil **,962.0
+2006-04-01,Groundnut oil **,937.0
+2006-05-01,Groundnut oil **,937.0
+2006-06-01,Groundnut oil **,957.0
+2006-07-01,Groundnut oil **,991.0
+2006-08-01,Groundnut oil **,1042.0
+2006-09-01,Groundnut oil **,1079.0
+2006-10-01,Groundnut oil **,1102.0
+2006-11-01,Groundnut oil **,1102.0
+2006-12-01,Groundnut oil **,1102.0
+2007-01-01,Groundnut oil **,1072.0
+2007-02-01,Groundnut oil **,1016.0
+2007-03-01,Groundnut oil **,1055.0
+2007-04-01,Groundnut oil **,1078.0
+2007-05-01,Groundnut oil **,1169.0
+2007-06-01,Groundnut oil **,1268.0
+2007-07-01,Groundnut oil **,1405.0
+2007-08-01,Groundnut oil **,1472.0
+2007-09-01,Groundnut oil **,1523.0
+2007-10-01,Groundnut oil **,1633.0
+2007-11-01,Groundnut oil **,1830.0
+2007-12-01,Groundnut oil **,1979.0
+2008-01-01,Groundnut oil **,1984.0
+2008-02-01,Groundnut oil **,1984.0
+2008-03-01,Groundnut oil **,2075.0
+2008-04-01,Groundnut oil **,2126.0
+2008-05-01,Groundnut oil **,2253.0
+2008-06-01,Groundnut oil **,2333.0
+2008-07-01,Groundnut oil **,2425.0
+2008-08-01,Groundnut oil **,2427.0
+2008-09-01,Groundnut oil **,2314.0
+2008-10-01,Groundnut oil **,2119.0
+2008-11-01,Groundnut oil **,1933.0
+2008-12-01,Groundnut oil **,1762.0
+2009-01-01,Groundnut oil **,1620.0
+2009-02-01,Groundnut oil **,1543.0
+2009-03-01,Groundnut oil **,1535.0
+2009-04-01,Groundnut oil **,1433.0
+2009-05-01,Groundnut oil **,1407.0
+2009-06-01,Groundnut oil **,1339.0
+2009-07-01,Groundnut oil **,1323.0
+2009-08-01,Groundnut oil **,1310.0
+2009-09-01,Groundnut oil **,1233.0
+2009-10-01,Groundnut oil **,1155.0
+2009-11-01,Groundnut oil **,1152.0
+2009-12-01,Groundnut oil **,1182.0
+2010-01-01,Groundnut oil **,1276.0
+2010-02-01,Groundnut oil **,1288.0
+2010-03-01,Groundnut oil **,1317.0
+2010-04-01,Groundnut oil **,1362.0
+2010-05-01,Groundnut oil **,1367.0
+2010-06-01,Groundnut oil **,1367.0
+2010-07-01,Groundnut oil **,1367.0
+2010-08-01,Groundnut oil **,1384.0
+2010-09-01,Groundnut oil **,1427.0
+2010-10-01,Groundnut oil **,1471.0
+2010-11-01,Groundnut oil **,1543.0
+2010-12-01,Groundnut oil **,1644.0
+2011-01-01,Groundnut oil **,1653.0
+2011-02-01,Groundnut oil **,1653.0
+2011-03-01,Groundnut oil **,1637.0
+2011-04-01,Groundnut oil **,1631.0
+2011-05-01,Groundnut oil **,1632.0
+2011-06-01,Groundnut oil **,1701.0
+2011-07-01,Groundnut oil **,1946.0
+2011-08-01,Groundnut oil **,2076.0
+2011-09-01,Groundnut oil **,2113.0
+2011-10-01,Groundnut oil **,2116.0
+2011-11-01,Groundnut oil **,2116.0
+2011-12-01,Groundnut oil **,2116.0
+2012-01-01,Groundnut oil **,2116.0
+2012-02-01,Groundnut oil **,2116.0
+2012-03-01,Groundnut oil **,2138.0
+2012-04-01,Groundnut oil **,2275.0
+2012-05-01,Groundnut oil **,2408.0
+2012-06-01,Groundnut oil **,2425.0
+2012-07-01,Groundnut oil **,2450.0
+2012-08-01,Groundnut oil **,2469.0
+2012-09-01,Groundnut oil **,2469.0
+2012-10-01,Groundnut oil **,2469.0
+2012-11-01,Groundnut oil **,2469.0
+2012-12-01,Groundnut oil **,2502.0
+2013-01-01,Groundnut oil **,2271.0
+2013-02-01,Groundnut oil **,1822.0
+2013-03-01,Groundnut oil **,1764.0
+2013-04-01,Groundnut oil **,1764.0
+2013-05-01,Groundnut oil **,1781.0
+2013-06-01,Groundnut oil **,1808.0
+2013-07-01,Groundnut oil **,1816.0
+2013-08-01,Groundnut oil **,1808.0
+2013-09-01,Groundnut oil **,1798.0
+2013-10-01,Groundnut oil **,1765.0
+2013-11-01,Groundnut oil **,1755.0
+2013-12-01,Groundnut oil **,1698.0
+2014-01-01,Groundnut oil **,1561.0
+2014-02-01,Groundnut oil **,1410.0
+2014-03-01,Groundnut oil **,1367.0
+2014-04-01,Groundnut oil **,1367.0
+2014-05-01,Groundnut oil **,1367.0
+2014-06-01,Groundnut oil **,1367.0
+2014-07-01,Groundnut oil **,1373.0
+2014-08-01,Groundnut oil **,1389.0
+2014-09-01,Groundnut oil **,1389.0
+2014-10-01,Groundnut oil **,1389.0
+2014-11-01,Groundnut oil **,1389.0
+2014-12-01,Groundnut oil **,1373.0
+2015-01-01,Groundnut oil **,1350.0
+2015-02-01,Groundnut oil **,1345.0
+2015-03-01,Groundnut oil **,1345.0
+2015-04-01,Groundnut oil **,1345.0
+2015-05-01,Groundnut oil **,1345.0
+2015-06-01,Groundnut oil **,1366.0
+2015-07-01,Groundnut oil **,1389.0
+2015-08-01,Groundnut oil **,1392.0
+2015-09-01,Groundnut oil **,1400.0
+2015-10-01,Groundnut oil **,1400.0
+2015-11-01,Groundnut oil **,1413.0
+2015-12-01,Groundnut oil **,1446.0
+2016-01-01,Groundnut oil **,1360.0
+2016-02-01,Groundnut oil **,1317.0
+2016-03-01,Groundnut oil **,1301.0
+2016-04-01,Groundnut oil **,1314.0
+2016-05-01,Groundnut oil **,1323.0
+2016-06-01,Groundnut oil **,1366.0
+2016-07-01,Groundnut oil **,1415.0
+2016-08-01,Groundnut oil **,1433.0
+2016-09-01,Groundnut oil **,1433.0
+2016-10-01,Groundnut oil **,1433.0
+2016-11-01,Groundnut oil **,1433.0
+2016-12-01,Groundnut oil **,1439.0
+2017-01-01,Groundnut oil **,1428.0
+2017-02-01,Groundnut oil **,1360.0
+2017-03-01,Groundnut oil **,1399.0
+2017-04-01,Groundnut oil **,1421.0
+2017-05-01,Groundnut oil **,1453.0
+2017-06-01,Groundnut oil **,1463.0
+2017-07-01,Groundnut oil **,1497.0
+2017-08-01,Groundnut oil **,1510.0
+2017-09-01,Groundnut oil **,1505.0
+2017-10-01,Groundnut oil **,1481.0
+2017-11-01,Groundnut oil **,1502.0
+2017-12-01,Groundnut oil **,1510.0
+2018-01-01,Groundnut oil **,1433.0
+2018-02-01,Groundnut oil **,1433.0
+2018-03-01,Groundnut oil **,1436.0
+2018-04-01,Groundnut oil **,1444.0
+2018-05-01,Groundnut oil **,1444.0
+2018-06-01,Groundnut oil **,1462.0
+2018-07-01,Groundnut oil **,1477.0
+2018-08-01,Groundnut oil **,1477.0
+2018-09-01,Groundnut oil **,1442.0
+2018-10-01,Groundnut oil **,1432.0
+2018-11-01,Groundnut oil **,1438.0
+2018-12-01,Groundnut oil **,1435.0
+2019-01-01,Groundnut oil **,1380.0
+2019-02-01,Groundnut oil **,1370.0
+2019-03-01,Groundnut oil **,1370.0
+2019-04-01,Groundnut oil **,1378.0
+2019-05-01,Groundnut oil **,1393.0
+2019-06-01,Groundnut oil **,1392.0
+2019-07-01,Groundnut oil **,1438.0
+2019-08-01,Groundnut oil **,1458.0
+2019-09-01,Groundnut oil **,1458.0
+2019-10-01,Groundnut oil **,1459.0
+2019-11-01,Groundnut oil **,1388.0
+2019-12-01,Groundnut oil **,1405.0
+2020-01-01,Groundnut oil **,1371.0
+2020-02-01,Groundnut oil **,1393.0
+2020-03-01,Groundnut oil **,1413.0
+2020-04-01,Groundnut oil **,1527.0
+2020-05-01,Groundnut oil **,1588.0
+2020-06-01,Groundnut oil **,1713.0
+2020-07-01,Groundnut oil **,1877.0
+2020-08-01,Groundnut oil **,1877.0
+2020-09-01,Groundnut oil **,1881.0
+2020-10-01,Groundnut oil **,1878.0
+2020-11-01,Groundnut oil **,1879.0
+2020-12-01,Groundnut oil **,1977.0
+2021-01-01,Groundnut oil **,1989.0
+2021-02-01,Groundnut oil **,1993.0
+2021-03-01,Groundnut oil **,2006.0
+2021-04-01,Groundnut oil **,2021.0
+2021-05-01,Groundnut oil **,2072.0
+2021-06-01,Groundnut oil **,2079.0
+2021-07-01,Groundnut oil **,2092.0
+2021-08-01,Groundnut oil **,2102.0
+2021-09-01,Groundnut oil **,2109.0
+2021-10-01,Groundnut oil **,2134.0
+2021-11-01,Groundnut oil **,2150.0
+2021-12-01,Groundnut oil **,2154.0
+2022-01-01,Groundnut oil **,2490.0
+2022-02-01,Groundnut oil **,2473.0
+2022-03-01,Groundnut oil **,2153.0
+2022-04-01,Groundnut oil **,2145.0
+2022-05-01,Groundnut oil **,2146.0
+2022-06-01,Groundnut oil **,2146.0
+2022-07-01,Groundnut oil **,2146.0
+2022-08-01,Groundnut oil **,2146.0
+2022-09-01,Groundnut oil **,2146.0
+2022-10-01,Groundnut oil **,2146.0
+2022-11-01,Groundnut oil **,2146.0
+2022-12-01,Groundnut oil **,2146.0
+2023-01-01,Groundnut oil **,1971.0
+2023-02-01,Groundnut oil **,2043.0
+2023-03-01,Groundnut oil **,2100.0
+2023-04-01,Groundnut oil **,2088.0
+2023-05-01,Groundnut oil **,2017.0
+2023-06-01,Groundnut oil **,1971.0
+2023-07-01,Groundnut oil **,2159.0
+2023-08-01,Groundnut oil **,2174.0
+2023-09-01,Groundnut oil **,2106.0
+2023-10-01,Groundnut oil **,1954.0
+2023-11-01,Groundnut oil **,1892.0
+2023-12-01,Groundnut oil **,1940.0
+2024-01-01,Groundnut oil **,1896.0
+2024-02-01,Groundnut oil **,1809.0
+2024-03-01,Groundnut oil **,1822.0
+2024-04-01,Groundnut oil **,1820.0
+2024-05-01,Groundnut oil **,1838.0
+2024-06-01,Groundnut oil **,1810.0
+2024-07-01,Groundnut oil **,1851.0
+2024-08-01,Groundnut oil **,1758.0
+2024-09-01,Groundnut oil **,1771.0
+2024-10-01,Groundnut oil **,1750.0
+2024-11-01,Groundnut oil **,1734.0
+2024-12-01,Groundnut oil **,1688.0
+2025-01-01,Groundnut oil **,1661.0
+2025-02-01,Groundnut oil **,1664.0
+2025-03-01,Groundnut oil **,1676.0
+2025-04-01,Groundnut oil **,1679.0
+2025-05-01,Groundnut oil **,1687.0
+2025-06-01,Groundnut oil **,1697.0
+2025-07-01,Groundnut oil **,1727.0
+2025-08-01,Groundnut oil **,1665.0
+2025-09-01,Groundnut oil **,1610.0
+2025-10-01,Groundnut oil **,1628.0
+2025-11-01,Groundnut oil **,1678.0
+2025-12-01,Groundnut oil **,1621.0
+2026-01-01,Groundnut oil **,1723.0
+2026-02-01,Groundnut oil **,1800.0
+2026-03-01,Groundnut oil **,1682.0
+2026-04-01,Groundnut oil **,1906.0
+2026-05-01,Groundnut oil **,1831.0
+2026-06-01,Groundnut oil **,1790.0
+2026-07-01,Groundnut oil **,1691.0
+2026-08-01,Groundnut oil **,1833.0
+2026-09-01,Groundnut oil **,1860.0
