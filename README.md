@@ -26,7 +26,7 @@ however, does mean-revert, with a measurable half-life.
 | Mean-reversion half-life of the spread | **5.5 months** toward ≈ USD 62/tonne (r² = 0.056) |
 | Correlation of monthly changes | 0.819, versus 0.068 for coconut oil and beef |
 
-Three details worth the click:
+Four details worth the click:
 
 **The models did not fail, they reproduced the baseline.** Both place their largest weight on
 the current month's return, and the random forest agrees with the one-line momentum rule on
@@ -52,6 +52,12 @@ from the early years, when training data were thin: it is 0.6 points before 1998
 from 1998 onwards. Training on only the most recent 120 months gives 57.6%, no better than using
 the full history.
 
+**The 0.65 threshold helps less than it first appeared to.** On the single split, buying only when
+the forest gave at least a 65% chance of a rise was right 76.9% of the time (26 signals). Across all
+668 walk-forward months it is right 65.7% of the time (108 signals), and 63.5% on the 510 months
+before the original test window. That beats chance, but every signal falls in a month when momentum
+also says "up", and an advantage over momentum (58.7% on its own "up" calls) is not established.
+
 **The signal is least reliable exactly when it looks most attractive.** The spread currently
 sits at the 1.1st percentile of its history with its sign inverted, which mean reversion says
 should close. But the 24-month rolling correlation has collapsed to 0.387, meaning the
@@ -67,7 +73,7 @@ notebooks/
   02_target_and_baseline.ipynb   define the target, build features, set the baseline
   03_models.ipynb                logistic regression + random forest, threshold sweep
   04_spread_and_charts.ipynb     ADF tests, mean reversion, rolling correlation, figures
-  05_walk_forward.ipynb          monthly refit from 1971, period splits, full-history ADF
+  05_walk_forward.ipynb          monthly refit from 1971, 0.65 threshold test, ADF
 data/raw/                        the source workbook
 data/processed/                  intermediate CSVs written by notebook 01 and 02
 outputs/figures/                 the four figures
@@ -100,13 +106,11 @@ freight, duty, grade and FX sit between these numbers and an actual purchase.
 
 ## What I would do next
 
-The report's limitations section doubles as the backlog. Its walk-forward item is now done, in
-notebook 05 and the December 2026 revision of the report. Still open:
+The report's limitations section doubles as the backlog. Its walk-forward and threshold items
+are now done, in notebook 05 and the December 2026 revision of the report. Still open:
 
 - **A proper cointegration test.** The current spread assumes a 1:−1 ratio by subtraction.
   Engle-Granger or Johansen would estimate the ratio instead of imposing it.
-- **Out-of-sample threshold validation.** The 0.65 decision threshold was evaluated on the
-  same 158 months it is reported on.
 - **Rupee terms.** The analysis is in USD. An Indian importer pays in INR, and USD/INR
   movement can reverse a benchmark advantage.
 - **Regime gating.** Test the report's own recommendation: act on the spread only when the
