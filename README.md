@@ -2,6 +2,8 @@
 
 **Machine learning adds nothing to a one-line price rule. The spread between the oils mean-reverts.**
 
+![Coconut minus palm kernel oil spread, 1996 to 2026](outputs/figures/fig2_spread.png)
+
 An analysis of whether a lauric-oils importer can time purchases from a price forecast, and
 whether the coconut / palm kernel oil spread is stable enough to guide feedstock choice.
 Built on 66 years of World Bank Pink Sheet monthly commodity prices.
@@ -17,10 +19,9 @@ however, does mean-revert, with a measurable half-life.
 
 | | Result |
 | --- | --- |
-| Random forest, next-month direction | 58.9% on a 158-month out-of-sample test |
-| Momentum baseline (same direction as this month) | **57.6%** |
-| Margin | +1.3 points, or **0.23 standard errors** — indistinguishable from noise |
-| Walk-forward check, 668 months (1971–2026) | forest 58.1%, momentum **59.0%**: −0.9 points, or **−0.33 standard errors** |
+| **Walk-forward, 668 months (1971–2026)** | forest **58.1%**, momentum **59.0%** → −0.9 points, or **−0.33 standard errors** |
+| Original single split, 158 months (2013–2026) | forest 58.9%, momentum 57.6% → +1.3 points, or +0.23 standard errors |
+| What changed | the margin **reversed**, and neither gap is distinguishable from zero. Refitted monthly, the forest only ties momentum on the original 158 months |
 | ADF on the coconut oil price | −2.603, p = 0.0924 → **not rejected at 5%**, though it would be at 10% (369 months from 1996) |
 | ADF on the coconut − palm kernel spread | −6.029, p < 0.0001 → **stationary** |
 | Mean-reversion half-life of the spread | **5.5 months** toward ≈ USD 62/tonne (r² = 0.056) |
@@ -62,6 +63,16 @@ also says "up", and an advantage over momentum (58.7% on its own "up" calls) is 
 sits at the 1.1st percentile of its history with its sign inverted, which mean reversion says
 should close. But the 24-month rolling correlation has collapsed to 0.387, meaning the
 substitution mechanism that would close it is not currently working.
+
+![24-month rolling correlation of monthly changes](outputs/figures/fig3_rollcorr.png)
+
+## What this means for a buyer
+
+Do not time purchases from the models: a one-line momentum rule already does as well, and the
+models mostly rediscover it. Watch the coconut minus palm kernel spread instead, and act on it only
+once the 24-month correlation is back above 0.5. At **0.387** in September 2026 it is not, so the
+current unusually negative spread is a monitoring signal rather than an instruction to switch
+feedstock.
 
 ---
 
