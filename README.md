@@ -21,7 +21,7 @@ however, does mean-revert, with a measurable half-life.
 | Momentum baseline (same direction as this month) | **57.6%** |
 | Margin | +1.3 points, or **0.23 standard errors** — indistinguishable from noise |
 | Walk-forward check, 668 months (1971–2026) | forest 58.1%, momentum **59.0%**: −0.9 points, or **−0.33 standard errors** |
-| ADF on the coconut oil price | −2.603, p = 0.0924 → **cannot reject a random walk** |
+| ADF on the coconut oil price | −2.603, p = 0.0924 → **not rejected at 5%**, though it would be at 10% (369 months from 1996) |
 | ADF on the coconut − palm kernel spread | −6.029, p < 0.0001 → **stationary** |
 | Mean-reversion half-life of the spread | **5.5 months** toward ≈ USD 62/tonne (r² = 0.056) |
 | Correlation of monthly changes | 0.819, versus 0.068 for coconut oil and beef |
@@ -46,7 +46,11 @@ two agree on 90.1% of months. Momentum leads in four of the six decades:
 | 2010–19 | 120 | 56.7% | 54.2% |
 | 2020–26 | 80 | 62.5% | 63.8% |
 
-Training on only the most recent 120 months gives 57.6%, no better than using the full history.
+The forest's 1.3-point edge on the single split does not survive on its own test window either:
+refitted monthly, it ties momentum at 57.6% over the same 158 months. Nor does its deficit come
+from the early years, when training data were thin: it is 0.6 points before 1998 and 1.2 points
+from 1998 onwards. Training on only the most recent 120 months gives 57.6%, no better than using
+the full history.
 
 **The signal is least reliable exactly when it looks most attractive.** The spread currently
 sits at the 1.1st percentile of its history with its sign inverted, which mean reversion says
@@ -63,11 +67,11 @@ notebooks/
   02_target_and_baseline.ipynb   define the target, build features, set the baseline
   03_models.ipynb                logistic regression + random forest, threshold sweep
   04_spread_and_charts.ipynb     ADF tests, mean reversion, rolling correlation, figures
-  05_walk_forward.ipynb          monthly refit from 1971, per-year scores, rolling window
+  05_walk_forward.ipynb          monthly refit from 1971, period splits, full-history ADF
 data/raw/                        the source workbook
 data/processed/                  intermediate CSVs written by notebook 01 and 02
 outputs/figures/                 the four figures
-report/                          the full 15-page write-up (PDF)
+report/                          the full 16-page write-up (PDF), revised December 2026
 ```
 
 ## Running it
@@ -97,7 +101,7 @@ freight, duty, grade and FX sit between these numbers and an actual purchase.
 ## What I would do next
 
 The report's limitations section doubles as the backlog. Its walk-forward item is now done, in
-notebook 05, which was added after the report was written. Still open:
+notebook 05 and the December 2026 revision of the report. Still open:
 
 - **A proper cointegration test.** The current spread assumes a 1:−1 ratio by subtraction.
   Engle-Granger or Johansen would estimate the ratio instead of imposing it.
