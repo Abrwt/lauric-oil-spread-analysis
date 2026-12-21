@@ -1,14 +1,15 @@
 # Commodity price direction and substitution analysis
 
-**The price is a random walk. The spread is not.**
+**Machine learning adds nothing to a one-line price rule. The spread between the oils mean-reverts.**
 
 An analysis of whether a lauric-oils importer can time purchases from a price forecast, and
 whether the coconut / palm kernel oil spread is stable enough to guide feedstock choice.
 Built on 66 years of World Bank Pink Sheet monthly commodity prices.
 
-The short version: **the forecasting question has no answer, and the project proves why
-rather than just reporting a low score.** The relative price between the two oils, however,
-does mean-revert, with a measurable half-life.
+The short version: **a random forest adds nothing to a one-line momentum rule.** That rule is
+right 59% of the time over 668 months, but this may partly reflect the use of monthly average
+prices, so it should not be read as a tradable signal. The relative price between the two oils,
+however, does mean-revert, with a measurable half-life.
 
 ---
 
@@ -19,16 +20,33 @@ does mean-revert, with a measurable half-life.
 | Random forest, next-month direction | 58.9% on a 158-month out-of-sample test |
 | Momentum baseline (same direction as this month) | **57.6%** |
 | Margin | +1.3 points, or **0.23 standard errors** — indistinguishable from noise |
+| Walk-forward check, 668 months (1971–2026) | forest 58.1%, momentum **59.0%**: −0.9 points, or **−0.33 standard errors** |
 | ADF on the coconut oil price | −2.603, p = 0.0924 → **cannot reject a random walk** |
 | ADF on the coconut − palm kernel spread | −6.029, p < 0.0001 → **stationary** |
 | Mean-reversion half-life of the spread | **5.5 months** toward ≈ USD 62/tonne (r² = 0.056) |
 | Correlation of monthly changes | 0.819, versus 0.068 for coconut oil and beef |
 
-Two details worth the click:
+Three details worth the click:
 
 **The models did not fail, they reproduced the baseline.** Both place their largest weight on
 the current month's return, and the random forest agrees with the one-line momentum rule on
 88.6% of test months. It rediscovered the baseline and then added noise.
+
+**The null result is not an artefact of 2013–2026.** Notebook 05 refits the forest every month
+on all earlier data and predicts the next one, starting from a 120-month training set. Over 668
+predictions the forest beats momentum in 12 calendar years, loses in 15 and ties in 29, and the
+two agree on 90.1% of months. Momentum leads in four of the six decades:
+
+| Decade | Months | Random forest | Momentum |
+| --- | --- | --- | --- |
+| 1971–79 | 108 | 59.3% | 58.3% |
+| 1980–89 | 120 | 58.3% | 60.8% |
+| 1990–99 | 120 | 53.3% | 54.2% |
+| 2000–09 | 120 | 60.0% | 64.2% |
+| 2010–19 | 120 | 56.7% | 54.2% |
+| 2020–26 | 80 | 62.5% | 63.8% |
+
+Training on only the most recent 120 months gives 57.6%, no better than using the full history.
 
 **The signal is least reliable exactly when it looks most attractive.** The spread currently
 sits at the 1.1st percentile of its history with its sign inverted, which mean reversion says
@@ -45,6 +63,7 @@ notebooks/
   02_target_and_baseline.ipynb   define the target, build features, set the baseline
   03_models.ipynb                logistic regression + random forest, threshold sweep
   04_spread_and_charts.ipynb     ADF tests, mean reversion, rolling correlation, figures
+  05_walk_forward.ipynb          monthly refit from 1971, per-year scores, rolling window
 data/raw/                        the source workbook
 data/processed/                  intermediate CSVs written by notebook 01 and 02
 outputs/figures/                 the four figures
@@ -59,8 +78,9 @@ jupyter lab
 ```
 
 Open each notebook **from inside `notebooks/`** and use Restart Kernel and Run All, in order
-01 → 04. The notebooks use relative paths (`../data/raw/`), so running them from the repository
-root will not resolve the data files.
+01 → 05. The notebooks use relative paths (`../data/raw/`), so running them from the repository
+root will not resolve the data files. Notebook 05 refits the forest over 1,300 times and takes
+about five minutes.
 
 ## Data
 
@@ -76,11 +96,9 @@ freight, duty, grade and FX sit between these numbers and an actual purchase.
 
 ## What I would do next
 
-The report's limitations section doubles as the backlog:
+The report's limitations section doubles as the backlog. Its walk-forward item is now done, in
+notebook 05, which was added after the report was written. Still open:
 
-- **Walk-forward evaluation.** One 80/20 time split reports one window. Re-fitting on an
-  expanding window and testing on each subsequent year would show whether the null result
-  holds across market regimes or is an artefact of 2013–2026.
 - **A proper cointegration test.** The current spread assumes a 1:−1 ratio by subtraction.
   Engle-Granger or Johansen would estimate the ratio instead of imposing it.
 - **Out-of-sample threshold validation.** The 0.65 decision threshold was evaluated on the
